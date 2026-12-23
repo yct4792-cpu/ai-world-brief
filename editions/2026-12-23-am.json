@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-23-am",
+  "date": "2026-12-23",
+  "session": "AM",
+  "edition": "Wed 23 Dec 2026 · AM · 6:52am SGT",
+  "headline": "AI hacking is overwhelming responders as labs race to arm defenders, and chip stocks slide on the export bill",
+  "short_headline": "AI hacking swamps responders; chip stocks slide on export bill",
+  "subline": "US Monday · cybersecurity · markets · Anthropic's quantum notes",
+  "note": "",
+  "tldr": [
+    "**AI-assisted attacks are swamping cyber responders.** In a Reuters survey of 16 firms, many said breaches rose **30–100%** in October. GuidePoint reports **5×** more emergency calls and Sygnia about **3×** more attacks. Some new victims are being turned away.",
+    "**Labs are arming defenders.** OpenAI calls GPT-6.2 Cyber its best model yet for finding and patching security holes. Microsoft's Satya Nadella has asked for defenders to get early, cheaper access to advanced models.",
+    "**Chip stocks fell after Congress passed the export bill:** Nvidia about −4%, ASML −3–5%, plus AMD, Intel, Micron and Broadcom. The White House is **undecided** on signing it.",
+    "**Anthropic posted research notes on quantum-safe crypto wallets** on GitHub. Bitcoin rose about **6–7%** to around $48K the same day, though the link is unproven.",
+    "**Also:** OpenAI brought GPT-6.3 Astra and a new filings search to ChatGPT for finance; Meta linked personal Muse agents into a network; SAP is in talks to buy Pigment for a reported ~$3B."
+  ],
+  "story": {
+    "title": "The AI cyber arms race arrives",
+    "blocks": [
+      {"p": "For two years, experts warned that AI would make hackers faster. The data now suggests it has. A **Reuters survey of 16 incident-response, technology and insurance firms** found that breach volumes jumped sharply in **October 2026**, with many firms reporting rises of **30% to 100%**. **Sygnia** says attacks roughly **tripled** year on year. On a single day, 29 October, it turned away about as many victims as it had from January to June combined. **GuidePoint** reports a **fivefold** rise in incident-response calls from existing clients. Firms are prioritising customers on retainer, so a company hit for the first time may struggle to find help at all."},
+      {"p": "**The defenders' response:** on 21–22 Dec, OpenAI released **GPT-6.2 Cyber** to vetted security teams. OpenAI calls it its strongest model yet for finding exploits, patching bugs and red-teaming its own patches, and it is loosening guardrails for professionals. Last week Google limited **Gemini Titanium** to a few partners. Microsoft CEO **Satya Nadella** publicly asked for defenders to get **early, lower-cost access** to advanced models."},
+      {"p": "**Why it matters:** this is the \"offence-defence balance\" in practice (see the concept diagram). The same model that can patch a bug can often find one to exploit. That is why labs are rationing their strongest cyber tools, and why who gets them first has become a policy question."},
+      {"p": "**Caveats:** the survey figures are self-reported, and firms measured different things. Sophos and Huntress saw **flat** incident counts. It is often hard to prove AI was used in a given attack. One report that Mandiant and Kroll paused taking new clients is unconfirmed."},
+      {"p": "**What to watch:** whether governments formalise early access for defenders, and holiday-season attack waves."},
+      {"src": "Axios · Business Insurance (Reuters survey) · SiliconANGLE · OpenAI"},
+      {"img": "cyber_surge.png", "alt": "Cyber incident surge", "takeaway": "Even the lowest figures here mean a third more work for an industry that was already short-staffed."}
+    ]
+  },
+  "concept": {
+    "title": "The offence-defence race",
+    "blocks": [
+      {"img": "offence_defence.png", "alt": "AI cyber offence-defence race"},
+      {"p": "Most security tools are **dual-use**: knowing how to find a weakness is the same skill whether you plan to fix it or exploit it. When AI makes that skill cheap, attackers speed up (1). Breaches rise faster than human teams can respond (2). Labs then release stronger models for defenders (3), and that raises the question of who should get them first (4). Attackers eventually get similar tools, so the cycle repeats. On a longer horizon, **quantum computers** could break today's encryption. That is why Anthropic, OpenAI and governments are pushing **post-quantum cryptography**: new kinds of locks that quantum machines can't pick."}
+    ]
+  },
+  "extras": [],
+  "developments": [
+    {"title": "Chip stocks slide as the export bill reaches Trump", "flags": "🇺🇸🇳🇱", "blocks": [
+      {"p": "**Facts:** on 22 Dec, Nvidia fell about 3–5% intraday (around −4.3% by late morning). ASML fell 3–5% and warned the bill could worsen chip shortages and push China to build its own equipment. AMD, Intel, Micron and Broadcom also fell. The bill includes the **MATCH Act**, which targets chipmaking equipment. Semafor reports the White House is **undecided**, and an official said the bill \"throws the baby out with the bathwater\". Trump has 10 days (excluding Sundays) from formal presentment to act. Margins in both chambers look large enough to override a veto."},
+      {"p": "**Why it matters:** markets are now pricing in a slower China business for the whole chip supply chain, not only Nvidia."},
+      {"src": "CNBC · Quartz · Semafor · NBC News"}]},
+    {"title": "Anthropic's quantum notes and a Bitcoin jump", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** Anthropic posted cryptography research notes on GitHub about protecting crypto wallets against future quantum computers. One outlet counted 222 notes, which Anthropic calls \"rough notes and working ideas\". They include a review of a quantum-resistant backup spending method proposed by Bitcoin developer Antoine Poinsot and co-authors. Bitcoin rose about 5.7–7% to roughly $47,400–48,100, and Zcash rose up to 19%."},
+      {"p": "**Caveat:** several outlets stress there is no proof the notes caused the rally, which followed a sell-off."},
+      {"src": "Bloomberg · Seeking Alpha"}]},
+    {"title": "OpenAI targets bankers: GPT-6.3 Astra in ChatGPT for Financial Services", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** OpenAI added GPT-6.3 Astra and a rebuilt search over company filings to ChatGPT for Financial Services. It says the model beats Claude on OpenAI's own banking tests (company claim). OpenAI also retires older models from ChatGPT and Codex around 23 Dec, so anyone with custom GPTs on older models should test them."},
+      {"src": "The Next Web"}]},
+    {"title": "Year-end model blitz sets up a \"chaotic 2027\"", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** CNBC counts an unusually dense run of releases from OpenAI and Anthropic to close the year. The timeline below shows six days of launches and policy moves."},
+      {"src": "CNBC"},
+      {"img": "six_day_timeline.png", "alt": "Six-day timeline", "takeaway": "US labs shipped most of the new models, and Washington set much of the agenda. China answered with cheaper models and new chip supply routes."}]},
+    {"title": "Agents and enterprise deals", "flags": "🇺🇸🇩🇪", "blocks": [
+      {"p": "**Facts:** Meta unveiled a feature that connects people's personal **Muse agents** so they can coordinate on projects (CNBC market preview; few details yet). **SAP** entered exclusive talks to acquire Pigment, a business-planning startup that uses autonomous AI, reportedly for about **$3B**."},
+      {"src": "CNBC · SiliconANGLE"}]},
+    {"title": "States seek a court order to pause frontier AI", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** Rhode Island, Kentucky, New Hampshire and New Mexico have sued several frontier AI labs in federal court. They are asking for a **preliminary injunction** that would halt advanced model development until a third-party monitor signs off."},
+      {"p": "**Caveat:** so far this comes from aggregators only, and the brief hasn't found the filing. Treat it as unconfirmed."},
+      {"src": "AI Daily Digest"}]}
+  ],
+  "regions": [
+    ["🇺🇸 US", "Cyber surge and defender models; chip-stock sell-off; White House undecided on the bill; OpenAI's finance push; states' lawsuit (unconfirmed)."],
+    ["🇨🇳 China", "Nothing new overnight. Yesterday's Intel chip pledges and Kimi K3.2 Flash are still the main stories."],
+    ["🇪🇺 Europe", "ASML falls on the MATCH Act. SAP–Pigment deal talks. One digest says Mistral is opening a science lab (unconfirmed)."],
+    ["🌏 Asia-Pacific", "**Singapore and Malaysia:** nothing new overnight. The cyber surge is global, and firms here without incident-response retainers face the same capacity squeeze. **Australia:** an ABC year-in-review notes the country still has no AI safety institute."]
+  ],
+  "numbers": [
+    ["16", "firms in the Reuters cyber survey"],
+    ["5×", "GuidePoint's rise in incident-response calls"],
+    ["~4%", "Nvidia's fall after the bill passed"],
+    ["222", "Anthropic's quantum research notes (one outlet's count)"],
+    ["~$48K", "Bitcoin's high after the 6–7% jump"],
+    ["~$3B", "reported price for SAP's Pigment deal"]
+  ],
+  "watch": [
+    "Trump's decision on the chip bill: sign, veto, or let it sit unsigned.",
+    "Whether the Commerce rule on cloud access is published.",
+    "Independent benchmarks of Opus 5.6 and Kimi K3.2 Flash.",
+    "Any formal programme giving defenders early access to cyber models."
+  ],
+  "how_to_read": "Every fact in the email has a source. Claims that come from the company itself or from a single outlet are marked. The cyber figures are self-reported by firms. The Bitcoin move was recorded, but its cause is unproven. The states' lawsuit is not yet confirmed by a primary source.",
+  "sources": "Axios · Business Insurance (Reuters survey) · SiliconANGLE · OpenAI · CNBC · Quartz · Semafor · NBC News · Bloomberg · Seeking Alpha · The Next Web · AI Daily Digest",
+  "next_edition": "6:52pm SGT today"
+}

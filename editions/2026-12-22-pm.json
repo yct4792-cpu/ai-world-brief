@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-22-pm",
+  "date": "2026-12-22",
+  "session": "PM",
+  "edition": "Tue 22 Dec 2026 · PM · 6:52pm SGT",
+  "headline": "Intel wins China AI chip pledges as Nvidia stalls, and Moonshot's new Kimi runs on Chinese chips",
+  "short_headline": "Intel wins China chip pledges; Kimi runs on Chinese chips",
+  "subline": "Asia's Tuesday · China's compute squeeze · a DeepMind safety lead resigns",
+  "note": "",
+  "tldr": [
+    "**Intel:** ByteDance, Alibaba and Tencent have committed to buy **2M+ \"Crescent Island\" AI chips**, worth potentially $20B+ (Reuters, 22 Dec). Reports conflict on whether these are firm orders.",
+    "**Moonshot launched Kimi K3.2 Flash** (22 Dec): a low-cost model at **$0.30 / $1.20 per 1M tokens** that the company says runs on Chinese-made chips with no loss of quality.",
+    "**US Commerce has drafted a rule** that would bar Chinese firms from renting AI computing power in US data centres. It went to the White House on 16 Dec and is expected within weeks.",
+    "**The chip export package** (331–0 in the House) is on Trump's desk. The White House hasn't said whether he will sign it.",
+    "**Neel Nanda**, who led DeepMind's interpretability team, resigned. He is joining the evaluator METR and warns of an \"AI Chernobyl\" if safety work falls further behind."
+  ],
+  "story": {
+    "title": "China reroutes around the chip blockade",
+    "blocks": [
+      {"p": "A week of US pressure has narrowed China's options for getting AI computing power, and today Asia showed how the industry is adapting."},
+      {"p": "**First, Intel.** Reuters reported on 22 Dec that **ByteDance, Alibaba and Tencent** are among customers that have committed to buy more than **2 million** of Intel's **Crescent Island** AI chips. One source put the value above **$20B**, and other outlets say $16–22B. The chips reportedly cost about $8,000–11,000 each. These are the same three firms that ordered more than **3 million** Nvidia RTX Pro 5500 cards in October, before Nvidia paused China shipments under congressional pressure. **Caveats:** one source says no firm orders exist yet, while two others say cloud providers have ordered. Intel says it can make only about **500,000 a year** (aiming for 1M), and mass production starts in **Q2 2027**. Reuters adds that the deal may revive scrutiny of Intel CEO Lip-Bu Tan's China ties."},
+      {"p": "**Second, home-grown chips.** Moonshot's **Kimi K3.2 Flash** came out today with a 1M-token context window and native image and video input. It costs **$0.30 / $1.20** per 1M input/output tokens, roughly one-sixth of Gemini Helium's price. Moonshot says it runs on Chinese processors with no quality loss (company claim). Bloomberg calls it Moonshot's first release since the US moved to restrict China's remote access to Nvidia chips."},
+      {"p": "**Third, the cloud loophole is closing.** A Commerce draft rule, \"Restricting Foreign Country of Concern Access to US Data Centers\", would stop Chinese firms renting AI computing in America. One estimate says about 13% of the compute China gets from abroad comes from US data centres."},
+      {"p": "**Why it matters:** each blocked road pushes Chinese labs toward the next one (see the concept diagram). **What to watch:** Trump's decision on the chip bill, and whether Washington lets Intel's sales go ahead."},
+      {"src": "Reuters via Investing.com · Seeking Alpha · Bloomberg · Euronews"}
+    ]
+  },
+  "concept": {
+    "title": "China's four roads to AI compute",
+    "blocks": [
+      {"img": "china_compute_roads.png", "alt": "China's four roads to AI compute"},
+      {"p": "Training and running AI needs huge numbers of specialised chips. Chinese labs have four ways to get that computing power:"},
+      {"ol": [
+        "**Buy Nvidia chips.** This road is now largely blocked: shipments are paused, and the new law adds location tracking.",
+        "**Rent them in US clouds.** The Commerce draft rule would close this road.",
+        "**Buy American alternatives** that comply with export rules, such as Intel's Crescent Island. This is the new option, but supply is limited.",
+        "**Use home-grown chips** such as Huawei Ascend. DeepSeek trains on them, and Kimi K3.2 Flash was built to run on them."
+      ]},
+      {"p": "Every US move on roads 1–3 makes road 4 more valuable. That is why software that makes Chinese chips fast, like DeepSeek's self-written kernels, matters so much."}
+    ]
+  },
+  "extras": [],
+  "developments": [
+    {"title": "Intel's China chip commitments", "flags": "🇺🇸🇨🇳", "blocks": [
+      {"p": "See the Story tab."},
+      {"img": "china_chip_demand.png", "alt": "China AI chip demand", "takeaway": "Demand is there, but Intel can supply only about a quarter of these commitments each year. That keeps the pressure on Chinese labs to use home-grown chips."}]},
+    {"title": "Kimi K3.2 Flash: a budget model for Chinese chips", "flags": "🇨🇳", "blocks": [
+      {"p": "**Facts:** released 22 Dec with a 1M-token context window and native image and video input. Indicative API price is **$0.30 per 1M input / $1.20 per 1M output tokens**. Moonshot says it runs on Chinese processors with no quality loss."},
+      {"p": "**Why it matters:** it pairs low prices with independence from Nvidia, much as DeepSeek did. **Caveat:** no independent benchmarks yet."},
+      {"src": "Bloomberg · Euronews · Investing.com"},
+      {"img": "price_comparison.png", "alt": "Output price comparison", "takeaway": "These models aren't equally capable. But for simple, high-volume tasks, Chinese prices are many times lower, which is a strong lure for developers in Asia."}]},
+    {"title": "Commerce draft rule: no renting US computing power for Chinese firms", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** the draft \"Restricting Foreign Country of Concern Access to US Data Centers\" went to the White House for review on **16 Dec**. Commerce Secretary Lutnick told senators it is expected within a couple of weeks. It would cover Chinese cloud and AI users, US data-centre operators and \"neoclouds\" (newer GPU-rental companies). It extends a November rule that applied only to overseas data centres. It is not yet in force, and some providers may still get licences."},
+      {"src": "The Factum · The USA Standard"}]},
+    {"title": "The chip export bill is on Trump's desk", "flags": "🇺🇸", "blocks": [
+      {"p": "**Update:** Congress passed it (House 331–0; Senate by unanimous consent). It is **not a blanket ban** on chip sales to China. The White House hasn't said whether Trump will sign, and Trump has resisted tighter chip controls before. The bill also doesn't cover remote cloud access, which is why the Commerce rule above matters."},
+      {"src": "SCMP · ABC News · Roll Call"}]},
+    {"title": "DeepMind's interpretability lead resigns with a warning", "flags": "🇬🇧🇺🇸", "blocks": [
+      {"p": "**Facts:** Neel Nanda, who led Google DeepMind's mechanistic interpretability team (research into how AI models work inside), announced his resignation around **17–18 Dec**. He is joining **METR**, a nonprofit that tests frontier AI models for dangerous capabilities. In a Guardian op-ed he argued AI development must slow while safety catches up, and outlets quote him warning of an \"AI Chernobyl\"."},
+      {"p": "**Why it matters:** it adds to a week of safety news: Brin's \"RSI treadmill\" remarks, Anthropic's research block, and OpenAI's EIM1 pause."},
+      {"src": "The Next Web · IBTimes"}]},
+    {"title": "Smaller updates", "flags": "", "blocks": [
+      {"ul": [
+        "**DeepSeek** added native voice chat to its app, and filings show it took a stake in Beijing robotics startup Grid Robotics (PNI News; single source).",
+        "**Anthropic** reportedly updated Claude's \"constitution\" with rules for agents that work alongside other AI systems, including reporting unauthorised AI behaviour (Al Jazeera headline; the brief couldn't confirm it on Anthropic's site yet)."
+      ]},
+      {"src": "PNI News · Al Jazeera"}]}
+  ],
+  "regions": [
+    ["🇺🇸 US", "Commerce cloud-access draft rule; chip bill awaiting Trump; Nanda's resignation."],
+    ["🇨🇳 China", "Intel chip commitments from ByteDance, Alibaba and Tencent; Kimi K3.2 Flash; DeepSeek adds voice and invests in robotics."],
+    ["🇪🇺 Europe", "Nothing new today."],
+    ["🌏 Asia-Pacific", "**Singapore and Malaysia:** no new AI announcements today. Background (dates not confirmed this week): Google's reported US$15B investment in Malaysia for 2027–28, and Huawei picking Malaysia for its largest AI project outside China. **Korea:** SK Group's chairman has proposed 20 GW of AI data-centre capacity within seven years. **India:** Anthropic plans an applied AI lab there in early 2027 (background reports)."]
+  ],
+  "numbers": [
+    ["2M+", "Intel Crescent Island chips committed by Chinese tech giants"],
+    ["~500K / year", "Intel's stated Crescent Island supply (target 1M)"],
+    ["$8K–11K", "reported price per Crescent Island chip"],
+    ["$0.30 / $1.20", "Kimi K3.2 Flash price per 1M input / output tokens"],
+    ["~13%", "estimated share of China's overseas compute that comes from US data centres"],
+    ["Q2 2027", "Crescent Island mass production"]
+  ],
+  "watch": [
+    "Whether Trump signs the chip export bill.",
+    "Whether the Commerce cloud rule is published, and whether Washington objects to Intel's China sales.",
+    "Independent benchmarks for Kimi K3.2 Flash and Claude Opus 5.6.",
+    "OpenAI's full report on the EIM1 incident."
+  ],
+  "how_to_read": "Every fact in the email has a source. Claims from the company itself or from a single outlet are marked. Moonshot's quality claims are its own. The Intel commitments come from anonymous Reuters sources, and those sources disagree on whether firm orders exist.",
+  "sources": "Reuters (via Investing.com, Seeking Alpha) · Bloomberg · Euronews · SCMP · ABC News · Roll Call · The Factum · The USA Standard · The Next Web · IBTimes · PNI News · Al Jazeera",
+  "next_edition": "6:52am SGT Wednesday"
+}

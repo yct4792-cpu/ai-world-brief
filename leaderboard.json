@@ -1,0 +1,863 @@
+{
+ "as_of": "2026-12-23",
+ "aa_source": "Artificial Analysis Intelligence Index v5.1, as listed by BenchLeader (data date 23 Dec 2026)",
+ "arena_source": "LMArena Text leaderboard (style control), as listed by BenchLeader (22 Dec 2026)",
+ "price_source": "modelgrep list prices, December 2026 (input price per 1M tokens)",
+ "companies": [
+  {
+   "company": "Anthropic",
+   "company_zh": "Anthropic",
+   "country": "US",
+   "model": "Claude Opus 5.6",
+   "released": "2026-12-21",
+   "aa": 64.8,
+   "arena": 1506,
+   "arena_model": "Claude Fable 5.2",
+   "price_in": 4.0,
+   "open": false,
+   "note": "Released 21 Dec; new #1 on the index at unchanged prices ($4 / $20).",
+   "note_zh": "12月21日发布；以不变的价格（4 / 20 美元）登上该指数第一。",
+   "key": "Anthropic"
+  },
+  {
+   "company": "OpenAI",
+   "company_zh": "OpenAI",
+   "country": "US",
+   "model": "GPT-6.3 Astra",
+   "released": "2026-12-11",
+   "aa": 61.5,
+   "arena": 1552,
+   "arena_model": "GPT-6.3 Astra",
+   "price_in": 8.0,
+   "open": false,
+   "note": "Flagship since 11 Dec; #1 on LMArena. GPT-Ada is partner-only (Voyager).",
+   "note_zh": "12月11日起的旗舰模型；LMArena 排名第一。GPT-Ada 仅向合作伙伴开放（Voyager 计划）。",
+   "key": "OpenAI"
+  },
+  {
+   "company": "Google",
+   "company_zh": "谷歌",
+   "country": "US",
+   "model": "Gemini 4 Neon",
+   "released": "2026-11-18",
+   "aa": 59.1,
+   "arena": 1528,
+   "arena_model": "Gemini 4 Carbon",
+   "price_in": 3.0,
+   "open": false,
+   "note": "Gemini Helium (18 Dec) is the cheaper tier; Gemini Titanium is partner-only.",
+   "note_zh": "Gemini Helium（12月18日）是更便宜的档位；Gemini Titanium 仅向合作伙伴开放。",
+   "key": "Google"
+  },
+  {
+   "company": "Meta",
+   "company_zh": "Meta",
+   "country": "US",
+   "model": "Muse Wonder Full",
+   "released": "2026-10-12",
+   "aa": 46.5,
+   "arena": 1514,
+   "arena_model": "Muse Wonder",
+   "price_in": 4.0,
+   "open": false,
+   "note": "Strong on LMArena chat votes; now linking personal Muse agents.",
+   "note_zh": "在 LMArena 对话投票中表现强；正在把个人 Muse 智能体连接起来。",
+   "key": "Meta"
+  },
+  {
+   "company": "Moonshot AI (Kimi)",
+   "company_zh": "月之暗面（Kimi）",
+   "country": "CN",
+   "model": "Kimi K3.1 Pro",
+   "released": "2026-10",
+   "aa": 43.1,
+   "arena": 1488,
+   "arena_model": "Kimi K3",
+   "price_in": 0.23,
+   "open": true,
+   "note": "Top Chinese model on the index. Kimi K3.2 Flash (released 21–22 Dec, runs on Chinese chips) already scores 42.9.",
+   "note_zh": "该指数上排名最高的中国模型。Kimi K3.2 Flash（12月21–22日发布，可在国产芯片上运行）已获 42.9 分。",
+   "key": "Moonshot AI"
+  },
+  {
+   "company": "MiniMax",
+   "company_zh": "MiniMax",
+   "country": "CN",
+   "model": "MiniMax M4",
+   "released": "2026-12-03",
+   "aa": 42.7,
+   "arena": null,
+   "arena_model": "",
+   "price_in": 0.8,
+   "open": null,
+   "note": "2.74T parameters; built to run on Chinese chips.",
+   "note_zh": "2.74 万亿参数；为国产芯片设计。",
+   "key": "MiniMax"
+  },
+  {
+   "company": "Alibaba (Qwen)",
+   "company_zh": "阿里巴巴（通义千问）",
+   "country": "CN",
+   "model": "Qwen4 Max",
+   "released": "2026-11-16",
+   "aa": 39.2,
+   "arena": 1484,
+   "arena_model": "Qwen3.8 Max",
+   "price_in": 1.43,
+   "open": null,
+   "note": "Added to Tencent's WorkBuddy on 19 Dec; Alibaba also makes Zhenwu chips.",
+   "note_zh": "12月19日接入腾讯 WorkBuddy；阿里巴巴也自研真武芯片。",
+   "key": "Alibaba"
+  },
+  {
+   "company": "DeepSeek",
+   "company_zh": "深度求索（DeepSeek）",
+   "country": "CN",
+   "model": "DeepSeek V4.1 Flash 1214",
+   "released": "2026-12-14",
+   "aa": 37.7,
+   "arena": null,
+   "arena_model": "",
+   "price_in": 0.15,
+   "open": true,
+   "note": "Open weights (MIT); trained partly on Huawei Ascend; eyeing a ~$250B IPO.",
+   "note_zh": "开源权重（MIT 许可）；部分在华为昇腾上训练；计划以约 2500 亿美元估值上市。",
+   "key": "DeepSeek"
+  },
+  {
+   "company": "Zhipu AI (GLM)",
+   "company_zh": "智谱 AI（GLM）",
+   "country": "CN",
+   "model": "GLM 5.4",
+   "released": "2026-12-02",
+   "aa": 37.2,
+   "arena": 1483,
+   "arena_model": "GLM 5.3",
+   "price_in": 1.4,
+   "open": null,
+   "note": "Close behind DeepSeek on the index.",
+   "note_zh": "在该指数上紧随 DeepSeek 之后。",
+   "key": "Zhipu AI"
+  },
+  {
+   "company": "Mistral AI",
+   "company_zh": "Mistral AI",
+   "country": "EU",
+   "model": "Mistral 5 Flash",
+   "released": "2026-12-17",
+   "aa": 36.7,
+   "arena": null,
+   "arena_model": "",
+   "price_in": 0.084,
+   "open": true,
+   "note": "Europe's best; open weights, built with Nvidia; cheapest on this list.",
+   "note_zh": "欧洲最强；开源权重，与英伟达合作打造；本榜最便宜。",
+   "key": "Mistral AI"
+  }
+ ],
+ "also": [
+  {
+   "text": "xAI's Grok 4.7 scores 27.8 on a separate tracker (AI Race Scoreboard), below this top 10.",
+   "text_zh": "xAI 的 Grok 4.7 在另一个追踪网站（AI Race Scoreboard）得分 27.8，低于本前十名。"
+  },
+  {
+   "text": "Not yet scored: Tencent Hy4.1 Flash, GPT-Ada (partner-only), Gemini Titanium (partner-only).",
+   "text_zh": "尚未评分：腾讯 Hy4.1 Flash、GPT-Ada（仅合作伙伴）、Gemini Titanium（仅合作伙伴）。"
+  }
+ ],
+ "aa_rows": [
+  [
+   1,
+   "Claude Opus 5.6",
+   "max",
+   "Anthropic",
+   64.8,
+   "2026-12-21"
+  ],
+  [
+   2,
+   "Claude Opus 5.6",
+   "xhigh",
+   "Anthropic",
+   62.0,
+   "2026-12-21"
+  ],
+  [
+   3,
+   "Claude Fable 5.2",
+   "max",
+   "Anthropic",
+   61.6,
+   "2026-11-09"
+  ],
+  [
+   4,
+   "GPT-6.3 Astra",
+   "max",
+   "OpenAI",
+   61.5,
+   "2026-12-11"
+  ],
+  [
+   5,
+   "Claude Opus 5.6",
+   "high",
+   "Anthropic",
+   61.2,
+   "2026-12-21"
+  ],
+  [
+   6,
+   "Claude Sonnet 5.6",
+   "max",
+   "Anthropic",
+   59.1,
+   "2026-12-21"
+  ],
+  [
+   7,
+   "Gemini 4 Neon",
+   "xhigh",
+   "Google",
+   59.1,
+   "2026-11-18"
+  ],
+  [
+   8,
+   "Claude Fable 5.2",
+   "xhigh",
+   "Anthropic",
+   59.0,
+   "2026-11-09"
+  ],
+  [
+   9,
+   "GPT-6.3 Astra",
+   "xhigh",
+   "OpenAI",
+   58.9,
+   "2026-12-11"
+  ],
+  [
+   10,
+   "Claude Opus 5.6",
+   "medium",
+   "Anthropic",
+   58.9,
+   "2026-12-21"
+  ],
+  [
+   11,
+   "Claude Opus 5.6",
+   "low",
+   "Anthropic",
+   58.7,
+   "2026-12-21"
+  ],
+  [
+   12,
+   "Claude Fable 5.2",
+   "high",
+   "Anthropic",
+   58.0,
+   "2026-11-09"
+  ],
+  [
+   13,
+   "GPT-6.3 Astra",
+   "high",
+   "OpenAI",
+   57.6,
+   "2026-12-11"
+  ],
+  [
+   14,
+   "Claude Sonnet 5.6",
+   "xhigh",
+   "Anthropic",
+   57.4,
+   "2026-12-21"
+  ],
+  [
+   15,
+   "Gemini 4 Neon",
+   "high",
+   "Google",
+   56.8,
+   "2026-11-18"
+  ],
+  [
+   16,
+   "Claude Opus 5.5",
+   "max",
+   "Anthropic",
+   55.1,
+   "2026-09-22"
+  ],
+  [
+   17,
+   "Gemini 4 Carbon",
+   "high",
+   "Google",
+   55.1,
+   "2026-10-28"
+  ],
+  [
+   18,
+   "Gemini Helium",
+   "xhigh",
+   "Google",
+   54.8,
+   "2026-12-18"
+  ],
+  [
+   19,
+   "Claude Sonnet 5.6",
+   "high",
+   "Anthropic",
+   54.3,
+   "2026-12-21"
+  ],
+  [
+   20,
+   "GPT-6.2 Sol",
+   "max",
+   "OpenAI",
+   53.8,
+   "2026-11-17"
+  ],
+  [
+   21,
+   "GPT-6.3 Astra",
+   "medium",
+   "OpenAI",
+   53.7,
+   "2026-12-11"
+  ],
+  [
+   22,
+   "Claude Opus 5.5",
+   "xhigh",
+   "Anthropic",
+   53.6,
+   "2026-09-22"
+  ],
+  [
+   23,
+   "Claude Fable 5.2",
+   "medium",
+   "Anthropic",
+   53.5,
+   "2026-11-09"
+  ],
+  [
+   24,
+   "Gemini 4 Carbon",
+   "medium",
+   "Google",
+   53.4,
+   "2026-10-28"
+  ],
+  [
+   25,
+   "Claude Sonnet 5.5",
+   "max",
+   "Anthropic",
+   52.0,
+   "2026-09-28"
+  ],
+  [
+   26,
+   "GPT-6.2 Sol",
+   "xhigh",
+   "OpenAI",
+   51.8,
+   "2026-11-17"
+  ],
+  [
+   27,
+   "GPT-6.2 Sol",
+   "high",
+   "OpenAI",
+   51.1,
+   "2026-11-17"
+  ],
+  [
+   28,
+   "Claude Fable 5.2",
+   "low",
+   "Anthropic",
+   50.6,
+   "2026-11-09"
+  ],
+  [
+   29,
+   "Gemini 4 Neon",
+   "medium",
+   "Google",
+   50.5,
+   "2026-11-18"
+  ],
+  [
+   30,
+   "Gemini 4 Carbon",
+   "low",
+   "Google",
+   50.2,
+   "2026-10-28"
+  ],
+  [
+   31,
+   "Gemini 4 Hydrogen",
+   "xhigh",
+   "Google",
+   49.9,
+   "2026-11-12"
+  ],
+  [
+   32,
+   "Gemini Helium",
+   "high",
+   "Google",
+   49.8,
+   "2026-12-18"
+  ],
+  [
+   33,
+   "Claude Sonnet 5.6",
+   "medium",
+   "Anthropic",
+   49.1,
+   "2026-12-21"
+  ],
+  [
+   34,
+   "GPT-6.2 Sol",
+   "medium",
+   "OpenAI",
+   47.9,
+   "2026-11-17"
+  ],
+  [
+   35,
+   "Claude Opus 5.5",
+   "high",
+   "Anthropic",
+   47.6,
+   "2026-09-22"
+  ],
+  [
+   36,
+   "GPT-6.1 Terra",
+   "max",
+   "OpenAI",
+   47.0,
+   "2026-10-26"
+  ],
+  [
+   37,
+   "Gemini 4 Hydrogen",
+   "high",
+   "Google",
+   46.8,
+   "2026-11-12"
+  ],
+  [
+   38,
+   "Muse Wonder Full",
+   "max",
+   "Meta",
+   46.5,
+   "2026-10-12"
+  ],
+  [
+   39,
+   "Claude Sonnet 5.5",
+   "xhigh",
+   "Anthropic",
+   46.4,
+   "2026-09-28"
+  ],
+  [
+   40,
+   "Claude Sonnet 5.6",
+   "low",
+   "Anthropic",
+   45.9,
+   "2026-12-21"
+  ],
+  [
+   41,
+   "Claude Opus 5.5",
+   "medium",
+   "Anthropic",
+   44.7,
+   "2026-09-22"
+  ],
+  [
+   42,
+   "Kimi K3.1 Pro",
+   "max",
+   "Moonshot AI",
+   43.1,
+   "2026-10-23"
+  ],
+  [
+   43,
+   "Kimi K3.2 Flash",
+   "max",
+   "Moonshot AI",
+   42.9,
+   "2026-12-21"
+  ],
+  [
+   44,
+   "MiniMax M4",
+   "max",
+   "MiniMax",
+   42.7,
+   "2026-12-03"
+  ],
+  [
+   45,
+   "GPT-6.1 Terra",
+   "xhigh",
+   "OpenAI",
+   41.1,
+   "2026-10-26"
+  ],
+  [
+   46,
+   "Gemini Helium",
+   "medium",
+   "Google",
+   39.9,
+   "2026-12-18"
+  ],
+  [
+   47,
+   "Muse Wonder",
+   "max",
+   "Meta",
+   39.9,
+   "2026-10-12"
+  ],
+  [
+   48,
+   "Qwen4 Max",
+   "xhigh",
+   "Alibaba",
+   39.2,
+   "2026-11-16"
+  ],
+  [
+   49,
+   "Gemini 4 Neon",
+   "low",
+   "Google",
+   38.8,
+   "2026-11-18"
+  ],
+  [
+   50,
+   "GPT-6.3 Astra",
+   "low",
+   "OpenAI",
+   38.6,
+   "2026-12-11"
+  ],
+  [
+   51,
+   "GPT-6.1 Terra",
+   "high",
+   "OpenAI",
+   37.9,
+   "2026-10-26"
+  ],
+  [
+   52,
+   "Claude Sonnet 5.5",
+   "high",
+   "Anthropic",
+   37.7,
+   "2026-09-28"
+  ],
+  [
+   52,
+   "DeepSeek V4.1 Flash 1214",
+   "max",
+   "DeepSeek",
+   37.7,
+   "2026-12-14"
+  ],
+  [
+   54,
+   "SubQ Savant 1.5",
+   "max",
+   "Subquadratic",
+   37.4,
+   "2026-12-21"
+  ],
+  [
+   55,
+   "GLM 5.4",
+   "max",
+   "Zhipu AI",
+   37.2,
+   "2026-12-02"
+  ],
+  [
+   56,
+   "Muse Ember 1.1",
+   "max",
+   "Meta",
+   37.1,
+   "2026-12-08"
+  ],
+  [
+   57,
+   "MiniMax M4",
+   "low",
+   "MiniMax",
+   36.9,
+   "2026-12-03"
+  ],
+  [
+   58,
+   "Mistral 5 Flash",
+   "max",
+   "Mistral AI",
+   36.7,
+   "2026-12-17"
+  ],
+  [
+   59,
+   "Step 5",
+   "",
+   "StepFun",
+   36.5,
+   "2026-11-30"
+  ],
+  [
+   60,
+   "Muse Wonder",
+   "high",
+   "Meta",
+   36.1,
+   "2026-10-12"
+  ]
+ ],
+ "arena_rows": [
+  [
+   1,
+   "GPT-6.3 Astra",
+   "max",
+   "OpenAI",
+   1552
+  ],
+  [
+   2,
+   "Gemini 4 Carbon",
+   "high",
+   "Google",
+   1528
+  ],
+  [
+   3,
+   "Gemini 4 Argon",
+   "high",
+   "Google",
+   1523
+  ],
+  [
+   4,
+   "Gemini 4 Neon",
+   "xhigh",
+   "Google",
+   1514
+  ],
+  [
+   5,
+   "Muse Wonder",
+   "max",
+   "Meta",
+   1514
+  ],
+  [
+   6,
+   "Claude Fable 5.2",
+   "max",
+   "Anthropic",
+   1506
+  ],
+  [
+   7,
+   "Claude Fable 5",
+   "high",
+   "Anthropic",
+   1504
+  ],
+  [
+   8,
+   "Claude Opus 5.5",
+   "high",
+   "Anthropic",
+   1503
+  ],
+  [
+   9,
+   "Claude Opus 4.6",
+   "high",
+   "Anthropic",
+   1503
+  ],
+  [
+   10,
+   "Claude Fable 5.1",
+   "max",
+   "Anthropic",
+   1501
+  ],
+  [
+   10,
+   "Claude Opus 4.7",
+   "high",
+   "Anthropic",
+   1501
+  ],
+  [
+   12,
+   "Muse Spark 1.3",
+   "max",
+   "Meta",
+   1498
+  ],
+  [
+   13,
+   "Gemini 3.8 Flash",
+   "high",
+   "Google",
+   1497
+  ],
+  [
+   14,
+   "Gemini Helium",
+   "xhigh",
+   "Google",
+   1497
+  ],
+  [
+   15,
+   "Claude Opus 4.6",
+   "",
+   "Anthropic",
+   1496
+  ],
+  [
+   16,
+   "Gemini 4 Hydrogen",
+   "xhigh",
+   "Google",
+   1495
+  ],
+  [
+   17,
+   "Claude Opus 4.7",
+   "",
+   "Anthropic",
+   1494
+  ],
+  [
+   18,
+   "Muse Spark 1.2",
+   "xhigh",
+   "Meta",
+   1493
+  ],
+  [
+   19,
+   "Muse Spark 1.1",
+   "",
+   "Meta",
+   1492
+  ],
+  [
+   20,
+   "Gemini 3.7 Flash",
+   "high",
+   "Google",
+   1490
+  ],
+  [
+   21,
+   "Claude Opus 5",
+   "high",
+   "Anthropic",
+   1490
+  ],
+  [
+   21,
+   "Muse Spark",
+   "",
+   "Meta",
+   1490
+  ],
+  [
+   23,
+   "Claude Opus 5",
+   "max",
+   "Anthropic",
+   1489
+  ],
+  [
+   24,
+   "Kimi K3",
+   "max",
+   "Moonshot AI",
+   1488
+  ],
+  [
+   25,
+   "Gemini 3.1 Pro",
+   "",
+   "Google",
+   1487
+  ],
+  [
+   26,
+   "Gemini 3 Pro",
+   "",
+   "Google",
+   1486
+  ],
+  [
+   27,
+   "GPT-5.6 Sol",
+   "xhigh",
+   "OpenAI",
+   1485
+  ],
+  [
+   28,
+   "Kimi K3.1 Pro",
+   "max",
+   "Moonshot AI",
+   1485
+  ],
+  [
+   29,
+   "Qwen3.8 Max",
+   "",
+   "Alibaba",
+   1484
+  ],
+  [
+   30,
+   "GLM 5.3",
+   "max",
+   "Zhipu AI",
+   1483
+  ]
+ ],
+ "aa_rows_note": "Top 60 of 110 configurations listed by BenchLeader (23 Dec 2026); lower-scoring models are not included."
+}

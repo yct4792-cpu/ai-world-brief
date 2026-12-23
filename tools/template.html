@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI World Brief</title>
+<script>try{var L=localStorage.getItem('aib-lang');if(L==='zh'){document.documentElement.setAttribute('data-lang','zh');document.documentElement.lang='zh-Hans';}}catch(e){}</script>
+<meta name="theme-color" content="#2b1d6b">
+<link rel="manifest" href="{{BASE}}/manifest.json">
+<link rel="icon" href="{{BASE}}/icon-192.png">
+<link rel="apple-touch-icon" href="{{BASE}}/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+:root{--bg:#f4f3fa;--card:#ffffff;--ink:#16141f;--muted:#5f5b70;--line:#e6e3f0;--acc:#5b3fd6;--soft:#efecfb;
+--blue:#2f6fe0;--bluebg:#e8f0fe;--purple:#6a4ce2;--purplebg:#efeafd;--amber:#a65f00;--ambg:#fff3dc;--teal:#00876f;--tealbg:#dcf5ef;--green:#2e8b3e;--greenbg:#e5f6e8;--red:#d23b3b;--redbg:#fdeaea;--orange:#e5651c;--orangebg:#fff0e5;
+--hero1:#5b3fd6;--hero2:#24165e;--nav:#ffffff}
+@media (prefers-color-scheme: dark){:root{--bg:#0d0b16;--card:#17142a;--ink:#efedf8;--muted:#a7a2c0;--line:#2b2645;--acc:#a993ff;--soft:#221d3d;
+--blue:#7fb0ff;--bluebg:#16233f;--purple:#b7a4ff;--purplebg:#251d45;--amber:#f2b84b;--ambg:#33270f;--teal:#4fd6b8;--tealbg:#0f2f29;--green:#6fd67f;--greenbg:#12301a;--red:#ff7b7b;--redbg:#3a1717;--orange:#ff9a5c;--orangebg:#3a2212;
+--hero1:#3d2aa3;--hero2:#140d38;--nav:#13101f}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;line-height:1.55;font-size:16px;padding-bottom:calc(74px + env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
+html[data-lang=en] .zh,html[data-lang=zh] .en{display:none!important}
+input.tab{position:absolute;opacity:0;pointer-events:none}
+header .hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 18px}
+header .in{max-width:760px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.kick{font-size:11.5px;letter-spacing:1px;opacity:.85;text-transform:uppercase}
+.lang{flex:0 0 auto;display:flex;border:1px solid rgba(255,255,255,.5);border-radius:20px;overflow:hidden}
+.lang button{background:transparent;color:#fff;border:0;padding:7px 13px;font-weight:700;font-size:13px;cursor:pointer}
+html[data-lang=en] .lang .b-en,html[data-lang=zh] .lang .b-zh{background:#fff;color:var(--hero2)}
+.hl{font-size:22px;font-weight:800;line-height:1.3;margin-top:8px}
+.sub{font-size:13.5px;opacity:.88;margin-top:6px}
+main{max-width:760px;margin:0 auto;padding:14px 12px 8px}
+.panel{display:none;animation:fade .2s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+#t1:checked~main #p1,#t2:checked~main #p2,#t3:checked~main #p3,#t4:checked~main #p4,#t5:checked~main #p5,#t6:checked~main #p6{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+h2{font-size:18px;margin:0 0 12px;line-height:1.35}
+h3{font-size:16.5px;margin:0;line-height:1.4}
+.label{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:800}
+.small{font-size:13px;color:var(--muted)}
+.body p{margin:0 0 12px;font-size:16px}
+.body ul,.body ol{margin:0 0 12px;padding-left:22px;font-size:16px}
+.body li{margin-bottom:7px}
+.src{font-size:12.5px;color:var(--muted);margin:4px 0 12px;padding-left:10px;border-left:3px solid var(--line)}
+.co{border-radius:14px;padding:11px 13px;margin:0 0 10px;font-size:15.5px}
+.co p{margin:0}
+.co.facts{background:var(--bluebg)}.co.facts>p>b:first-child{color:var(--blue)}
+.co.why{background:var(--purplebg)}.co.why>p>b:first-child{color:var(--purple)}
+.co.caveat{background:var(--ambg)}.co.caveat>p>b:first-child{color:var(--amber)}
+.co.watch{background:var(--tealbg)}.co.watch>p>b:first-child{color:var(--teal)}
+.co.update{background:var(--greenbg)}.co.update>p>b:first-child{color:var(--green)}
+figure{margin:8px 0 14px}
+figure a{display:block}
+figure img{width:100%;height:auto;display:block;border-radius:12px;background:#fff;border:1px solid var(--line)}
+figcaption{font-size:14px;margin-top:8px;background:var(--soft);border-radius:10px;padding:8px 10px}
+figcaption b{color:var(--acc)}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{position:relative;padding:12px 12px 12px 50px;margin-bottom:8px;border-radius:14px;font-size:15.5px;background:var(--c2)}
+.tl li:before{content:attr(data-n);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--c1);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.tl li>b:first-child{color:var(--c1)}
+.k1{--c1:var(--blue);--c2:var(--bluebg)}.k2{--c1:var(--orange);--c2:var(--orangebg)}.k3{--c1:var(--purple);--c2:var(--purplebg)}.k4{--c1:var(--teal);--c2:var(--tealbg)}.k5{--c1:var(--red);--c2:var(--redbg)}.k6{--c1:var(--green);--c2:var(--greenbg)}
+.note{background:var(--ambg);border-radius:14px;padding:11px 13px;margin-bottom:12px;font-size:15px}
+.note b{color:var(--amber)}
+.glance{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.gl{border-radius:14px;padding:10px 6px;text-align:center;background:var(--c2)}
+.gl .v{font-size:24px;font-weight:800;line-height:1.1;color:var(--c1)}
+.gl .t{font-size:12px;margin-top:2px;color:var(--muted)}
+.bars .br{display:grid;grid-template-columns:104px 1fr 28px;align-items:center;gap:8px;margin:9px 0;font-size:14px}
+.bars .tr{height:14px;border-radius:8px;background:var(--soft);overflow:hidden}
+.bars .fl{height:100%;border-radius:8px;background:var(--c1)}
+.bars b{text-align:right;color:var(--c1)}
+details.dev{border-left:5px solid var(--c1);padding:0}
+details.dev>summary{list-style:none;cursor:pointer;padding:14px 14px 12px;display:flex;gap:10px;align-items:flex-start}
+details.dev>summary::-webkit-details-marker{display:none}
+details.dev>summary .dn{flex:0 0 30px;height:30px;border-radius:10px;background:var(--c1);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+details.dev>summary .st{flex:1;min-width:0}
+details.dev>summary .chev{flex:0 0 auto;color:var(--muted);font-size:20px;transition:transform .2s;line-height:1.2}
+details.dev[open]>summary .chev{transform:rotate(90deg)}
+details.dev .db{padding:0 14px 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.chip{display:inline-block;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;background:var(--c2);color:var(--c1)}
+.rg{border-radius:14px;padding:12px 13px;margin-bottom:10px;border-left:5px solid var(--c1);background:var(--c2)}
+.rg .rn{font-weight:800;font-size:16px;margin-bottom:4px}
+.rg p{margin:0;font-size:15.5px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.num{border-radius:14px;padding:12px;background:var(--c2)}
+.num .v{font-size:21px;font-weight:800;color:var(--c1);line-height:1.15;word-break:break-word}
+.num .t{font-size:13.5px;margin-top:4px}
+.watch{list-style:none;padding:0;margin:0}
+.watch li{padding:11px 12px 11px 42px;position:relative;border-radius:12px;background:var(--tealbg);margin-bottom:8px;font-size:15.5px}
+.watch li:before{content:"👀";position:absolute;left:12px;top:11px}
+.heat{width:100%;border-collapse:separate;border-spacing:3px;font-size:12.5px}
+.heat th{font-weight:700;color:var(--muted);font-size:11px;padding:2px;line-height:1.2}
+.heat td{text-align:center;border-radius:6px;padding:7px 2px;font-weight:700}
+.heat td.tn{text-align:left;padding-left:2px;white-space:nowrap;background:transparent!important;color:var(--ink)}
+.heat th.cur{color:var(--acc)}
+.lbbar{display:grid;grid-template-columns:20px 104px 1fr 40px;align-items:center;gap:6px;margin:8px 0;font-size:13.5px}
+.lbbar .rk{font-weight:800;color:var(--muted);text-align:right}
+.lbbar .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.lbbar .tr{height:16px;border-radius:8px;background:var(--soft);overflow:hidden}
+.lbbar .fl{height:100%;border-radius:8px;background:var(--c1)}
+.lbbar b{text-align:right;color:var(--c1)}
+.mc{border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;border-left:5px solid var(--c1)}
+.mc .mh{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.mc .mn{font-weight:800;font-size:16px}
+.mc .rkb{flex:0 0 auto;font-weight:800;color:#fff;background:var(--c1);border-radius:8px;padding:1px 8px;font-size:13px}
+.mc .ms{font-size:13.5px;color:var(--muted);margin-top:2px}
+.mc .mg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0 6px}
+.mc .mg div{background:var(--c2);border-radius:10px;padding:6px 4px;text-align:center}
+.mc .mg b{display:block;font-size:16px;color:var(--c1)}
+.mc .mg span{font-size:11px;color:var(--muted)}
+.mc .mt{font-size:14.5px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:middle;background:var(--c1)}
+.US{--c1:var(--blue);--c2:var(--bluebg)}.CN{--c1:var(--red);--c2:var(--redbg)}.EU{--c1:var(--teal);--c2:var(--tealbg)}.AP{--c1:var(--orange);--c2:var(--orangebg)}.GL{--c1:var(--purple);--c2:var(--purplebg)}
+.gap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:12px}
+a.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;color:inherit;text-decoration:none}
+a.row:last-child{border-bottom:0}
+a.row .rt{flex:1;min-width:0}
+a.row .rd{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.3px}
+a.row:after{content:"›";color:var(--muted);font-size:22px}
+a.row.cur{background:var(--soft);border-radius:10px;padding-left:8px;padding-right:8px}
+.oldbar{display:block;background:var(--ambg);color:var(--amber);border-radius:12px;padding:11px 12px;margin-bottom:12px;font-weight:700;font-size:14px;text-decoration:none}
+.pick{font-size:15px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;text-decoration:none;display:inline-block;margin:6px 6px 0 0}
+input[type=date],input[type=search]{font-size:16px;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+input[type=search]{width:100%}
+.go{display:block;color:var(--acc);font-weight:700;font-size:14.5px;margin-top:10px;cursor:pointer}
+.tip{font-size:12.5px;color:var(--muted);margin:0 0 10px 4px}
+.sheet{display:none;position:fixed;inset:0;z-index:50}
+.sheet.open,.sheet:target{display:block}
+.shade{position:absolute;inset:0;background:rgba(10,6,30,.5)}
+.sp{position:absolute;left:0;right:0;top:calc(36px + env(safe-area-inset-top));bottom:0;background:var(--card);border-radius:22px 22px 0 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px calc(120px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+.sph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;position:sticky;top:0;background:var(--card);padding:16px 0 10px;z-index:1}
+.x{flex:0 0 38px;height:38px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--ink);font-size:18px;font-weight:700}
+.sm{padding:10px 0;border-bottom:1px solid var(--line)}
+.smh{display:flex;gap:8px;align-items:baseline}
+.smr{font-weight:800;color:var(--c1);min-width:36px}
+.smn{flex:1;font-weight:700}
+.sm b,.ar b{color:var(--c1)}
+.sm .tr{height:10px;border-radius:6px;background:var(--soft);margin:6px 0;overflow:hidden}
+.sm .fl{height:100%;background:var(--c1);border-radius:6px}
+.sms{font-size:12.5px;color:var(--muted);margin-top:2px}
+.ar{display:flex;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+a.mc{display:block;color:inherit;text-decoration:none;cursor:pointer}
+a.mc:active{transform:scale(.99)}
+.mc .more{margin-top:8px;font-weight:700;font-size:13.5px;color:var(--c1)}
+body.noscroll{overflow:hidden}
+</style>
+</head>
+<body>
+<input class="tab" type="radio" name="tab" id="t1" checked>
+<input class="tab" type="radio" name="tab" id="t2">
+<input class="tab" type="radio" name="tab" id="t3">
+<input class="tab" type="radio" name="tab" id="t4">
+<input class="tab" type="radio" name="tab" id="t5">
+<input class="tab" type="radio" name="tab" id="t6">
+
+<header><div class="hero"><div class="in">
+<div class="top"><div class="kick"><span class="en">AI World Brief</span><span class="zh">AI 世界简报</span> · {{EDITION}}</div>
+<div class="lang"><button type="button" class="b-en" data-l="en">EN</button><button type="button" class="b-zh" data-l="zh">中文</button></div></div>
+<div class="hl">{{HEADLINE}}</div>
+<div class="sub">{{SUBLINE}}</div>
+</div></div></header>
+
+<main>
+{{BANNER}}
+<section class="panel" id="p1">
+{{ZHMISSING}}
+{{NOTE}}
+<div class="glance">{{GLANCE}}</div>
+<div class="card"><h2>⚡ <span class="en">5 things to know</span><span class="zh">五件要事</span></h2><ol class="tl">{{TLDR}}</ol></div>
+<div class="card"><h2>🗺️ <span class="en">Where today's stories happened</span><span class="zh">今日新闻分布</span></h2><div class="bars">{{REGBARS}}</div><div class="small"><span class="en">In-depth stories tagged to each region (a story can count for more than one).</span><span class="zh">按地区统计的深度报道数量（一则新闻可涉及多个地区）。</span></div></div>
+<div class="card"><div class="label" style="color:var(--orange)">📖 <span class="en">Story of the day</span><span class="zh">今日焦点</span></div><h3 style="margin-top:6px">{{STORY_TITLE}}</h3><label for="t2" class="go"><span class="en">Read the story and today's concept →</span><span class="zh">阅读焦点故事和今日概念 →</span></label></div>
+<div class="card"><h2>🔢 <span class="en">In numbers</span><span class="zh">数字速览</span></h2><div class="nums">{{NUMS_TOP}}</div><label for="t5" class="go"><span class="en">All numbers, trends and what to watch →</span><span class="zh">全部数字、趋势和关注点 →</span></label></div>
+<div class="card"><h2>🏆 <span class="en">Top AI models right now</span><span class="zh">当前领先的 AI 模型</span></h2>{{LB_MINI}}<label for="t4" class="go"><span class="en">See the top 10 AI companies →</span><span class="zh">查看前十大 AI 公司 →</span></label></div>
+<div class="card"><h2>🕒 <span class="en">Recent briefs</span><span class="zh">最近简报</span></h2>{{RECENT}}<label for="t6" class="go"><span class="en">See all {{COUNT}} editions →</span><span class="zh">查看全部 {{COUNT}} 期 →</span></label></div>
+</section>
+
+<section class="panel" id="p2">
+<div class="card body"><div class="label" style="color:var(--orange)">📖 <span class="en">Story of the day</span><span class="zh">今日焦点</span></div><h2 style="margin-top:6px">{{STORY_TITLE}}</h2>{{STORY}}</div>
+<div class="card body"><div class="label" style="color:var(--purple)">🧠 <span class="en">Learn the concept</span><span class="zh">概念讲解</span></div><h2 style="margin-top:6px">{{CONCEPT_TITLE}}</h2>{{CONCEPT}}</div>
+{{EXTRAS}}
+</section>
+
+<section class="panel" id="p3">
+<div class="tip"><span class="en">Tap a story to open it.</span><span class="zh">点按标题展开全文。</span></div>
+{{DEVS}}
+<div class="card"><h2>🌏 <span class="en">By region</span><span class="zh">各地区动态</span></h2>{{REGIONS}}</div>
+</section>
+
+<section class="panel" id="p4">
+{{MODELS}}
+</section>
+
+<section class="panel" id="p5">
+<div class="card"><h2>🔢 <span class="en">Numbers to know</span><span class="zh">关键数字</span></h2><div class="nums">{{NUMS}}</div></div>
+<div class="card"><h2>👀 <span class="en">What to watch</span><span class="zh">值得关注</span></h2><ul class="watch">{{WATCH}}</ul></div>
+<div class="card"><h2>📈 <span class="en">Topic tracker</span><span class="zh">话题热度追踪</span></h2>
+<div class="small" style="margin-bottom:8px"><span class="en">How often each topic came up in recent briefs. Darker = more mentions.</span><span class="zh">各话题在最近几期简报中被提及的次数，颜色越深提及越多。</span></div>
+<div style="overflow-x:auto">{{HEAT}}</div></div>
+<div class="card"><h2>🧭 <span class="en">How to read this brief</span><span class="zh">阅读说明</span></h2><div class="body">{{HOWTO}}</div><div class="src" style="margin:0"><span class="en">Sources: </span><span class="zh">来源：</span>{{SOURCES}}</div></div>
+</section>
+
+<section class="panel" id="p6">
+<div class="card">
+<h2>📅 <span class="en">Pick a date</span><span class="zh">选择日期</span></h2>
+<input type="date" id="pickDate">
+<div id="pickOut" class="small" style="margin-top:8px"></div>
+</div>
+<div class="card">
+<h2>🔎 <span class="en">Search past briefs</span><span class="zh">搜索往期简报</span></h2>
+<input type="search" id="q" placeholder="Nvidia, DeepSeek, 芯片…" autocomplete="off">
+<div id="qOut" class="small" style="margin-top:8px"></div>
+</div>
+<div class="card"><h2><span class="en">All editions</span><span class="zh">全部简报</span> ({{COUNT}})</h2>{{ARCHIVE}}</div>
+</section>
+<div class="small" style="text-align:center;margin:14px 0 6px"><span class="en">From your AI World Brief emails · updated {{BUILT}} MYT<br>{{NEXT_EN}}Sources are named, not linked. Company claims are marked as claims.</span><span class="zh">内容来自你的 AI 世界简报邮件 · 更新于 {{BUILT}}（马来西亚时间）<br>{{NEXT_ZH}}来源只列名称，不附链接。公司自述的说法会注明。中文为翻译，图表上的文字保留英文。</span></div>
+</main>
+
+<style>
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:10}
+nav label{flex:1;min-width:0;text-align:center;font-size:11px;color:var(--muted);cursor:pointer;padding:4px 0;border-radius:12px;user-select:none;white-space:nowrap}
+nav label>span:first-child{display:block;font-size:20px;line-height:1.2}
+#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6]{color:var(--acc);font-weight:700;background:var(--soft)}
+</style>
+<nav>
+<label for="t1"><span>🏠</span><span class="en">Today</span><span class="zh">今日</span></label>
+<label for="t2"><span>📖</span><span class="en">Story</span><span class="zh">焦点</span></label>
+<label for="t3"><span>🔬</span><span class="en">News</span><span class="zh">新闻</span></label>
+<label for="t4"><span>🏆</span><span class="en">Models</span><span class="zh">模型榜</span></label>
+<label for="t5"><span>👀</span><span class="en">Watch</span><span class="zh">关注</span></label>
+<label for="t6"><span>📅</span><span class="en">History</span><span class="zh">往期</span></label>
+</nav>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('{{BASE}}/sw.js').catch(function(){});}
+document.querySelectorAll('nav label, label.go').forEach(function(l){l.addEventListener('click',function(){window.scrollTo(0,0);});});
+function closeSheets(){document.querySelectorAll('.sheet.open').forEach(function(x){x.classList.remove('open');});document.body.classList.remove('noscroll');if(location.hash&&location.hash.indexOf('#co')===0){history.replaceState(null,'',location.pathname);}}
+document.querySelectorAll('[data-sheet]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();var s=document.getElementById(a.dataset.sheet);if(!s)return;s.classList.add('open');document.body.classList.add('noscroll');var p=s.querySelector('.sp');if(p)p.scrollTop=0;});});
+document.querySelectorAll('[data-close]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheets();});
+document.querySelectorAll('nav label').forEach(function(l){l.addEventListener('click',closeSheets);});
+function lang(){return document.documentElement.getAttribute('data-lang')||'en';}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.l;
+document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l==='zh'?'zh-Hans':'en';try{localStorage.setItem('aib-lang',l);}catch(e){}
+if(window._aibRefresh)window._aibRefresh();});});
+(function(){var cur="{{CUR_ID}}",list=[],dIn=document.getElementById('pickDate'),out=document.getElementById('pickOut'),q=document.getElementById('q'),qo=document.getElementById('qOut');
+function url(x){return (list.length&&x.id===list[0].id)?'{{BASE}}/':'{{BASE}}/archive/'+x.id+'.html';}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function zh(){return lang()==='zh';}
+function sess(x){return x.session==='SAMPLE'?(zh()?'样刊':'Sample'):(zh()?(x.session==='AM'?'早间':'晚间'):x.session);}
+function sh(x){return zh()&&x.short_zh?x.short_zh:x.short;}
+dIn.value=cur.slice(0,10);
+fetch('{{BASE}}/editions.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){list=j;
+if(list.length){dIn.min=list[list.length-1].date;dIn.max=list[0].date;}show();}).catch(function(){out.textContent=zh()?'联网后可使用日期选择，下方列表仍可用。':'Open the app online to use the date picker; the list below still works.'});
+function show(){if(!list.length)return;var day=list.filter(function(x){return x.date===dIn.value});
+if(!day.length){out.textContent=(zh()?'该日没有简报。已保存日期：':'No edition saved for that day. Saved days run from ')+list[list.length-1].date+(zh()?' 至 ':' to ')+list[0].date+'.';return;}
+out.innerHTML=day.map(function(x){return '<a class="pick" href="'+url(x)+'">'+esc(sess(x))+' · '+esc(sh(x))+'</a>';}).join('');}
+function search(){var t=q.value.trim().toLowerCase();if(t.length<2){qo.innerHTML='';return;}
+var hits=list.filter(function(x){return (x.text+' '+(x.text_zh||'')).toLowerCase().indexOf(t)>=0;});
+qo.innerHTML=hits.length?hits.map(function(x){return '<a class="row" href="'+url(x)+'"><span class="rt"><span class="rd">'+esc(x.date)+' · '+esc(sess(x))+'</span><br>'+esc(sh(x))+'</span></a>';}).join(''):(zh()?'还没有简报提到这个词。':'No brief mentions that yet.');}
+dIn.addEventListener('change',show);q.addEventListener('input',search);
+window._aibRefresh=function(){show();search();};
+})();
+/* Keep the tab bar clear of anything that floats over it (e.g. Netlify's toolbar, browser bars). */
+(function(){var nav=document.querySelector('nav');if(!nav)return;
+function fix(){nav.style.paddingBottom='';var lift=0;
+nav.querySelectorAll('label').forEach(function(l){var b=l.getBoundingClientRect();
+[[b.left+b.width/2,b.top+b.height/2],[b.left+6,b.top+6],[b.right-6,b.top+6]].forEach(function(pt){
+var el=document.elementFromPoint(pt[0],pt[1]);
+if(el&&!nav.contains(el)&&el!==document.body&&el!==document.documentElement){var o=el.getBoundingClientRect();
+if(o.height<window.innerHeight*0.5){lift=Math.max(lift,window.innerHeight-o.top+8);}}});});
+lift=Math.min(lift,180);if(lift){nav.style.paddingBottom='calc('+lift+'px + env(safe-area-inset-bottom))';}document.body.style.paddingBottom=(nav.offsetHeight+12)+'px';}
+window.addEventListener('load',fix);window.addEventListener('resize',fix);
+[600,1500,3000,6000].forEach(function(t){setTimeout(fix,t);});
+new MutationObserver(function(){setTimeout(fix,300);}).observe(document.body,{childList:true});})();
+</script>
+</body>
+</html>

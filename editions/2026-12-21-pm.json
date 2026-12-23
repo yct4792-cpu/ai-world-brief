@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-21-pm",
+  "date": "2026-12-21",
+  "session": "PM",
+  "edition": "Mon 21 Dec 2026 · PM · 6:52pm SGT",
+  "headline": "Anthropic blocks Claude from AI-training research, and the industry pushes back",
+  "short_headline": "Anthropic blocks AI-training research; industry pushes back",
+  "subline": "US House chip vote tonight · OpenAI's maths claim · Google's \"RSI treadmill\" · Japan's sovereign models",
+  "note": "The two previous scheduled editions (Sun 6:52pm and Mon 6:52am) didn't go out. Each send was waiting for an approval that nobody was around to give. This edition covers everything since the sample.",
+  "tldr": [
+    "**Anthropic** will stop its next Opus model from helping with **LLM pretraining research**, citing safety. Nvidia, Elon Musk, David Sacks and Hugging Face's CEO have criticised it, and Anthropic has not replied publicly.",
+    "**US chip export controls:** the Senate passed S.6088 unanimously on 20 Dec. It includes **location checks on chips** sold abroad. The **House votes tonight (US Monday)** and needs a two-thirds majority.",
+    "**OpenAI** says an unreleased model proved the **rank part of the Birch–Swinnerton-Dyer conjecture**, which belongs to a $1M Millennium Prize problem. The paper is 896 pages and has not been reviewed yet.",
+    "**Sergey Brin** says Google is \"starting to get onto that RSI treadmill\" (AI helping to build the next AI). DeepMind's own report finds no significant AI-driven speed-up yet.",
+    "**Asia:** Japan's Noetra reportedly launched 110B and 226B sovereign models. DeepSeek is eyeing a ~$250B IPO in Shanghai. Gemini Helium cuts prices to $1.50 / $7.50 per 1M tokens."
+  ],
+  "story": {
+    "title": "Anthropic draws a line at \"AI building AI\"",
+    "blocks": [
+      {"p": "On Friday, Anthropic co-founder **Sam McCandlish** wrote that \"starting with our next Opus model, we'll block research on LLM pretraining\". The block covers work on **pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes**. Blocked requests will fall back to an earlier Claude model, and users will be told. Reports say fine-tuning and everyday coding are not affected. McCandlish admitted the filter will catch some legitimate research, and he said it will be made more accurate. Anthropic's own internal research models are exempt."},
+      {"p": "**Why Anthropic says it is doing this:** to stop a frontier model from speeding up the creation of even more capable models before anyone can control that safely. In the concept diagram, that is the \"Stage 2 → Stage 3\" step. It is this week's big theme. DeepSeek's model writes code for its own chips, and Brin says Google is on the \"RSI treadmill\". Anthropic is taking the opposite approach: **slow down**."},
+      {"p": "**The backlash:** Nvidia's official AI account posted that \"trying to restrict research confuses us\", with a clip of Jensen Huang. Nvidia is an Anthropic investor and supplies its chips. Musk (xAI) replied \"Good point\". White House adviser David Sacks and Hugging Face CEO Clément Delangue also objected. Online, a \"Declaude\" campaign urges people to cancel subscriptions, and developers released an \"MIT + NO CLAUDE\" licence that excludes Anthropic. Reports put its GitHub stars at about 10–13K. TechCrunch asks whether this is safety or a way to \"kneecap competitors\"."},
+      {"p": "**Caveats:** the policy applies to a model that hasn't shipped, and the details come from a blog post plus news coverage. **What to watch:** any reply from Anthropic, whether OpenAI or Google take sides, and how investors react now that Anthropic is in the Nasdaq-100. It trades as a member from tonight's US open."},
+      {"src": "CNBC · TechCrunch · The Next Web · Implicator"}
+    ]
+  },
+  "concept": {
+    "title": "The self-improvement staircase",
+    "blocks": [
+      {"img": "rsi_staircase.png", "alt": "Recursive self-improvement staircase"},
+      {"p": "**Recursive self-improvement (RSI)** means AI becoming good enough at AI research to speed up building its own successor. There are three steps:"},
+      {"ul": [
+        "**Stage 1:** AI is a tool. People design the model, and the AI writes some of the code.",
+        "**Stage 2:** researchers and the model build the next model together. Brin calls this the \"treadmill\". DeepSeek's chip-code-writing loop is a narrow example.",
+        "**Stage 3:** the model designs and trains its successor with little human help, so each generation could arrive faster than the last."
+      ]},
+      {"p": "Anthropic's block targets the step from 2 to 3 for the most expensive part of building a model: pretraining. DeepMind's own safety report says labs have not measured a real AI-driven speed-up yet."}
+    ]
+  },
+  "extras": [],
+  "developments": [
+    {"title": "The US chip export-control package goes to the House tonight", "flags": "🇺🇸🇨🇳", "blocks": [
+      {"p": "**Facts:** the Senate passed **S.6088, the Export Controls Modernization Act** (sponsor: Sen. Tom Cotton), by unanimous consent early on 20 Dec. It bundles the **AI OVERWATCH Act**, which bars exports of the most powerful chips to US adversaries, and the **Chip Security Act**, which requires location checks on advanced chips sold abroad, together with related bills. The provisions were moved out of the annual defense bill after that bill failed 56–42 in the Senate. The House is expected to vote on Monday (US time) under suspension of the rules. That needs a two-thirds majority, and the House may vote on its own five-bill version, which adds measures on **AI model theft**. Both chambers must then agree on one text."},
+      {"p": "**Why it matters:** location checks would make it harder to move chips through hubs such as Singapore and Malaysia."},
+      {"src": "CNBC · SiliconANGLE · IBTimes"}]},
+    {"title": "OpenAI claims an AI proof of a major maths conjecture", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** on 19 Dec, OpenAI published an **896-page** paper, three companion papers and Lean code (Lean is software that checks proofs). It says an unreleased model proved the *rank* part of the Birch and Swinnerton-Dyer conjecture. The paper is credited only to \"OpenAI\". The \"leading coefficient\" part of the conjecture is still unsolved."},
+      {"p": "**Verification is mixed:** one report says MIT's Andrew Sutherland ran 48 of 48 checks successfully. Another notes that the main Lean file ends in \"sorry\", Lean's placeholder for a missing proof step. Earlier AI-written maths papers from OpenAI each had a nontrivial error, although their main results held."},
+      {"p": "**Why it matters:** if the proof holds, it would be the strongest example yet of AI doing original frontier research. For now, treat it as a company claim."},
+      {"src": "The Next Web · Martin Cid"}]},
+    {"title": "Brin: Google is on the \"RSI treadmill\"", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** at a Gemini 4 \"Argon\" roundtable, Sergey Brin said \"our researchers and the model work hand in hand to make the next version of the model\". DeepMind's safety report reportedly finds **no statistically significant AI-driven acceleration** of AI R&D yet, and says Argon solves only about half of internal AI-research tasks. Both points come from secondhand reports; the brief couldn't find Google's own transcript."},
+      {"src": "The Next Web · AOL / Business Insider"}]},
+    {"title": "Gemini Helium: cheaper and faster", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** released 18 Dec, it replaces Gemini Hydrogen just one month after Hydrogen launched. On the Artificial Analysis Intelligence Index it scores **55 vs Hydrogen's 50** at its highest thinking setting. At default settings it uses **more than 40% fewer output tokens**. Pricing is **$1.50 / $7.50 per 1M** input/output tokens, with a 1M-token context window. CNBC says that is about 25% cheaper than comparable OpenAI and Anthropic models. All figures come from Google."},
+      {"src": "Google · CNBC · 9to5Google"},
+      {"img": "gemini_helium.png", "alt": "Gemini Helium vs Hydrogen", "takeaway": "Google now updates this model tier about once a month, with each version a little better and cheaper."}]},
+    {"title": "DeepSeek is eyeing a ~$250B IPO in Shanghai", "flags": "🇨🇳", "blocks": [
+      {"p": "**Facts:** Reuters reported on 10 Dec that DeepSeek is targeting a valuation of about **$250B** on Shanghai's STAR Market. The filing would come around 6 Feb 2027, with a listing around mid-2027. Its October private funding round valued it at about **$90B**. Revenue is reportedly about $1B a year, so the target is roughly 250 times sales. The plan is preliminary."},
+      {"src": "Bloomberg · Japan Times"},
+      {"img": "deepseek_ipo.png", "alt": "DeepSeek valuation"}]},
+    {"title": "Nvidia reportedly pauses China shipments of chips that are still legal", "flags": "🇺🇸🇨🇳🇸🇬", "blocks": [
+      {"p": "**Facts:** Reuters reported on 15 Dec (via CNBC) that Nvidia has suspended several chips that comply with US export rules, including the L20 and RTX Pro 5000. A congressional probe into chips being diverted to China names **Singapore-based Megaspeed** as an alleged intermediary. Nvidia has not confirmed the pause. This pressure helped push the Senate package through."},
+      {"src": "CNBC / Reuters · TechCrunch"}]},
+    {"title": "Japan's Noetra launches sovereign AI models", "flags": "🇯🇵", "blocks": [
+      {"p": "**Facts:** Noetra has reportedly launched two Japanese \"sovereign\" models with **110B and 226B parameters**. It is backed by 44 companies, including SoftBank, NEC, Sony, Honda and Kawasaki."},
+      {"p": "**Why it matters:** this is Japan's largest industry-wide effort to build its own frontier-scale models. *Single source (Asia Tech Review, citing Nikkei Asia). Benchmarks have not been published yet.*"},
+      {"src": "Asia Tech Review"}]}
+  ],
+  "regions": [
+    ["🇺🇸 US", "Anthropic's research block and the backlash; the chip package goes to the House; OpenAI's maths claim; Brin; Gemini Helium."],
+    ["🇨🇳 China", "DeepSeek's IPO plan. Tencent's WorkBuddy added Alibaba's Qwen4-Max on 19 Dec; paying users get it first because computing power is tight (single source: Pandaily). This month ByteDance released Seedance 2.6, Seed 2.2 Turbo and a preview of Seed World 1.0."],
+    ["🇪🇺 Europe", "Nothing new since Mistral 5 (17 Dec)."],
+    ["🌏 Asia-Pacific", "**Japan:** Noetra's sovereign models. **Singapore:** LionsBot raised $84.4M for AI cleaning robots, and more than 50 robots, including humanoids, are planned for Punggol Digital District from early 2027 (Asia Tech Review). Megaspeed is named in the US probe. **Malaysia:** nothing new. **India:** BharatGen released Param 2 Embedding 1B (16 Dec), an open model for search across 22 Indian languages plus English."]
+  ],
+  "numbers": [
+    ["896", "pages in OpenAI's claimed proof"],
+    ["2/3", "share of House votes needed tonight to pass the chip package under suspension of the rules"],
+    ["56–42", "the failed Senate vote on the defense bill, which is why the chip measures were split off"],
+    ["$250B vs ~$90B", "DeepSeek's IPO target vs its October valuation"],
+    ["110B / 226B", "parameters in Noetra's two Japanese models"],
+    ["$1.50 / $7.50", "Gemini Helium's price per 1M input / output tokens"]
+  ],
+  "watch": [
+    "**Tonight (~10:30pm SGT):** Anthropic's first trading day as a Nasdaq-100 member.",
+    "**Overnight:** the House vote on the chip package. The result should be in tomorrow's 6:52am edition.",
+    "Any reply from Anthropic to Nvidia and Musk.",
+    "Expert review of OpenAI's proof, especially its Lean code."
+  ],
+  "how_to_read": "Every fact in the email has a source. Claims that come from the company itself or from a single outlet are marked. OpenAI's proof and Google's Helium figures are company claims. Brin's remarks and Noetra's launch come from secondhand reports.",
+  "sources": "CNBC · TechCrunch · The Next Web · Implicator · SiliconANGLE · IBTimes · Martin Cid · AOL/Business Insider · Google blog · 9to5Google · Bloomberg · Japan Times · Pandaily · Asia Tech Review · DQ India",
+  "next_edition": "6:52am SGT Tuesday"
+}

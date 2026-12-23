@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-20-sample",
+  "date": "2026-12-20",
+  "session": "SAMPLE",
+  "edition": "Sun 20 Dec 2026 · Sample edition",
+  "headline": "DeepSeek's model is now writing code for China's own chips",
+  "short_headline": "DeepSeek's model writes code for China's own chips",
+  "subline": "Covers 2–19 Dec 2026 · US · China · Europe · Asia-Pacific",
+  "note": "This was the sample edition, sent once before the twice-daily briefs began. It covers 2–19 December.",
+  "tldr": [
+    "**DeepSeek V4.1-Flash-1214** (14 Dec) is open-weight under the MIT licence. It was trained on **Nvidia + Huawei Ascend 950DT** chips, and it writes its own chip kernels.",
+    "**OpenAI shipped 3 products in 8 days:** GPT-6.3 Astra (11 Dec), Skydive voice computer control (14 Dec) and GPT-Live-1.2 full-duplex video (18 Dec).",
+    "**Google** launched Gemini Titanium, a cyber-defence model with partner-only access (16 Dec), plus Gemini Decision 2 and a redesigned Gemini agent.",
+    "**Europe's answer:** Mistral released two open-weight \"Mistral 5\" models on 17 Dec and says Flash matches DeepSeek's latest.",
+    "**Money:** about **$232B** of debt backed by AI chips was raised in 2026 (FT estimate). Anthropic is in talks for about $17B, and Anthropic joins the Nasdaq-100 on 21 Dec."
+  ],
+  "story": {
+    "title": "The model that optimises its own hardware",
+    "blocks": [
+      {"p": "On 14 December, Hangzhou-based DeepSeek quietly published **DeepSeek-V4.1-Flash-1214** as open weights under the permissive MIT licence. On paper it is a point release. What it reveals matters much more."},
+      {"p": "For the first time, DeepSeek has named Huawei hardware in a training statement. The model was trained on a mix of Nvidia GPUs and **Huawei's Ascend 950DT** chips. DeepSeek did not say how the work was split between them. Since 2022, US export controls have tried to keep the best Nvidia chips out of China, and Huawei's chips have been held back less by raw silicon than by *software*. That software is the \"kernels\": the low-level code that tells a chip exactly how to do matrix maths fast. Nvidia has spent close to two decades building that layer (CUDA). Huawei has not had that time."},
+      {"p": "DeepSeek's answer is to have the AI write the kernels itself. The company says it is testing **recursive self-improvement**: the model writes kernel code for the Ascend chip, the code is run and timed, and faster correct code is rewarded during training. On DeepSeek's own internal benchmark, the new model solves **48.1%** of tasks on the first try, up from 41.5% in October's version and 28.8% for V4-Pro (see the chart in the News tab)."},
+      {"p": "**Why it matters:** if AI can close the software gap on non-Nvidia chips, export controls lose some of their bite, and China's chip independence speeds up. **The caveats:** the benchmark is DeepSeek's own and has not been checked independently. DeepSeek also published no safety evaluations with the release. **What to watch next:** independent tests of the weights on Hugging Face, and whether other Chinese labs (Qwen, Kimi, Zhipu) follow with Ascend-trained models."}
+    ]
+  },
+  "concept": {
+    "title": "What is a \"kernel\", and why does AI writing one matter?",
+    "blocks": [
+      {"img": "d_loop.png", "alt": "Self-improvement loop diagram"},
+      {"p": "An AI chip is like a huge factory floor with thousands of workers (cores). A **kernel** is the work plan that tells every worker what to do, in what order and where to put the results, for one job such as multiplying two matrices. A good kernel can make the *same* chip run 2–5× faster. Nvidia's lead is partly its chips and partly about 20 years of hand-tuned kernels (CUDA). When an AI model can write and test kernels itself, a newer chip like Huawei's Ascend can catch up in software much faster. Each improvement makes training cheaper, which makes the next model better, which makes it better at writing kernels. That is the **self-improvement loop**."}
+    ]
+  },
+  "extras": [
+    {"title": "📅 Who shipped what this month", "blocks": [
+      {"img": "a_timeline.png", "alt": "Timeline of December 2026 AI releases by region", "takeaway": "US labs shipped most often, mostly products and agents. China and Europe competed with *open-weight* models, which anyone can download and run."}]}
+  ],
+  "developments": [
+    {"title": "OpenAI: GPT-6.3 Astra, Skydive and GPT-Live-1.2", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** OpenAI calls GPT-6.3 Astra (11 Dec) its \"new flagship model for your hardest work\". Skydive (14 Dec) lets you control your computer by talking to it. OpenAI says it is more than 10× faster than its earlier computer-use tools, and it is rolling out first in the ChatGPT Mac app. GPT-Live-1.2 (18 Dec) adds full-duplex *video* chat: you and the AI can talk and see each other at the same time, without taking turns. It is now the default voice mode for paid tiers and is available in the API."},
+      {"p": "**Why it matters:** the competition is moving from \"smartest chatbot\" to \"AI that sees, talks and operates your computer\". **Also note:** the WSJ reported that OpenAI ended November with about $50B in annualised revenue, roughly 20% below its internal target. That report helped trigger an AI stock selloff on 4 Dec."},
+      {"src": "OpenAI · CNBC · TechCrunch · Bloomberg"}]},
+    {"title": "Google: Gemini Titanium, a model too risky to release openly", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** launched 16 Dec. It finds software vulnerabilities, tests whether they can be exploited, and writes patches. DeepMind told CNBC it **won't be generally available**; only a small group of partners get access. Also new: **Gemini Decision 2** (15 Dec, priced at $0.10 per 1M input tokens) and a redesigned **Gemini agent** (14 Dec) that can make phone calls, shop and track prices. The agent is free in the US, Canada, Australia and South Korea."},
+      {"p": "**Why it matters:** a frontier lab is limiting a model because of what it can do. Expect more \"partner-only\" releases for dual-use capabilities."},
+      {"src": "CNBC · Google"}]},
+    {"title": "DeepSeek V4.1-Flash-1214", "flags": "🇨🇳", "blocks": [
+      {"p": "**Facts:** open weights under MIT; reportedly about 763B parameters and more than 500 GB of weight files. DeepSeek says it beats MiniMax M4 on all 5 benchmarks it disclosed (coding, maths and computer use). These are company claims. See also the Story tab."},
+      {"src": "Dataconomy · Tech in Asia · SCMP"},
+      {"img": "b_deepseek.png", "alt": "DeepSeek self-improvement benchmark", "takeaway": "The score rose 19 points in two releases. If independent tests confirm it, AI-written chip software could become China's way around the CUDA moat."}]},
+    {"title": "Mistral 5 Nano and Flash: Europe's open-weight comeback", "flags": "🇪🇺", "blocks": [
+      {"p": "**Facts:** released 17 Dec as open weights and built with Nvidia. Reports put them at about 95B (Nano, which runs on a single H100/H200) and about 422B (Flash) total parameters. Mistral's VP of Science, Pierre Stock, says Flash is on par with DeepSeek's latest. *Note:* some outlets call them \"NemoChonk Nano and Flash\", and every benchmark so far comes from Mistral itself."},
+      {"src": "TechCrunch · SiliconANGLE"}]},
+    {"title": "Anthropic: Nasdaq-100 entry, chip financing and cryptography safeguards", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** Anthropic joins the Nasdaq-100 before the market opens on **Mon 21 Dec**; CNBC says the shares are up about 68% since the 19 Nov IPO. Bloomberg reports it is in talks to raise about **$17B** to buy Nvidia chips. On 8 Dec it banned the use of Claude to develop new ways of breaking widely used cryptography, and it issued a joint statement with OpenAI backing the move to post-quantum cryptography."},
+      {"src": "CNBC · Bloomberg · Anthropic"}]},
+    {"title": "The chip-debt boom", "flags": "💰", "blocks": [
+      {"p": "**Facts:** lenders buy Nvidia GPUs and lease them to AI companies, with the chips as collateral. The Financial Times counts about **$232B** of this debt, nearly all raised in 2026. The largest deal is a $44B, five-year Nvidia-chip lease to SpaceX, arranged by Goldman Sachs and Apollo."},
+      {"p": "**Why it matters:** GPUs lose value quickly. If AI revenue misses (see OpenAI above), this debt is where the stress would appear first."},
+      {"src": "InformationWeek · Dealroom"},
+      {"img": "c_chipdebt.png", "alt": "AI chip-backed debt"}]}
+  ],
+  "regions": [
+    ["🇺🇸 US", "Agents and voice/video (OpenAI, Google), restricted cyber models, IPO-era finance (Anthropic). According to InformationWeek, Commerce plans mandatory location tracking for advanced chips (single source, not confirmed)."],
+    ["🇨🇳 China", "DeepSeek trains on Huawei Ascend. Alibaba's first Qwen4 open weights (35B-A3B) were reported around 3–4 Dec by release trackers. Moonshot's Kimi K3.1 Pro (Oct) still leads many open-weight rankings."],
+    ["🇪🇺 Europe", "Mistral 5 Nano and Flash are positioned directly against Chinese open-weight models."],
+    ["🌏 Asia-Pacific", "No major SG/MY/JP/IN model launch this week. Background: Malaysia's Budget 2026 funds a sovereign AI cloud, and Singapore's SEA-LION regional-language model is on v4.8. Google's new agent launched in South Korea on day one."]
+  ],
+  "numbers": [
+    ["$232B", "AI chip-backed debt raised in 2026 (FT)"],
+    ["$50B", "OpenAI's annualised revenue at end of November, about 20% below its internal target (WSJ)"],
+    ["48.1%", "DeepSeek's new score on its own kernel-writing benchmark (company-reported)"],
+    ["10×", "how much faster OpenAI says Skydive is than its earlier computer-use tools"],
+    ["$0.10", "price per 1M input tokens for Gemini Decision 2"],
+    ["+68%", "Anthropic shares since the 19 Nov IPO (CNBC, 18 Dec)"]
+  ],
+  "watch": [
+    "**21 Dec:** Anthropic enters the Nasdaq-100; index funds must buy the stock.",
+    "Independent benchmark results for DeepSeek V4.1-Flash-1214 and Mistral 5.",
+    "Whether the $17B Anthropic chip-financing deal closes.",
+    "Any official US rule on chip location tracking (Federal Register / BIS)."
+  ],
+  "how_to_read": "Every fact in the email has a source. Where only one outlet reports something, or the claim comes from the company itself, it is marked. The release dates for Qwen4 and Gemini Helium come from release trackers and are not confirmed officially, so they are kept out of the main stories.",
+  "sources": "OpenAI · Google blog · Anthropic · CNBC · TechCrunch · Bloomberg · SCMP · Tech in Asia · Dataconomy · SiliconANGLE · InformationWeek · Dealroom",
+  "next_edition": ""
+}

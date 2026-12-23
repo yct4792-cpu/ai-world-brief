@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-23-pm",
+  "date": "2026-12-23",
+  "session": "PM",
+  "edition": "Wed 23 Dec 2026 · PM · 6:52pm SGT",
+  "headline": "China doubles down on cheap \"flash\" AI as the US chip bill waits on Trump",
+  "short_headline": "China doubles down on cheap \"flash\" AI; chip bill still waits",
+  "subline": "A quiet holiday-week day in Asia · Tencent Hy4.1 Flash · Kimi chip details · robot targets",
+  "note": "**Light day:** Asia had little major AI news today, and there was no clear US pre-market AI story. This edition is shorter than usual and focuses on updates to earlier stories.",
+  "tldr": [
+    "**Tencent's Hy4.1 Flash** is in public beta (applications closed 10pm today). Tencent says it slightly beats its flagship Hy4 on office tasks at about **1/12 of the cost** (company claim).",
+    "**New details on Moonshot's Kimi K3.2 Flash:** it supports **Huawei Ascend 950DT** and **Alibaba Zhenwu M890** chips, has a 1M-token context window, and handles images and video. Weights and API are due \"in the coming weeks\".",
+    "**The US chip bill is still unsigned.** No signature or veto has been reported. Beijing has promised \"resolute measures\" if it becomes law.",
+    "**GPT-6.2 Cyber** beat GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2 on ExploitBench Plus, according to OpenAI's own test.",
+    "**Asia's robot push:** Japan is targeting 350K AI robots by 2030 and Korea 200K. Japan's Noetra sovereign AI project faces a reported ¥800B (~$5B) cost overrun as chip prices rise."
+  ],
+  "story": {
+    "title": "China's \"flash\" strategy",
+    "blocks": [
+      {"p": "In one week, two of China's biggest AI players released **lightweight \"flash\" models**. On 22 Dec, Moonshot launched **Kimi K3.2 Flash** and said it runs on Chinese processors, including Huawei's Ascend 950DT and Alibaba's Zhenwu M890. Tencent has now opened a beta of **Hy4.1 Flash**, which it says slightly beats its 770B-parameter flagship Hy4 on everyday office work at about one-twelfth of the inference cost. Its predecessor, Hy4 flash, launched in November with 224B total parameters but only 12B active per token."},
+      {"p": "**Why it matters:** most real business use, such as emails, summaries, spreadsheets and customer chat, does not need the smartest model. It needs a model that is **cheap, fast and good enough**. Small models also need far less compute. That means they can run on domestic chips, which matters more each week as Washington tightens export controls. The bill now on Trump's desk would make Nvidia hardware even harder for China to get. Flash models are partly a hedge against that."},
+      {"p": "**Caveats:** Tencent's \"beats the flagship\" claim uses its own internal WorkIndex benchmark, and no independent test has confirmed it. Tencent's own numbers also show the trade-off: on Terminal-Bench 4.0 (hard coding), Hy4 flash scored **19.2** against Hy4's **44.4**. Kimi's chip support is company-reported, and its weights are not yet public, so nobody outside Moonshot can test it yet."},
+      {"p": "**What to watch:** independent benchmarks once Kimi's weights are released; whether DeepSeek and Alibaba's Qwen answer with their own flash releases; and Trump's decision on the bill."},
+      {"src": "Euronews · Free Malaysia Today · AGI Hunt · TechNode"}
+    ]
+  },
+  "concept": {
+    "title": "Distillation and \"flash\" models",
+    "blocks": [
+      {"img": "flash_concept.png", "alt": "Flash model concept"},
+      {"p": "**Distillation** means training a smaller \"student\" model to copy the answers of a big \"teacher\" model. **Mixture-of-experts (MoE)** means the model holds many specialised sub-networks but switches on only a few for each word, so Hy4 flash uses 12B of its 224B parameters at a time. Together, these let a company sell most of the quality for a small fraction of the cost. Because the result is small, it can run on less powerful home-made chips. The catch is that the student is weaker on the hardest problems."}
+    ]
+  },
+  "extras": [],
+  "developments": [
+    {"title": "Tencent Hy4.1 Flash beta", "flags": "🇨🇳", "blocks": [
+      {"p": "**Facts:** Tencent opened a public beta for productivity work, with applications closing 23 Dec at 10pm and access granted in order of application. It claims Hy4.1 Flash slightly beats Hy4 on office tasks at 1/12 of the inference cost (company-reported, internal benchmark)."},
+      {"p": "**Why it matters:** it is a price war in practical AI, aimed straight at office software."},
+      {"src": "AGI Hunt · BestHub"},
+      {"img": "tencent_bench.png", "alt": "Tencent Terminal-Bench", "takeaway": "\"Cheaper and as good\" holds for routine work, not hard coding, where the flash model scores less than half."}]},
+    {"title": "Kimi K3.2 Flash: the chip details", "flags": "🇨🇳", "blocks": [
+      {"p": "**Facts:** it has a 1M-token context and native image and video input, supports Huawei Ascend 950DT and Alibaba Zhenwu M890, and its API and downloadable weights are expected in the coming weeks."},
+      {"p": "**Why it matters:** it is a frontier lab designing for Chinese chips from day one, not adapting to them later."},
+      {"src": "Euronews · Yahoo Finance"}]},
+    {"title": "Chip bill: still waiting", "flags": "🇺🇸🇨🇳", "blocks": [
+      {"p": "**Facts:** no signature or veto has been reported as of today. The bill combines parts of the AI Overwatch Act, the Chip Security Act and the MATCH Act, with tighter chip tracking and higher penalties for smuggling. Beijing has warned of \"resolute measures\"."},
+      {"p": "**Why it matters:** if Trump stalls or vetoes, both chambers passed it by margins large enough for an override fight in January."},
+      {"src": "Semafor · CNBC"}]},
+    {"title": "GPT-6.2 Cyber benchmark claim", "flags": "🇺🇸", "blocks": [
+      {"p": "**Facts:** OpenAI says GPT-6.2 Cyber outscored GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2 on ExploitBench Plus. Access is limited to vetted teams in its Daybreak Red programme."},
+      {"p": "**Caveat:** this is OpenAI's own evaluation."},
+      {"src": "TechCrunch"}]},
+    {"title": "Asia bets on AI robots", "flags": "🇯🇵🇰🇷🇸🇬", "blocks": [
+      {"p": "**Facts:** Japan's draft plan targets 350,000 AI-powered robots by 2030, and Korea targets 200,000. Singapore plans to trial 50+ robots, including humanoids, from early 2027. Japan's Noetra sovereign AI project faces a reported ¥800B (~$5B) cost rise from chip prices."},
+      {"src": "CNBC · East Asia AI Signal (Noetra; single source)"},
+      {"img": "robot_targets.png", "alt": "Robot targets", "takeaway": "Ageing workforces are pushing Japan and Korea toward \"physical AI\". These are targets, not deployments."}]}
+  ],
+  "regions": [
+    ["🇺🇸 US", "Chip bill still unsigned; OpenAI's cyber benchmark claim. No big lab launch today."],
+    ["🇨🇳 China", "Tencent Hy4.1 Flash beta; Kimi K3.2 Flash chip details; Beijing warns of countermeasures."],
+    ["🇪🇺 Europe", "Nothing new today."],
+    ["🌏 Asia-Pacific", "Japan and Korea robot targets; Noetra cost overrun (single source). **Singapore and Malaysia: nothing new today**, apart from Singapore's planned robot trial from early 2027."]
+  ],
+  "numbers": [
+    ["1/12", "Hy4.1 Flash's claimed inference cost vs Hy4"],
+    ["12B of 224B", "Hy4 flash's active vs total parameters"],
+    ["19.2 vs 44.4", "Terminal-Bench 4.0, Hy4 flash vs Hy4"],
+    ["1M", "Kimi K3.2 Flash context window (tokens)"],
+    ["350K / 200K", "Japan's and Korea's 2030 robot targets"],
+    ["¥800B (~$5B)", "reported Noetra cost rise"]
+  ],
+  "watch": [
+    "Trump's decision on the chip bill, and any Chinese countermeasures.",
+    "Kimi K3.2 Flash weights going public, and independent benchmarks.",
+    "Holiday-week releases. Labs often post quiet updates between Christmas and New Year."
+  ],
+  "how_to_read": "Every fact in the email has a source. Claims from the company itself or a single outlet are marked. Tencent's and OpenAI's benchmark results are their own tests. Robot numbers are government targets.",
+  "sources": "Euronews · Free Malaysia Today · Yahoo Finance · AGI Hunt · BestHub · TechNode · Semafor · CNBC · TechCrunch · East Asia AI Signal",
+  "next_edition": "6:52am SGT tomorrow"
+}

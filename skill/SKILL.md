@@ -14,7 +14,7 @@ A bilingual (English / 中文) phone app (installable web app) that shows the ow
 - **History**: date picker, search (English and Chinese), every edition
 The EN / 中文 switch sits top right in the header (never bottom right) and is remembered on the phone.
 
-- Live site: https://yct4792-cpu.github.io/ai-world-brief/ (GitHub Pages, served from the `docs/` folder of the `main` branch)
+- Live site: https://yct4792-cpu.github.io/ai-world-brief/ (GitHub Pages from the `main` branch; the site is built in `docs/` and mirrored to the repo root by tools/mirror.sh, so it works whether Pages is set to `/docs` or `/ (root)`)
 - Master copy: the GitHub repository `yct4792-cpu/ai-world-brief`. Clone it at the start of every run (the cloud machine is wiped):
   `git clone https://github.com/yct4792-cpu/ai-world-brief /home/claude/ai-world-brief`
   - `docs/` the published site (index.html, archive/<id>.html, img/<id>/, editions.json, sw.js, manifest, icons, .nojekyll)
@@ -82,6 +82,7 @@ Same keys as the English file except `id`, `date`, `session`, `sources` (not nee
 - **Keep the bottom tab bar clear (owner's rule).** Netlify and other hosts can show a floating toolbar in the bottom-right corner. template.html has the script that grows the bar's bottom padding so the tab buttons sit above anything covering them while the bar still reaches the bottom edge. Keep it in any redesign. Full rule for every app: /mnt/project-files/skills/phone-web-app-rules/SKILL.md
 - **Tabs with no JavaScript:** hidden radio inputs + `label for=` in a fixed bottom nav. JavaScript only adds the date picker and search (from `/editions.json`).
 - **Every link starts with the prefix in site.json** (`/ai-world-brief/img/<id>/...`), because a GitHub project site lives under `/<repo>/`. They won't load from a `file://` copy.
+- **Pages build failed on 23 Dec 2026** when the Pages source was switched to the repo root: Jekyll choked on the `{{` in this file. The root `.nojekyll` (written by mirror.sh) prevents that. Check a push published with `gh api "repos/yct4792-cpu/ai-world-brief/actions/runs?per_page=3"` (look for `pages build and deployment` → `success`).
 - **Moved from Netlify on 23 Dec 2026** because Netlify's free plan doesn't cover twice-daily deploys. The old Netlify site (ai-world-brief-daily) is no longer updated.
 - **The service worker is network-first**, and build.py renames its cache each build, so phones show a new edition as soon as they are online.
 - **Gmail:** the 20 Dec "SAMPLE" edition went only to the sent folder (no inbox label); the 20 Dec PM and 21 Dec AM editions were never sent (the 21 Dec PM email says so). Each email carries 3–4 PNG charts.

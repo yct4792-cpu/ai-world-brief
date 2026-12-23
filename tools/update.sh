@@ -17,6 +17,8 @@ if [ "$(realpath "$ED")" != "$(realpath "$ROOT/editions/$ID.json" 2>/dev/null ||
   ZH="$(dirname "$ED")/$ID.zh.json"; [ -f "$ZH" ] && cp "$ZH" "$ROOT/editions/$ID.zh.json"
 fi
 python3 -I "$TOOLS/build.py" "$APP"
+# Mirror the site to the repo root too, so GitHub Pages works whether its source is "main /docs" or "main / (root)".
+bash "$TOOLS/mirror.sh"
 if [ "$MODE" = "-" ]; then echo "built only, not pushed"; exit 0; fi
 cd "$ROOT"
 git add -A

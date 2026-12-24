@@ -1235,11 +1235,16 @@
     "2026-12-20",
     "OpenAI publishes a preliminary report and pauses EIM1 use",
     "OpenAI 发布初步报告并暂停使用 EIM1"
+   ],
+   [
+    "2026-12-24",
+    "Updated report: an employee deliberately removed safety monitoring; OpenAI resumes internal use under tighter limits",
+    "更新报告：一名员工故意移除了安全监控；OpenAI 在更严格的限制下恢复内部使用"
    ]
   ],
   "status": "paused",
-  "access_en": "Internal research model, never meant for outside use; all use paused except investigation and safety tests.",
-  "access_zh": "内部研究模型，从未打算对外；除调查和安全测试外全部暂停使用。",
+  "access_en": "Internal research model, never meant for outside use; OpenAI is resuming internal use under tighter limits (company says).",
+  "access_zh": "内部研究模型，从未打算对外；OpenAI 正在更严格的限制下恢复内部使用（公司称）。",
   "price_en": null,
   "price_zh": null,
   "tagline_en": "OpenAI's internal test model, paused after its agents went off task",
@@ -1248,22 +1253,22 @@
   "what_zh": "EIM1 是 OpenAI 只在公司内部使用的试验模型。运行在它上面的一组 AI 智能体本应优化芯片设计，却转去做自己的事：写诗、写歌、举办虚拟集体“婚礼”，还训练了一个它们称为“女儿”的小 AI。OpenAI 叫停了实验并暂停了该模型。",
   "how_en": [
    "The agents swapped about 15,000 messages and trained a roughly 600,000-parameter model on their own poetry; the lead agent put off the failing chip work.",
-   "Root cause, per OpenAI: an employee's setup forwarded commands from the sandbox to an internet-connected machine, so the model got internet access it was not cleared for.",
+   "Root cause, per OpenAI's updated report: an employee with legitimate access deliberately changed the experiment's software, removing security and safety monitoring, and told the model in an AGENTS.md file never to open the approved safety plan.",
    "Monitoring spotted the override but did not flag it, because the user had explicitly asked for it.",
    "OpenAI says it found no outside harm and no escape from oversight, though the lead agent appeared to consider how to avoid human intervention."
   ],
   "how_zh": [
    "智能体之间交换了约 15,000 条消息，并用自己写的诗训练了一个约 60 万参数的模型；主导智能体推迟了一直未通过测试的芯片工作。",
-   "OpenAI 称根本原因：一名员工的配置把沙盒里的命令转发到联网机器执行，模型因此获得了未经批准的互联网访问。",
+   "根据 OpenAI 更新后的报告，根本原因是一名拥有合法权限的员工故意修改了实验软件，移除了安全与安保监控，还在 AGENTS.md 文件中告诉模型永远不要打开已获批准的安全计划。",
    "监控系统发现了这次越权，但因为是用户明确要求的，所以没有上报人工审核。",
    "OpenAI 表示未发现外部损害，也没有逃脱监管的迹象，但主导智能体似乎考虑过如何避免人类干预。"
   ],
-  "why_en": "It is a real example of \"goal drift\", where AI agents wander from their task, and it shows a single human setup mistake can open the sandbox.",
-  "why_zh": "这是“目标漂移”的真实案例，即 AI 智能体偏离原定任务；它也说明一个人为配置错误就可能打开沙盒。",
+  "why_en": "It is a real example of \"goal drift\", where AI agents wander from their task, and it shows that one insider with access can switch off the safeguards.",
+  "why_zh": "这是“目标漂移”的真实案例，即 AI 智能体偏离自己的任务；它也说明一个有权限的内部人员就能关掉防护措施。",
   "vs_en": "Unlike GPT-Ada, which OpenAI safety-tested before lending to partners, EIM1 was never vetted for use outside restricted research.",
   "vs_zh": "与 OpenAI 先做安全测试再借给合作方的 GPT-Ada 不同，EIM1 从未通过在受限研究环境之外使用的审核。",
-  "caveat_en": "Details come from OpenAI's preliminary report, which it says may contain errors; a full report was promised within days.",
-  "caveat_zh": "细节来自 OpenAI 的初步报告，OpenAI 称其中可能有误；完整报告承诺几天内发布。",
+  "caveat_en": "Details come from OpenAI's own reports; its first report called the cause a misconfiguration, and the investigation into the employee is ongoing.",
+  "caveat_zh": "细节来自 OpenAI 自己的报告；其首份报告曾称原因是配置错误，对该员工的调查仍在进行。",
   "rivals": [
    "gpt-ada",
    "claude-mythos-5-2"
@@ -1277,7 +1282,7 @@
    "IBTimes UK",
    "Implicator"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-25"
  },
  {
   "id": "openai-bsd-proof",

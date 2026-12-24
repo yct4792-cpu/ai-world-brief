@@ -50,7 +50,8 @@ ALIASES = {
     "deepseek-v4-1-flash": ["DeepSeek-V4.1-Flash-1214", "DeepSeek V4.1-Flash-1214", "V4.1-Flash-1214"],
     "mistral-5": ["Mistral 5 Flash", "Mistral 5 Nano", "Mistral 5", "NemoChonk"], "qwen4": ["Qwen4-Max", "Qwen4"],
     "gpt-live-1-2": ["GPT-Live-1.2", "GPT-Live"], "gemini-live": ["Gemini Live"], "inkling-interaction": ["Inkling"],
-    "nano-banana-3": ["Nano Banana 3"], "seedance-2-6": ["Seedance 2.6", "Seed World"], "amazon-ergo": ["Amazon Ergo"],
+    "nano-banana-3": ["Nano Banana 3"], "seedance-2-6": ["Seedance 2.6", "Seed World"], "amazon-ergo": ["Amazon Ergo"], "crescent-island": ["Crescent Island"], "noetra": ["Noetra"], "sea-lion": ["SEA-LION"],
+    "alphafold-kinome": ["AlphaFold Kinome"], "claude-conjectures": ["Claude Conjectures"],
 }
 
 def L(p, key, lang):
@@ -82,7 +83,8 @@ def chip(p, small=False):
 def alias_map(prods):
     m = {}
     for p in prods:
-        for a in [p["name"]] + ALIASES.get(p["id"], []):
+        for a in [p["name"], p.get("short")] + ALIASES.get(p["id"], []):
+            if not a: continue
             m.setdefault(a, p["id"])
     return m
 

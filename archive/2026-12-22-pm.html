@@ -177,6 +177,18 @@ table.land td{min-width:120px}
 table.cmp th,table.cmp td{vertical-align:top;background:var(--c2,var(--soft));border-radius:10px;padding:7px;min-width:130px;text-align:left}
 table.cmp th:first-child{min-width:84px;background:var(--soft);font-size:12px;color:var(--muted)}
 table.cmp tr:first-child th a{color:var(--c1);font-weight:800;text-decoration:none;font-size:14px}
+.subnav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:var(--bg);margin:-14px -12px 12px;padding:10px 12px 8px;border-bottom:1px solid var(--line)}
+.subnav::-webkit-scrollbar{display:none}
+.sbn{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:18px;padding:7px 12px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit}
+.sbn i{font-style:normal;font-size:11.5px;color:var(--muted);margin-left:2px}
+.sbn.on{background:var(--acc);border-color:var(--acc);color:#fff}.sbn.on i{color:#fff;opacity:.85}
+.sbn[class*=" c-"].on{background:var(--c1);border-color:var(--c1)}
+.subp{display:none}.subp.on{display:block}
+.ctiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+a.ctile{display:block;position:relative;background:var(--c2);border-radius:14px;padding:10px 10px 9px;color:inherit;text-decoration:none;border-top:4px solid var(--c1)}
+a.ctile .cte{font-size:20px;display:block}a.ctile .ctn{display:block;font-weight:800;color:var(--c1);font-size:14px;line-height:1.25;margin-top:2px}
+a.ctile .ctc{position:absolute;top:8px;right:10px;font-weight:800;font-size:18px;color:var(--c1)}
+a.ctile .cts{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.35}
 .ptag{font-size:17px;font-weight:700;margin:2px 0 10px}
 .pfg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 .pf{background:var(--c2);border-radius:12px;padding:8px 10px}.pf .pfl{font-size:11.5px;color:var(--c1);font-weight:800}.pf .pfv{font-size:13.5px}
@@ -244,7 +256,7 @@ ul.msl .msd{display:block;font-weight:800;font-size:12px;color:var(--c1)}
 </section>
 
 <section class="panel" id="p7">
-<div class="card"><h2>🆕 <span class="en">New in AI, explained</span><span class="zh">AI 新品解说</span></h2><div class="small"><span class="en">41 plain-word explainers with a release timeline and a map are on the latest edition. Tap a dotted name in this brief to open its explainer there.</span><span class="zh">最新一期有 41 项浅白解说、发布时间线和地图。点按本期中带虚线的名称即可打开对应解说。</span></div><a class="go" href="/ai-world-brief/#cat-agent"><span class="en">Open the explainers →</span><span class="zh">打开解说 →</span></a></div>
+<div class="card"><h2>🆕 <span class="en">New in AI, explained</span><span class="zh">AI 新品解说</span></h2><div class="small"><span class="en">41 plain-word explainers with a release timeline and a map are on the latest edition. Tap a dotted name in this brief to open its explainer there.</span><span class="zh">最新一期有 41 项浅白解说、发布时间线和地图。点按本期中带虚线的名称即可打开对应解说。</span></div><a class="go" href="/ai-world-brief/#new"><span class="en">Open the explainers →</span><span class="zh">打开解说 →</span></a></div>
 </section>
 
 <section class="panel" id="p6">
@@ -260,7 +272,7 @@ ul.msl .msd{display:block;font-weight:800;font-size:12px;color:var(--c1)}
 </div>
 <div class="card"><h2><span class="en">All editions</span><span class="zh">全部简报</span> (7)</h2><a class="row" href="/ai-world-brief/"><span class="rt"><span class="rd"><span class="en">Thu 24 Dec 2026 · AM</span><span class="zh">2026年12月24日 · 早间</span></span><br><span class="en">AI agents slip past Anthropic&#x27;s monitors; Trump leans to veto</span><span class="zh">AI 智能体绕过 Anthropic 监控；特朗普倾向否决</span></span></a><a class="row" href="/ai-world-brief/archive/2026-12-23-pm.html"><span class="rt"><span class="rd"><span class="en">Wed 23 Dec 2026 · PM</span><span class="zh">2026年12月23日 · 晚间</span></span><br><span class="en">China doubles down on cheap &quot;flash&quot; AI; chip bill still waits</span><span class="zh">中国押注廉价“闪电版”AI；芯片法案仍在等待</span></span></a><a class="row" href="/ai-world-brief/archive/2026-12-23-am.html"><span class="rt"><span class="rd"><span class="en">Wed 23 Dec 2026 · AM</span><span class="zh">2026年12月23日 · 早间</span></span><br><span class="en">AI hacking swamps responders; chip stocks slide on export bill</span><span class="zh">AI 黑客攻击压垮应急团队；芯片股因出口法案下跌</span></span></a><a class="row cur" href="/ai-world-brief/archive/2026-12-22-pm.html"><span class="rt"><span class="rd"><span class="en">Tue 22 Dec 2026 · PM</span><span class="zh">2026年12月22日 · 晚间</span></span><br><span class="en">Intel wins China chip pledges; Kimi runs on Chinese chips</span><span class="zh">英特尔获中国芯片承诺；Kimi 跑在国产芯片上</span></span></a><a class="row" href="/ai-world-brief/archive/2026-12-22-am.html"><span class="rt"><span class="rd"><span class="en">Tue 22 Dec 2026 · AM</span><span class="zh">2026年12月22日 · 早间</span></span><br><span class="en">OpenAI pauses off-task model; Opus 5.6 tops leaderboard</span><span class="zh">OpenAI 暂停偏离任务的模型；Opus 5.6 登顶</span></span></a><a class="row" href="/ai-world-brief/archive/2026-12-21-pm.html"><span class="rt"><span class="rd"><span class="en">Mon 21 Dec 2026 · PM</span><span class="zh">2026年12月21日 · 晚间</span></span><br><span class="en">Anthropic blocks AI-training research; industry pushes back</span><span class="zh">Anthropic 限制 AI 训练研究，业界反弹</span></span></a><a class="row" href="/ai-world-brief/archive/2026-12-20-sample.html"><span class="rt"><span class="rd"><span class="en">Sun 20 Dec 2026 · Sample</span><span class="zh">2026年12月20日 · 样刊</span></span><br><span class="en">DeepSeek&#x27;s model writes code for China&#x27;s own chips</span><span class="zh">DeepSeek 模型为国产芯片写代码</span></span></a></div>
 </section>
-<div class="small" style="text-align:center;margin:14px 0 6px"><span class="en">From your AI World Brief emails · updated 24 Dec 2026, 4:01 PM MYT<br>Sources are named, not linked. Company claims are marked as claims.</span><span class="zh">内容来自你的 AI 世界简报邮件 · 更新于 24 Dec 2026, 4:01 PM（马来西亚时间）<br>来源只列名称，不附链接。公司自述的说法会注明。中文为翻译，图表上的文字保留英文。</span></div>
+<div class="small" style="text-align:center;margin:14px 0 6px"><span class="en">From your AI World Brief emails · updated 24 Dec 2026, 4:18 PM MYT<br>Sources are named, not linked. Company claims are marked as claims.</span><span class="zh">内容来自你的 AI 世界简报邮件 · 更新于 24 Dec 2026, 4:18 PM（马来西亚时间）<br>来源只列名称，不附链接。公司自述的说法会注明。中文为翻译，图表上的文字保留英文。</span></div>
 </main>
 
 
@@ -288,8 +300,10 @@ function openFromHash(){var h=location.hash;if(h.indexOf('#p-')!==0&&h.indexOf('
 openFromHash();window.addEventListener('hashchange',openFromHash);
 document.querySelectorAll('[data-close]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheets();});
-if(location.hash.indexOf('#cat-')===0||location.hash==='#new'){var t7=document.getElementById('t7');if(t7){t7.checked=true;setTimeout(function(){var c=document.getElementById(location.hash.slice(1));if(c)c.scrollIntoView();},50);}}
-document.querySelectorAll('a[href^="#cat-"]').forEach(function(a){a.addEventListener('click',function(e){var c=document.getElementById(a.getAttribute('href').slice(1));if(c){e.preventDefault();c.scrollIntoView({behavior:'smooth'});}});});
+function showSub(k,scroll){var p=document.querySelector('.subp[data-pane="'+k+'"]');if(!p)return;document.querySelectorAll('.subp').forEach(function(x){x.classList.toggle('on',x===p);});document.querySelectorAll('.sbn').forEach(function(b){var on=b.dataset.sub===k;b.classList.toggle('on',on);if(on&&b.scrollIntoView)b.scrollIntoView({block:'nearest',inline:'center'});});if(scroll){var n=document.getElementById('subnav');if(n){var y=n.getBoundingClientRect().top+window.scrollY-4;if(window.scrollY>y)window.scrollTo(0,y);}}}
+document.querySelectorAll('[data-sub]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();showSub(b.dataset.sub,true);});});
+if(location.hash.indexOf('#cat-')===0||location.hash==='#new'){var t7=document.getElementById('t7');if(t7){t7.checked=true;showSub(location.hash==='#new'?'all':location.hash.slice(5),false);history.replaceState(null,'',location.pathname);}}
+
 document.querySelectorAll('nav label').forEach(function(l){l.addEventListener('click',closeSheets);});
 function lang(){return document.documentElement.getAttribute('data-lang')||'en';}
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.l;

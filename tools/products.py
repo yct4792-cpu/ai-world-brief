@@ -35,6 +35,8 @@ STATUS = {"public": ("Available", "已上线", "s-pub"), "preview": ("Preview", 
 FLAG = {"US": "🇺🇸", "CN": "🇨🇳", "EU": "🇪🇺", "JP": "🇯🇵", "SG": "🇸🇬", "IN": "🇮🇳", "KR": "🇰🇷", "OTHER": "🌐"}
 SHORT = {"agent": ("Agents", "智能体"), "dev": ("Coding", "编程"), "frontier": ("Frontier", "前沿"), "restricted": ("Invite", "受邀"),
          "fast": ("Fast/open", "快速开源"), "media": ("Media", "媒体"), "science": ("Science", "科学"), "chip": ("Chips", "芯片"), "sovereign": ("National", "国家")}
+SUBNAME = {"agent": ("Agents", "智能体"), "dev": ("Coding", "编程"), "frontier": ("Top models", "顶级模型"), "restricted": ("Invite-only", "受邀使用"),
+           "fast": ("Fast & open", "快速开源"), "media": ("Voice & video", "语音视频"), "science": ("Science", "科学"), "chip": ("Chips", "芯片"), "sovereign": ("National", "国家地区")}
 COLS = [("US", "US", "美国", {"US"}), ("CN", "China", "中国", {"CN"}), ("XX", "Europe & Asia", "欧洲和亚洲", {"EU", "JP", "SG", "IN", "KR", "OTHER"})]
 COMPARE = ("agent", "dev", "frontier", "fast")  # categories that get a side-by-side table
 
@@ -258,20 +260,40 @@ def render(prods, editions, base, newest_id, newest_date):
                       f'<span class="pt">{span2(fmt(p["tagline_en"]), fmt(L(p, "tagline", "zh")))}</span>'
                       f'<span class="pm">{span2(esc(p["company"]), esc(p.get("company_zh") or p["company"]))} · {span2(d_en(p["launched"]), d_zh(p["launched"]))} {badge(p)}</span></a>' for p in ps)
         cmp = (f'<h3 style="margin-top:12px">⚖️ {span2("Side by side", "并排对比")}</h3><div class="tip" style="margin-left:0">{span2("Swipe the table sideways; tap a name for the full explainer.", "左右滑动表格；点按名称查看完整解说。")}</div>' + compare_table(ps)) if c[0] in COMPARE and len(ps) > 1 else ""
-        secs.append(f'<div class="card c-{c[0]}" id="cat-{c[0]}"><h2>{c[3]} {span2(c[1], c[2])}</h2><div class="small" style="margin-bottom:8px">{span2(c[4], c[5])}</div>{lst}{cmp}</div>')
+        secs.append(f'<div class="card c-{c[0]}"><h2>{c[3]} {span2(c[1], c[2])}</h2><div class="small" style="margin-bottom:8px">{span2(c[4], c[5])}</div>{lst}{cmp}</div>')
     jump = "".join(f'<a class="pc c-{c[0]}" href="#cat-{c[0]}">{c[3]} {span2(c[1], c[2])}</a>' for c in CATS if any(p["category"] == c[0] for p in prods))
-    tab = (f'<div class="card"><h2>🆕 {span2("New in AI, explained", "AI 新品解说")}</h2>'
-           f'<div class="small" style="margin-bottom:10px">{span2("New products, models, chips and programmes from your briefs and the wider news, each explained in plain words. Tap any name for the details. Product names in the briefs are tappable too.", "来自你的简报和更广泛新闻的新产品、模型、芯片和计划，每一项都用浅白的话解说。点按任何名称查看详情。简报里的产品名称也可以点按。")}</div>'
-           f'{glance}<div class="pcs">{jump}</div></div>'
-           f'<div class="card"><h2>🗓️ {span2("Release timeline", "发布时间线")}</h2><div class="small" style="margin-bottom:6px">{span2("Each dot is a launch or big update. Tap a dot.", "每个点代表一次发布或重大更新。点按圆点查看。")}</div>{timeline_svg(prods, end)}{legend}</div>'
-           f'<div class="card"><h2>📆 {span2("The last 31 days", "最近 31 天")}</h2>{week_list(prods, end)}</div>'
-           f'<div class="card"><h2>🗺️ {span2("Who is building what", "谁在做什么")}</h2><div class="small" style="margin-bottom:8px">{span2("Each row is a kind of product; each column is where its maker is based.", "每一行是一类产品，每一列是开发公司所在地区。")}</div>{landscape(prods)}</div>'
-           + "".join(secs) +
-           f'<div class="card small">{span2("Explainers are written from the companies’ own pages and news reports. Claims only the company makes are marked as such. Last checked ", "解说依据公司官方页面和新闻报道撰写，只有公司自己说的内容会注明。最近核对于 ")}{span2(d_en(max(p.get("checked", newest_date) for p in prods)), d_zh(max(p.get("checked", newest_date) for p in prods)))}.</div>')
+    foot = (f'<div class="card small">{span2("Explainers are written from the companies’ own pages and news reports. Claims only the company makes are marked as such. Last checked ", "解说依据公司官方页面和新闻报道撰写，只有公司自己说的内容会注明。最近核对于 ")}'
+            f'{span2(d_en(max(p.get("checked", newest_date) for p in prods)), d_zh(max(p.get("checked", newest_date) for p in prods)))}.</div>')
+    # Overview: one tile per kind of product, each opening its own sub-tab
+    tiles = []
+    for c in CATS:
+        ps = sorted((p for p in prods if p["category"] == c[0]), key=latest, reverse=True)
+        if not ps: continue
+        names = ", ".join(p.get("short") or p["name"] for p in ps[:3])
+        names_zh = "、".join(p.get("short_zh") or p.get("short") or p.get("name_zh") or p["name"] for p in ps[:3])
+        tiles.append(f'<a class="ctile c-{c[0]}" href="#cat-{c[0]}" data-sub="{c[0]}"><span class="cte">{c[3]}</span><span class="ctn">{span2(c[1], c[2])}</span>'
+                     f'<span class="ctc">{len(ps)}</span><span class="cts">{span2(esc(names), esc(names_zh))}</span></a>')
+    subs = [("all", "🆕", "Overview", "总览",
+             f'<div class="card"><h2>🆕 {span2("New in AI, explained", "AI 新品解说")}</h2>'
+             f'<div class="small" style="margin-bottom:10px">{span2("New products, models, chips and programmes from your briefs and the wider news, each explained in plain words. Pick a topic above or below; tap any name for the details. Product names in the briefs are tappable too.", "来自你的简报和更广泛新闻的新产品、模型、芯片和计划，每一项都用浅白的话解说。在上方或下方选择主题，点按任何名称查看详情。简报里的产品名称也可以点按。")}</div>'
+             f'{glance}</div>'
+             f'<div class="card"><h2>🧭 {span2("Topics", "主题")}</h2><div class="ctiles">{"".join(tiles)}</div></div>'
+             f'<div class="card"><h2>📆 {span2("The last 31 days", "最近 31 天")}</h2>{week_list(prods, end)}</div>'),
+            ("time", "🗓️", "Timeline", "时间线",
+             f'<div class="card"><h2>🗓️ {span2("Release timeline", "发布时间线")}</h2><div class="small" style="margin-bottom:6px">{span2("Each dot is a launch or big update. Tap a dot.", "每个点代表一次发布或重大更新。点按圆点查看。")}</div>{timeline_svg(prods, end)}{legend}</div>'),
+            ("map", "🗺️", "Map", "地图",
+             f'<div class="card"><h2>🗺️ {span2("Who is building what", "谁在做什么")}</h2><div class="small" style="margin-bottom:8px">{span2("Each row is a kind of product; each column is where its maker is based.", "每一行是一类产品，每一列是开发公司所在地区。")}</div>{landscape(prods)}</div>')]
+    for c, sec in zip([c for c in CATS if any(p["category"] == c[0] for p in prods)], secs):
+        subs.append((c[0], c[3], SUBNAME[c[0]][0], SUBNAME[c[0]][1], sec))
+    count = {c[0]: sum(1 for p in prods if p["category"] == c[0]) for c in CATS}
+    nav = "".join(f'<button type="button" class="sbn{" on" if i == 0 else ""}{" c-" + k if k in count else ""}" data-sub="{k}">{e} {span2(en, zh)}'
+                  + (f' <i>{count[k]}</i>' if k in count else "") + "</button>" for i, (k, e, en, zh, _) in enumerate(subs))
+    panes = "".join(f'<div class="subp{" on" if i == 0 else ""}" data-pane="{k}" id="sub-{k}">{h}</div>' for i, (k, e, en, zh, h) in enumerate(subs))
+    tab = f'<div class="subnav" id="subnav">{nav}</div>{panes}{foot}'
     wk = sorted((p for p in prods if 0 <= (end - datetime.date.fromisoformat(latest(p))).days <= 7), key=latest, reverse=True)
     today = (f'<div class="card"><h2>🆕 {span2("New this week, explained", "本周新品解说")}</h2><div class="small" style="margin-bottom:8px">{span2("Tap a name to see what it is.", "点按名称了解它是什么。")}</div>'
              f'<div class="pcs">{"".join(chip(p) for p in wk[:10])}</div><label for="t7" class="go">{span2("See all " + str(len(prods)) + " explainers, the timeline and the map →", "查看全部 " + str(len(prods)) + " 项解说、时间线和地图 →")}</label></div>') if wk else ""
     sheets = "".join(sheet(p, by_id, ment, base, newest_id) for p in prods)
     tab_out = (f'<div class="card"><h2>🆕 {span2("New in AI, explained", "AI 新品解说")}</h2><div class="small">{span2(str(len(prods)) + " plain-word explainers with a release timeline and a map are on the latest edition. Tap a dotted name in this brief to open its explainer there.", "最新一期有 " + str(len(prods)) + " 项浅白解说、发布时间线和地图。点按本期中带虚线的名称即可打开对应解说。")}</div>'
-               f'<a class="go" href="{base}/#cat-agent">{span2("Open the explainers →", "打开解说 →")}</a></div>')
+               f'<a class="go" href="{base}/#new">{span2("Open the explainers →", "打开解说 →")}</a></div>')
     return {"tab": tab, "today": today, "sheets": sheets, "link": link, "tab_out": tab_out, "link_out": make_linker(prods, base)[0]}

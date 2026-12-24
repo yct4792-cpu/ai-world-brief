@@ -13,6 +13,8 @@ An edition's Chinese text lives in data_json["zh"] (merged by ingest.py from
 editions/<id>.zh.json). If it is missing, the Chinese view shows the English text
 with a short notice."""
 import json, sys, html, re, pathlib, datetime, sqlite3
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import products as PR
 
 TOOLS = pathlib.Path(__file__).resolve().parent
 TEMPLATE = (TOOLS / "template.html").read_text(encoding="utf-8")
@@ -226,7 +228,7 @@ def models_html(lb):
     mini += f'<div class="small">{span2("Artificial Analysis Intelligence Index, " + dt.strftime("%d %b"), "Artificial Analysis 智能指数，" + f"{dt.month}月{dt.day}日")}</div>'
     return main, mini
 
-def page(d, rows, newest_id, built, lb_main, lb_mini):
+def page(d, rows, newest_id, built, lb_main, lb_mini, prd):
     eid = d["id"]
     has_zh = bool(d.get("zh"))
     ks = ["k1", "k2", "k3", "k4", "k5", "k6"]
@@ -296,6 +298,13 @@ def page(d, rows, newest_id, built, lb_main, lb_mini):
         "ARCHIVE": "".join(row(r, eid, newest_id) for r in rows),
         "BASE": BASE, "COUNT": str(len(rows)), "BUILT": built, "NEXT_EN": nxt_en, "NEXT_ZH": nxt_zh, "CUR_ID": eid,
     }
+    newest_page = eid == newest_id
+    lk = prd["link"] if newest_page else prd["link_out"]
+    for k in ("TLDR", "STORY", "CONCEPT", "EXTRAS", "DEVS", "REGIONS", "WATCH"):
+        rep[k] = lk(rep[k])
+    # The explainers live on the newest page only; older pages link to them.
+    rep.update({"NEWTAB": prd["tab"] if newest_page else prd["tab_out"], "NEWTODAY": prd["today"] if newest_page else "",
+                "PSHEETS": prd["sheets"] if newest_page else ""})
     out = TEMPLATE
     for k, v in rep.items():
         out = out.replace("{{" + k + "}}", v)
@@ -352,11 +361,20 @@ def main():
     rows.sort(key=lambda r: (r["date"], RANK.get(r["session"], 1)), reverse=True)
     newest = rows[0]["id"]
     built = datetime.datetime.now(MYT).strftime("%d %b %Y, %-I:%M %p")
+    pp = app.parent / "products.json"
+    prods = json.loads(pp.read_text(encoding="utf-8")) if pp.exists() else []
+    eds = []
+    for r in rows:
+        d = json.loads(r["data_json"])
+        eds.append((r["id"], label(d | {"session": d["session"].upper()}) + " · " + r["short_headline"],
+                    label(d | {"session": d["session"].upper()}, "zh") + " · " + (r["short_zh"] or r["short_headline"]),
+                    json.dumps({k: v for k, v in d.items() if k != "zh"}, ensure_ascii=False)))
+    prd = PR.render(prods, eds, BASE, newest, rows[0]["date"])
     (app / "archive").mkdir(exist_ok=True)
     keep = set()
     for r in rows:
         d = json.loads(r["data_json"])
-        htmlp = page(d, rows, newest, built, lb_main, lb_mini)
+        htmlp = page(d, rows, newest, built, lb_main, lb_mini, prd)
         (app / "archive" / f"{r['id']}.html").write_text(htmlp, encoding="utf-8"); keep.add(f"{r['id']}.html")
         if r["id"] == newest:
             (app / "index.html").write_text(htmlp, encoding="utf-8")
@@ -380,7 +398,7 @@ def main():
         "self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(CACHE).then(c=>c.put(e.request,cp));return r;}).catch(()=>caches.match(e.request).then(r=>r||caches.match(B+'/index.html'))));});\n")
     ensure_static(app)
     nz = sum(1 for r in rows if r["short_zh"])
-    print(f"built {len(rows)} editions ({nz} with Chinese); newest {newest}; leaderboard: {'yes, ' + lb['as_of'] if lb else 'missing'}")
+    print(f"built {len(rows)} editions ({nz} with Chinese); newest {newest}; leaderboard: {'yes, ' + lb['as_of'] if lb else 'missing'}; explainers: {len(prods)}")
 
 if __name__ == "__main__":
     main()

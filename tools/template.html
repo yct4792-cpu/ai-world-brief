@@ -15,9 +15,6 @@
 :root{--bg:#f4f3fa;--card:#ffffff;--ink:#16141f;--muted:#5f5b70;--line:#e6e3f0;--acc:#5b3fd6;--soft:#efecfb;
 --blue:#2f6fe0;--bluebg:#e8f0fe;--purple:#6a4ce2;--purplebg:#efeafd;--amber:#a65f00;--ambg:#fff3dc;--teal:#00876f;--tealbg:#dcf5ef;--green:#2e8b3e;--greenbg:#e5f6e8;--red:#d23b3b;--redbg:#fdeaea;--orange:#e5651c;--orangebg:#fff0e5;
 --hero1:#5b3fd6;--hero2:#24165e;--nav:#ffffff}
-@media (prefers-color-scheme: dark){:root{--bg:#0d0b16;--card:#17142a;--ink:#efedf8;--muted:#a7a2c0;--line:#2b2645;--acc:#a993ff;--soft:#221d3d;
---blue:#7fb0ff;--bluebg:#16233f;--purple:#b7a4ff;--purplebg:#251d45;--amber:#f2b84b;--ambg:#33270f;--teal:#4fd6b8;--tealbg:#0f2f29;--green:#6fd67f;--greenbg:#12301a;--red:#ff7b7b;--redbg:#3a1717;--orange:#ff9a5c;--orangebg:#3a2212;
---hero1:#3d2aa3;--hero2:#140d38;--nav:#13101f}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;overflow-x:hidden}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;line-height:1.55;font-size:16px;padding-bottom:calc(74px + env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
@@ -35,7 +32,7 @@ html[data-lang=en] .lang .b-en,html[data-lang=zh] .lang .b-zh{background:#fff;co
 main{max-width:760px;margin:0 auto;padding:14px 12px 8px}
 .panel{display:none;animation:fade .2s ease}
 @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-#t1:checked~main #p1,#t2:checked~main #p2,#t3:checked~main #p3,#t4:checked~main #p4,#t5:checked~main #p5,#t6:checked~main #p6{display:block}
+#t1:checked~main #p1,#t2:checked~main #p2,#t3:checked~main #p3,#t4:checked~main #p4,#t5:checked~main #p5,#t6:checked~main #p6,#t7:checked~main #p7{display:block}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
 h2{font-size:18px;margin:0 0 12px;line-height:1.35}
 h3{font-size:16.5px;margin:0;line-height:1.4}
@@ -148,6 +145,46 @@ a.mc{display:block;color:inherit;text-decoration:none;cursor:pointer}
 a.mc:active{transform:scale(.99)}
 .mc .more{margin-top:8px;font-weight:700;font-size:13.5px;color:var(--c1)}
 body.noscroll{overflow:hidden}
+.c-agent{--c1:var(--purple);--c2:var(--purplebg)}.c-dev{--c1:var(--blue);--c2:var(--bluebg)}.c-frontier{--c1:var(--orange);--c2:var(--orangebg)}
+.c-restricted{--c1:var(--red);--c2:var(--redbg)}.c-fast{--c1:var(--teal);--c2:var(--tealbg)}.c-media{--c1:#c2338a;--c2:#fde8f3}
+.c-science{--c1:var(--amber);--c2:var(--ambg)}.c-chip{--c1:#4a5876;--c2:#e9edf4}.c-sovereign{--c1:var(--green);--c2:var(--greenbg)}
+.card[class*=" c-"]{border-top:4px solid var(--c1)}
+.pcs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+a.pc{display:inline-block;background:var(--c2);color:var(--c1);border:1px solid var(--c1);border-radius:16px;padding:5px 11px;font-size:13.5px;font-weight:700;text-decoration:none;line-height:1.3}
+a.pc.sm{font-size:12px;padding:3px 8px;margin:2px 2px 2px 0}
+a.pl{color:inherit;text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:3px}
+.sb{display:inline-block;font-size:11px;font-weight:800;border-radius:8px;padding:1px 7px;vertical-align:1px;white-space:nowrap}
+.s-pub{background:var(--greenbg);color:var(--green)}.s-pre{background:var(--bluebg);color:var(--blue)}.s-inv{background:var(--redbg);color:var(--red)}
+.s-open{background:var(--tealbg);color:var(--teal)}.s-pau{background:#eee;color:#555}.s-ann{background:var(--ambg);color:var(--amber)}
+a.prow{display:block;border-left:4px solid var(--c1);background:var(--c2);border-radius:12px;padding:10px 12px;margin-bottom:8px;color:inherit;text-decoration:none}
+a.prow .pn{display:block;font-weight:800;font-size:16px;color:var(--c1)}
+a.prow .pt{display:block;font-size:14.5px;margin:2px 0}
+a.prow .pm{display:block;font-size:12.5px;color:var(--muted)}
+a.prow:after{content:"Tap for details ›";display:block;font-size:12px;font-weight:700;color:var(--c1);margin-top:3px}
+html[data-lang=zh] a.prow:after{content:"点按查看详情 ›"}
+a.ev{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;align-items:flex-start}
+a.ev .evd{flex:0 0 58px;font-weight:800;font-size:13px;color:#fff;background:var(--c1);border-radius:8px;text-align:center;padding:3px 0}
+a.ev .evt{flex:1;font-size:14.5px}a.ev .evs{font-size:13px;color:var(--muted)}
+.tls{width:100%;height:auto;display:block}.tls .tx{font-size:10.5px;fill:var(--muted)}.tls .tx.b{font-weight:700;fill:var(--ink)}
+.tls .gl0{stroke:var(--line);stroke-dasharray:2 3}.tls .gl1{stroke:var(--line)}
+.tls .dt{fill:var(--c1);stroke:#fff;stroke-width:1.5;fill-opacity:.85}
+.legend span[class^="c-"] i{background:var(--c1)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+table.land,table.cmp{border-collapse:separate;border-spacing:4px;font-size:13px}
+table.land th,table.land td{vertical-align:top;background:var(--soft);border-radius:10px;padding:6px}
+table.land th[class^="c-"]{background:var(--c2);color:var(--c1);font-size:12px;min-width:84px;text-align:left}
+table.land td{min-width:120px}
+table.cmp th,table.cmp td{vertical-align:top;background:var(--c2,var(--soft));border-radius:10px;padding:7px;min-width:130px;text-align:left}
+table.cmp th:first-child{min-width:84px;background:var(--soft);font-size:12px;color:var(--muted)}
+table.cmp tr:first-child th a{color:var(--c1);font-weight:800;text-decoration:none;font-size:14px}
+.ptag{font-size:17px;font-weight:700;margin:2px 0 10px}
+.pfg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.pf{background:var(--c2);border-radius:12px;padding:8px 10px}.pf .pfl{font-size:11.5px;color:var(--c1);font-weight:800}.pf .pfv{font-size:13.5px}
+.sp h3{margin:14px 0 6px;font-size:16px}
+ul.msl{list-style:none;padding:0;margin:0}ul.msl li{padding:6px 0 6px 12px;border-left:3px solid var(--c1);margin-bottom:6px;font-size:14px}
+ul.msl .msd{display:block;font-weight:800;font-size:12px;color:var(--c1)}
+
+
 </style>
 </head>
 <body>
@@ -157,6 +194,7 @@ body.noscroll{overflow:hidden}
 <input class="tab" type="radio" name="tab" id="t4">
 <input class="tab" type="radio" name="tab" id="t5">
 <input class="tab" type="radio" name="tab" id="t6">
+<input class="tab" type="radio" name="tab" id="t7">
 
 <header><div class="hero"><div class="in">
 <div class="top"><div class="kick"><span class="en">AI World Brief</span><span class="zh">AI 世界简报</span> · {{EDITION}}</div>
@@ -175,6 +213,7 @@ body.noscroll{overflow:hidden}
 <div class="card"><h2>🗺️ <span class="en">Where today's stories happened</span><span class="zh">今日新闻分布</span></h2><div class="bars">{{REGBARS}}</div><div class="small"><span class="en">In-depth stories tagged to each region (a story can count for more than one).</span><span class="zh">按地区统计的深度报道数量（一则新闻可涉及多个地区）。</span></div></div>
 <div class="card"><div class="label" style="color:var(--orange)">📖 <span class="en">Story of the day</span><span class="zh">今日焦点</span></div><h3 style="margin-top:6px">{{STORY_TITLE}}</h3><label for="t2" class="go"><span class="en">Read the story and today's concept →</span><span class="zh">阅读焦点故事和今日概念 →</span></label></div>
 <div class="card"><h2>🔢 <span class="en">In numbers</span><span class="zh">数字速览</span></h2><div class="nums">{{NUMS_TOP}}</div><label for="t5" class="go"><span class="en">All numbers, trends and what to watch →</span><span class="zh">全部数字、趋势和关注点 →</span></label></div>
+{{NEWTODAY}}
 <div class="card"><h2>🏆 <span class="en">Top AI models right now</span><span class="zh">当前领先的 AI 模型</span></h2>{{LB_MINI}}<label for="t4" class="go"><span class="en">See the top 10 AI companies →</span><span class="zh">查看前十大 AI 公司 →</span></label></div>
 <div class="card"><h2>🕒 <span class="en">Recent briefs</span><span class="zh">最近简报</span></h2>{{RECENT}}<label for="t6" class="go"><span class="en">See all {{COUNT}} editions →</span><span class="zh">查看全部 {{COUNT}} 期 →</span></label></div>
 </section>
@@ -204,6 +243,10 @@ body.noscroll{overflow:hidden}
 <div class="card"><h2>🧭 <span class="en">How to read this brief</span><span class="zh">阅读说明</span></h2><div class="body">{{HOWTO}}</div><div class="src" style="margin:0"><span class="en">Sources: </span><span class="zh">来源：</span>{{SOURCES}}</div></div>
 </section>
 
+<section class="panel" id="p7">
+{{NEWTAB}}
+</section>
+
 <section class="panel" id="p6">
 <div class="card">
 <h2>📅 <span class="en">Pick a date</span><span class="zh">选择日期</span></h2>
@@ -219,28 +262,32 @@ body.noscroll{overflow:hidden}
 </section>
 <div class="small" style="text-align:center;margin:14px 0 6px"><span class="en">From your AI World Brief emails · updated {{BUILT}} MYT<br>{{NEXT_EN}}Sources are named, not linked. Company claims are marked as claims.</span><span class="zh">内容来自你的 AI 世界简报邮件 · 更新于 {{BUILT}}（马来西亚时间）<br>{{NEXT_ZH}}来源只列名称，不附链接。公司自述的说法会注明。中文为翻译，图表上的文字保留英文。</span></div>
 </main>
+{{PSHEETS}}
 
 <style>
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:10}
-nav label{flex:1;min-width:0;text-align:center;font-size:11px;color:var(--muted);cursor:pointer;padding:4px 0;border-radius:12px;user-select:none;white-space:nowrap}
-nav label>span:first-child{display:block;font-size:20px;line-height:1.2}
-#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6]{color:var(--acc);font-weight:700;background:var(--soft)}
+nav label{flex:1;min-width:0;text-align:center;font-size:10.5px;overflow:hidden;text-overflow:ellipsis;color:var(--muted);cursor:pointer;padding:4px 0;border-radius:12px;user-select:none;white-space:nowrap}
+nav label>span:first-child{display:block;font-size:19px;line-height:1.2}
+#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6],#t7:checked~nav label[for=t7]{color:var(--acc);font-weight:700;background:var(--soft)}
 </style>
 <nav>
 <label for="t1"><span>🏠</span><span class="en">Today</span><span class="zh">今日</span></label>
 <label for="t2"><span>📖</span><span class="en">Story</span><span class="zh">焦点</span></label>
 <label for="t3"><span>🔬</span><span class="en">News</span><span class="zh">新闻</span></label>
 <label for="t4"><span>🏆</span><span class="en">Models</span><span class="zh">模型榜</span></label>
+<label for="t7"><span>🆕</span><span class="en">New AI</span><span class="zh">新品</span></label>
 <label for="t5"><span>👀</span><span class="en">Watch</span><span class="zh">关注</span></label>
 <label for="t6"><span>📅</span><span class="en">History</span><span class="zh">往期</span></label>
 </nav>
 <script>
 if('serviceWorker' in navigator){navigator.serviceWorker.register('{{BASE}}/sw.js').catch(function(){});}
 document.querySelectorAll('nav label, label.go').forEach(function(l){l.addEventListener('click',function(){window.scrollTo(0,0);});});
-function closeSheets(){document.querySelectorAll('.sheet.open').forEach(function(x){x.classList.remove('open');});document.body.classList.remove('noscroll');if(location.hash&&location.hash.indexOf('#co')===0){history.replaceState(null,'',location.pathname);}}
+function closeSheets(){document.querySelectorAll('.sheet.open').forEach(function(x){x.classList.remove('open');});document.body.classList.remove('noscroll');if(location.hash&&(location.hash.indexOf('#co')===0||location.hash.indexOf('#p-')===0)){history.replaceState(null,'',location.pathname);}}
 document.querySelectorAll('[data-sheet]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();var s=document.getElementById(a.dataset.sheet);if(!s)return;s.classList.add('open');document.body.classList.add('noscroll');var p=s.querySelector('.sp');if(p)p.scrollTop=0;});});
 document.querySelectorAll('[data-close]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheets();});
+if(location.hash.indexOf('#cat-')===0||location.hash==='#new'){var t7=document.getElementById('t7');if(t7){t7.checked=true;setTimeout(function(){var c=document.getElementById(location.hash.slice(1));if(c)c.scrollIntoView();},50);}}
+document.querySelectorAll('a[href^="#cat-"]').forEach(function(a){a.addEventListener('click',function(e){var c=document.getElementById(a.getAttribute('href').slice(1));if(c){e.preventDefault();c.scrollIntoView({behavior:'smooth'});}});});
 document.querySelectorAll('nav label').forEach(function(l){l.addEventListener('click',closeSheets);});
 function lang(){return document.documentElement.getAttribute('data-lang')||'en';}
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.l;

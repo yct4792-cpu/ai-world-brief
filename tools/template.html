@@ -127,7 +127,7 @@ input[type=search]{width:100%}
 .go{display:block;color:var(--acc);font-weight:700;font-size:14.5px;margin-top:10px;cursor:pointer}
 .tip{font-size:12.5px;color:var(--muted);margin:0 0 10px 4px}
 .sheet{display:none;position:fixed;inset:0;z-index:50}
-.sheet.open,.sheet:target{display:block}
+.sheet.open{display:block}
 .shade{position:absolute;inset:0;background:rgba(10,6,30,.5)}
 .sp{position:absolute;left:0;right:0;top:calc(36px + env(safe-area-inset-top));bottom:0;background:var(--card);border-radius:22px 22px 0 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 16px calc(120px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(0,0,0,.25)}
 .sph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;position:sticky;top:0;background:var(--card);padding:16px 0 10px;z-index:1}
@@ -284,6 +284,8 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('{{BASE}}/sw.j
 document.querySelectorAll('nav label, label.go').forEach(function(l){l.addEventListener('click',function(){window.scrollTo(0,0);});});
 function closeSheets(){document.querySelectorAll('.sheet.open').forEach(function(x){x.classList.remove('open');});document.body.classList.remove('noscroll');if(location.hash&&(location.hash.indexOf('#co')===0||location.hash.indexOf('#p-')===0)){history.replaceState(null,'',location.pathname);}}
 document.querySelectorAll('[data-sheet]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();var s=document.getElementById(a.dataset.sheet);if(!s)return;s.classList.add('open');document.body.classList.add('noscroll');var p=s.querySelector('.sp');if(p)p.scrollTop=0;});});
+function openFromHash(){var h=location.hash;if(h.indexOf('#p-')!==0&&h.indexOf('#co')!==0)return;var s=document.getElementById(h.slice(1));if(!s||!s.classList.contains('sheet'))return;closeSheets();s.classList.add('open');document.body.classList.add('noscroll');}
+openFromHash();window.addEventListener('hashchange',openFromHash);
 document.querySelectorAll('[data-close]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();closeSheets();});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheets();});
 if(location.hash.indexOf('#cat-')===0||location.hash==='#new'){var t7=document.getElementById('t7');if(t7){t7.checked=true;setTimeout(function(){var c=document.getElementById(location.hash.slice(1));if(c)c.scrollIntoView();},50);}}

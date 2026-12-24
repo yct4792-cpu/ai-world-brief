@@ -25,9 +25,13 @@ The EN / 中文 switch sits top right in the header (never bottom right) and is 
 
 The brief emails are written and sent by a separate scheduled job. Never send, change or stop those emails here; this job only reads them.
 
-## Twice-daily update (the routine's steps)
+## Twice-daily update (the helper's steps)
 
-1. Find the newest brief: Gmail `search_threads` with `subject:"AI World Brief" newer_than:2d`. Subject looks like
+Who runs this: a scheduled check posts "PUBLISH-NEEDED ai-world-brief: <ids>" to the main chat, which starts a helper thread. Scheduled runs themselves cannot push to GitHub. The helper needs nothing outside this repository.
+
+0. Get the repo: attach `yct4792-cpu/ai-world-brief` with **push** access (`add_repo`), then `git clone https://github.com/yct4792-cpu/ai-world-brief /home/claude/ai-world-brief` (if that folder already holds a clone, `git -C /home/claude/ai-world-brief pull` instead). The Claude GitHub app has access to this repo (granted 24 Dec 2026); if the push is refused with 403, stop and report that the app's repository access needs this repo again.
+   Publish every id you were given, oldest first (each run of update.sh commits and pushes one edition). For each id, check `editions/<id>.json` doesn't already exist.
+1. Find the brief: Gmail `search_threads` with `subject:"AI World Brief" newer_than:2d`. Subject looks like
    `AI World Brief – 23 Dec 2026 AM SGT – <headline>`. AM arrives about 6:52 AM, PM about 6:52 PM Malaysia/Singapore time. Skip anything starting "Fwd:".
 2. Work out the id: `YYYY-MM-DD-am` or `-pm` from the subject. If `editions/<id>.json` already exists, stop: nothing new.
 3. Read it with `get_thread`, `messageFormat: FULL_CONTENT` (everything is in `htmlBody`).
@@ -40,7 +44,7 @@ The brief emails are written and sent by a separate scheduled job. Never send, c
    bash /home/claude/ai-world-brief/tools/update.sh /home/claude/ai-world-brief/editions/<id>.json /home/claude/charts-<id> push
    ```
    It checks both files, stores the edition (with its Chinese copy) in data/brief.db, copies the images to docs/img/<id>/, rebuilds docs/ (every page, the Models tab, editions.json), then commits and pushes to `main`. GitHub Pages republishes in about a minute. It prints `Pushed <id>` on success; ingest prints `Chinese: yes` when the .zh.json was found. Use `-` instead of `push` to build without committing.
-9. Check: `git -C /home/claude/ai-world-brief log -1 --oneline` shows "Add edition <id>".
+9. Check it published: `gh api "repos/yct4792-cpu/ai-world-brief/actions/runs?per_page=1"` — the newest `pages build and deployment` run for the pushed commit should end `success` (about a minute; poll every 15 s). If it ends `failure`, read the build job's log (`gh api repos/yct4792-cpu/ai-world-brief/actions/jobs/<job_id>/logs`) and report the error.
 10. If a brief was missed (e.g. a run failed), backfill it the same way; order is by date and session, so the newest stays on the home page.
 11. If anything fails, push nothing (the site stays as it was) and report which step failed. Do not email or message anyone.
 
@@ -79,7 +83,7 @@ Same keys as the English file except `id`, `date`, `session`, `sources` (not nee
 
 ## Lessons learned (Dec 23 2026)
 
-- **Keep the bottom tab bar clear (owner's rule).** Netlify and other hosts can show a floating toolbar in the bottom-right corner. template.html has the script that grows the bar's bottom padding so the tab buttons sit above anything covering them while the bar still reaches the bottom edge. Keep it in any redesign. Full rule for every app: /mnt/project-files/skills/phone-web-app-rules/SKILL.md
+- **Keep the bottom tab bar clear (owner's rule).** Netlify and other hosts can show a floating toolbar in the bottom-right corner. template.html has the script that grows the bar's bottom padding so the tab buttons sit above anything covering them while the bar still reaches the bottom edge. Keep it in any redesign. Never put buttons in the bottom-right corner, and never let page content show below the tab bar.
 - **Tabs with no JavaScript:** hidden radio inputs + `label for=` in a fixed bottom nav. JavaScript only adds the date picker and search (from `/editions.json`).
 - **Every link starts with the prefix in site.json** (`/ai-world-brief/img/<id>/...`), because a GitHub project site lives under `/<repo>/`. They won't load from a `file://` copy.
 - **Pages build failed on 23 Dec 2026** when the Pages source was switched to the repo root: Jekyll choked on the `{{` in this file. The root `.nojekyll` (written by mirror.sh) prevents that. Check a push published with `gh api "repos/yct4792-cpu/ai-world-brief/actions/runs?per_page=3"` (look for `pages build and deployment` → `success`).

@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-24-pm",
+  "date": "2026-12-24",
+  "session": "PM",
+  "edition": "Thu 24 Dec 2026 · PM · 6:52pm SGT",
+  "headline": "SK Hynix commits $10B to an AI fund as China warns of countermeasures over the chip bill",
+  "short_headline": "SK Hynix's $10B AI fund; China warns over chip bill",
+  "subline": "A quiet Christmas Eve · Korea's memory giant recycles its AI windfall · the chip bill countdown",
+  "note": "**Light day:** it's Christmas Eve, and there were no major model launches in Asia or the US. This is a short edition built around one real story, SK Hynix, plus updates on the chip bill.",
+  "tldr": [
+    "**SK Hynix's board approved $10B (₩13.4T)** for an outside AI and chip investment fund, paid quarterly through 2027. That is about 14% of its net cash.",
+    "**China's commerce ministry warned of countermeasures** against \"frantic\" US AI restrictions if the chip bill becomes law.",
+    "**Trump still hasn't decided** on the bill. His window runs to about 1 January.",
+    "**Schumer says the bill is \"only the beginning\".** He says Democrats will tighten export controls further once they take the Senate majority in January 2027.",
+    "**DeepSeek may add pay-as-you-go pricing** to its chat app and website, staying free by default (LatePost via Yicai; single source)."
+  ],
+  "story": {
+    "title": "SK Hynix recycles its AI windfall",
+    "blocks": [
+      {
+        "p": "SK Hynix, the South Korean company that makes most of the high-bandwidth memory (HBM) inside Nvidia's AI chips, is one of the biggest winners of the AI boom. On 24 Dec it disclosed that its board had met the day before and approved a **$10 billion (about ₩13.4 trillion) cash commitment** to outside AI and semiconductor funds. It will pay in **quarterly instalments from January to December 2027**, once the fund is set up."
+      },
+      {
+        "p": "The structure is unusual. SK Hynix will set investment guidelines, but **outside managers will pick the companies**. The scope goes beyond chips and data centres to AI applications such as **robotics and autonomous driving**. The fund is separate from Hyaico, the US AI investment arm SK Hynix set up this year. At the end of September the company had ₩98.7T in net cash, so this commitment is about **14%** of it."
+      },
+      {
+        "p": "**Why it matters:** this is the AI \"flywheel\" in action (see today's concept). AI demand produced memory profits, and those profits now flow back into AI companies that will, in turn, need more chips. It also shows how Asia's hardware makers are becoming major AI investors, not just suppliers."
+      },
+      {
+        "p": "**Caveats:** the filing says the amount and timing could change depending on investment progress and the business environment. Reports differ on whether the fund targets global companies broadly or US startups in particular. All figures are company-reported."
+      },
+      {
+        "p": "**What to watch:** who the fund managers will be, whether Samsung responds with something similar, and how the US chip bill, which restricts chipmaking tools as well as chips, affects Korean memory makers' China plants."
+      },
+      {
+        "src": "Korea Herald · Seoul Economic Daily · JoongAng Daily · Investing.com"
+      },
+      {
+        "img": "skhynix_fund.png",
+        "alt": "SK Hynix fund vs cash",
+        "takeaway": "it's big money, but SK Hynix keeps most of its cash for its own chip plants."
+      }
+    ]
+  },
+  "concept": {
+    "title": "The AI memory flywheel",
+    "blocks": [
+      {
+        "img": "memory_flywheel.png",
+        "alt": "Memory flywheel"
+      },
+      {
+        "p": "A **flywheel** is a loop where each step feeds the next. AI chips need stacks of very fast memory (HBM), and only a few companies (SK Hynix, Samsung, Micron) can make it at scale. When AI spending surges, they earn record profits. Reinvesting those profits into AI startups creates more AI demand, which keeps the wheel turning. The risk is that the loop also runs in reverse. If AI spending slows, memory prices fall, profits shrink and the investments lose value together. That is why analysts watch memory makers as an early warning sign for the whole AI cycle."
+      }
+    ]
+  },
+  "extras": [],
+  "developments": [
+    {
+      "title": "China warns of countermeasures",
+      "flags": "🇨🇳🇺🇸",
+      "blocks": [
+        {
+          "p": "**Facts:** on 23 Dec, China said it may take countermeasures to protect its companies against \"frantic\" US AI restrictions after Congress passed the bill. The bill still awaits Trump's signature."
+        },
+        {
+          "p": "**Why it matters:** Beijing has hit back before with export curbs on critical minerals. Any response could affect chip and battery supply chains across Asia."
+        },
+        {
+          "src": "CBC · PBS NewsHour"
+        },
+        {
+          "img": "chip_bill_countdown.png",
+          "alt": "Chip bill countdown",
+          "takeaway": "about a week remains. If Trump does nothing and Congress has adjourned, the bill can die by \"pocket veto\"."
+        }
+      ]
+    },
+    {
+      "title": "Schumer: \"only the beginning\"",
+      "flags": "🇺🇸",
+      "blocks": [
+        {
+          "p": "**Facts:** Senate Minority Leader Chuck Schumer said the bill's passage was only a start and that Democrats would tighten export controls further when they hold the Senate majority from January 2027."
+        },
+        {
+          "p": "**Why it matters:** whatever Trump decides, chip policy toward China is likely to get stricter in 2027."
+        },
+        {
+          "src": "SCMP"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek may start charging",
+      "flags": "🇨🇳",
+      "blocks": [
+        {
+          "p": "**Facts:** LatePost, reported by Yicai on 22 Dec, says DeepSeek may add a pay-as-you-go option to its web and app services while staying free by default. Separately, DeepSeek says its V4.1 Flash (14 Dec) was trained on a mix of Nvidia GPUs and Huawei Ascend 950DT chips."
+        },
+        {
+          "p": "**Caveat:** the pricing report has one source, and DeepSeek has not confirmed it."
+        },
+        {
+          "p": "**Why it matters:** China's \"free AI\" era may be ending as the cost of running these models rises. Qwen and others already sell paid tiers."
+        },
+        {
+          "src": "Yicai Global"
+        }
+      ]
+    }
+  ],
+  "regions": [
+    [
+      "🇺🇸 US",
+      "Chip bill still on Trump's desk; Schumer promises tougher rules in 2027. No lab launches (holiday)."
+    ],
+    [
+      "🇨🇳 China",
+      "Commerce ministry warns of countermeasures; DeepSeek may introduce paid usage (unconfirmed)."
+    ],
+    [
+      "🇪🇺 Europe",
+      "Nothing new today."
+    ],
+    [
+      "🌏 Asia-Pacific",
+      "**Korea:** SK Hynix's $10B AI fund. **Singapore and Malaysia: nothing new today.**"
+    ]
+  ],
+  "numbers": [
+    [
+      "$10B / ₩13.4T",
+      "SK Hynix's AI fund commitment"
+    ],
+    [
+      "~14%",
+      "share of SK Hynix's ₩98.7T net cash"
+    ],
+    [
+      "4",
+      "quarterly payments through 2027"
+    ],
+    [
+      "~1 Jan",
+      "Trump's deadline on the chip bill"
+    ]
+  ],
+  "watch": [
+    "A signature, veto or pocket veto of the chip bill before ~1 Jan.",
+    "Specific Chinese countermeasures, such as mineral export curbs or entity lists.",
+    "Samsung's response to SK Hynix; DeepSeek confirming paid usage."
+  ],
+  "how_to_read": "Every fact has a linked source. The SK Hynix figures come from its own filing. The DeepSeek pricing story has one source. The chip-bill deadline is approximate.",
+  "sources": "Korea Herald · Seoul Economic Daily · JoongAng Daily · Investing.com · CBC · PBS NewsHour · SCMP · Yicai Global · CNBC · ABC News · MS NOW",
+  "next_edition": "6:52am SGT tomorrow (Christmas Day 🎄)"
+}

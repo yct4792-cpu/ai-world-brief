@@ -49,7 +49,7 @@ ALIASES = {
     "gpt-ada": ["GPT-Ada", "Voyager"], "gemini-titanium": ["Gemini Titanium"], "gpt-6-2-cyber": ["GPT-6.2 Cyber", "Daybreak Red"],
     "claude-mythos-5-2": ["Claude Mythos 5.2", "Mythos 5.2"], "openai-bsd-proof": ["Birch–Swinnerton-Dyer", "Birch and Swinnerton-Dyer"],
     "gemini-helium": ["Gemini Helium", "Gemini Hydrogen"], "hy4-1-flash": ["Hy4.1 Flash", "Hy4"],
-    "deepseek-v4-1-flash": ["DeepSeek-V4.1-Flash-1214", "DeepSeek V4.1-Flash-1214", "V4.1-Flash-1214"],
+    "deepseek-v4-1-flash": ["DeepSeek-V4.1-Flash-1214", "DeepSeek V4.1-Flash-1214", "V4.1-Flash-1214", "V4.1 Flash"],
     "mistral-5": ["Mistral 5 Flash", "Mistral 5 Nano", "Mistral 5", "NemoChonk"], "qwen4": ["Qwen4-Max", "Qwen4"],
     "gpt-live-1-2": ["GPT-Live-1.2", "GPT-Live"], "gemini-live": ["Gemini Live"], "inkling-interaction": ["Inkling"],
     "nano-banana-3": ["Nano Banana 3"], "seedance-2-6": ["Seedance 2.6", "Seed World"], "amazon-ergo": ["Amazon Ergo"], "crescent-island": ["Crescent Island"], "noetra": ["Noetra"], "sea-lion": ["SEA-LION"],

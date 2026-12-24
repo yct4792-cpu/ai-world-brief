@@ -35,8 +35,8 @@ STATUS = {"public": ("Available", "已上线", "s-pub"), "preview": ("Preview", 
 FLAG = {"US": "🇺🇸", "CN": "🇨🇳", "EU": "🇪🇺", "JP": "🇯🇵", "SG": "🇸🇬", "IN": "🇮🇳", "KR": "🇰🇷", "OTHER": "🌐"}
 SHORT = {"agent": ("Agents", "智能体"), "dev": ("Coding", "编程"), "frontier": ("Frontier", "前沿"), "restricted": ("Invite", "受邀"),
          "fast": ("Fast/open", "快速开源"), "media": ("Media", "媒体"), "science": ("Science", "科学"), "chip": ("Chips", "芯片"), "sovereign": ("National", "国家")}
-SUBNAME = {"agent": ("Agents", "智能体"), "dev": ("Coding", "编程"), "frontier": ("Top models", "顶级模型"), "restricted": ("Invite-only", "受邀使用"),
-           "fast": ("Fast & open", "快速开源"), "media": ("Voice & video", "语音视频"), "science": ("Science", "科学"), "chip": ("Chips", "芯片"), "sovereign": ("National", "国家地区")}
+SUBNAME = {"agent": ("Agents", "智能体"), "dev": ("Coding", "编程"), "frontier": ("Top AI", "顶级模型"), "restricted": ("Invite", "受邀"),
+           "fast": ("Cheap/open", "快速开源"), "media": ("Voice", "语音视频"), "science": ("Science", "科学"), "chip": ("Chips", "芯片"), "sovereign": ("National", "国家")}
 COLS = [("US", "US", "美国", {"US"}), ("CN", "China", "中国", {"CN"}), ("XX", "Europe & Asia", "欧洲和亚洲", {"EU", "JP", "SG", "IN", "KR", "OTHER"})]
 COMPARE = ("agent", "dev", "frontier", "fast")  # categories that get a side-by-side table
 
@@ -286,8 +286,8 @@ def render(prods, editions, base, newest_id, newest_date):
     for c, sec in zip([c for c in CATS if any(p["category"] == c[0] for p in prods)], secs):
         subs.append((c[0], c[3], SUBNAME[c[0]][0], SUBNAME[c[0]][1], sec))
     count = {c[0]: sum(1 for p in prods if p["category"] == c[0]) for c in CATS}
-    nav = "".join(f'<button type="button" class="sbn{" on" if i == 0 else ""}{" c-" + k if k in count else ""}" data-sub="{k}">{e} {span2(en, zh)}'
-                  + (f' <i>{count[k]}</i>' if k in count else "") + "</button>" for i, (k, e, en, zh, _) in enumerate(subs))
+    nav = "".join(f'<button type="button" class="sbn{" on" if i == 0 else ""}{" c-" + k if k in count else ""}" data-sub="{k}"><span class="sbe">{e}</span>{span2(en, zh)}</button>'
+                  for i, (k, e, en, zh, _) in enumerate(subs))
     panes = "".join(f'<div class="subp{" on" if i == 0 else ""}" data-pane="{k}" id="sub-{k}">{h}</div>' for i, (k, e, en, zh, h) in enumerate(subs))
     tab = f'<div class="subnav" id="subnav">{nav}</div>{panes}{foot}'
     wk = sorted((p for p in prods if 0 <= (end - datetime.date.fromisoformat(latest(p))).days <= 7), key=latest, reverse=True)

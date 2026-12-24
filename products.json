@@ -822,7 +822,9 @@
    "9to5Mac",
    "OfficeChai"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "Opus 5.6 / Sonnet 5.6",
+  "short_zh": "Opus 5.6 / Sonnet 5.6"
  },
  {
   "id": "gemini-4",
@@ -899,7 +901,9 @@
    "Interesting Engineering",
    "OfficeChai"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "Gemini 4",
+  "short_zh": "Gemini 4"
  },
  {
   "id": "claude-fable-5-2",
@@ -1333,7 +1337,9 @@
    "Latin Times",
    "Crypto Briefing"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "BSD maths proof",
+  "short_zh": "BSD 猜想证明"
  },
  {
   "id": "claude-conjectures",
@@ -1784,7 +1790,9 @@
    "VentureBeat",
    "The Next Web"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "DeepSeek V4.1 Flash",
+  "short_zh": "DeepSeek V4.1 Flash"
  },
  {
   "id": "mistral-5",
@@ -1846,7 +1854,9 @@
    "Artificial Analysis",
    "Tech Insider"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "Mistral 5",
+  "short_zh": "Mistral 5"
  },
  {
   "id": "qwen4",
@@ -2159,7 +2169,9 @@
    "9to5Google",
    "PPC Land"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "Gemini Live",
+  "short_zh": "Gemini Live"
  },
  {
   "id": "inkling-interaction",
@@ -2394,7 +2406,9 @@
    "SCMP",
    "Taipei Times"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "Crescent Island",
+  "short_zh": "Crescent Island"
  },
  {
   "id": "ascend-950dt",
@@ -2597,7 +2611,9 @@
    "Light Reading",
    "FourWeekMBA"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "Noetra",
+  "short_zh": "Noetra"
  },
  {
   "id": "sea-lion",
@@ -2659,6 +2675,8 @@
    "Computer Weekly",
    "LLM Reference"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "short": "SEA-LION",
+  "short_zh": "SEA-LION"
  }
 ]

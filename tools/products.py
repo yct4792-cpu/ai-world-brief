@@ -71,9 +71,13 @@ def badge(p):
     en, zh, cls = STATUS.get(p["status"], STATUS["public"])
     return f'<span class="sb {cls}">{span2(en, zh)}</span>'
 
+def nm(p):
+    """Short display name for chips, table headers and lists."""
+    return span2(esc(p.get("short") or p["name"]), esc(p.get("short_zh") or p.get("short") or p.get("name_zh") or p["name"]))
+
 def chip(p, small=False):
-    return (f'<a class="pc c-{p["category"]}{" sm" if small else ""}" href="#p-{p["id"]}" data-sheet="p-{p["id"]}">'
-            f'{span2(esc(p["name"]), esc(p.get("name_zh") or p["name"]))}</a>')
+    return f'<a class="pc c-{p["category"]}{" sm" if small else ""}" href="#p-{p["id"]}" data-sheet="p-{p["id"]}">{nm(p)}</a>'
+
 
 def alias_map(prods):
     m = {}
@@ -145,7 +149,7 @@ def timeline_svg(prods, end):
             ds = sorted({datetime.date.fromisoformat(mm[0]) for mm in (p.get("milestones") or [])} | {datetime.date.fromisoformat(p["launched"])})
             for d in ds:
                 if start <= d <= end:
-                    g.append(f'<a href="#p-{p["id"]}" data-sheet="p-{p["id"]}"><circle cx="{x(d):.1f}" cy="{y}" r="4.6" class="dt c-{c[0]}"><title>{esc(p["name"])} · {d.isoformat()}</title></circle></a>')
+                    g.append(f'<a href="#p-{p["id"]}" data-sheet="p-{p["id"]}"><circle cx="{x(d):.1f}" cy="{y}" r="4.6" class="dt c-{c[0]}"><title>{esc(p.get("short") or p["name"])} · {d.isoformat()}</title></circle></a>')
     g.append("</svg>")
     # SVG text can't hold spans, so render the labels per language
     s = "".join(g)
@@ -156,7 +160,8 @@ def timeline_svg(prods, end):
 def week_list(prods, end, days=31):
     ev = []
     for p in prods:
-        for mm in [[p["launched"], "Launched", "发布"]] + (p.get("milestones") or []):
+        first = {"paused": ["Paused", "已暂停"], "announced": ["Announced", "宣布"], "partner-only": ["Opened to invited partners", "向受邀伙伴开放"]}.get(p["status"], ["Released", "发布"])
+        for mm in (p.get("milestones") or []) + [[p["launched"]] + first]:
             d = datetime.date.fromisoformat(mm[0])
             if 0 <= (end - d).days <= days: ev.append((d, p, mm))
     seen, rows = set(), []
@@ -164,7 +169,7 @@ def week_list(prods, end, days=31):
         if (p["id"], d) in seen: continue
         seen.add((p["id"], d))
         rows.append(f'<a class="ev c-{p["category"]}" href="#p-{p["id"]}" data-sheet="p-{p["id"]}"><span class="evd">{span2(d.strftime("%-d %b"), f"{d.month}月{d.day}日")}</span>'
-                    f'<span class="evt"><b>{span2(esc(p["name"]), esc(p.get("name_zh") or p["name"]))}</b> {FLAG.get(p["country"], "")}<br>'
+                    f'<span class="evt"><b>{nm(p)}</b> {FLAG.get(p["country"], "")}<br>'
                     f'<span class="evs">{span2(fmt(mm[1]), fmt(mm[2] if len(mm) > 2 else mm[1]))}</span></span></a>')
     return "".join(rows[:24])
 
@@ -189,7 +194,7 @@ def compare_table(ps):
             v = (p.get("scores") or {}).get("aa"); return f"<b>{esc(v)}</b>" if v not in (None, "") else "—"
     rows = [("maker", "Maker", "公司"), ("date", "First launched", "首次发布"), ("status", "Status", "状态"), ("price", "Price", "价格"), ("access", "Who can use it", "谁能用")]
     if any((p.get("scores") or {}).get("aa") for p in ps): rows.insert(3, ("aa", "AA index", "AA 指数"))
-    head = "".join(f'<th><a href="#p-{p["id"]}" data-sheet="p-{p["id"]}">{span2(esc(p["name"]), esc(p.get("name_zh") or p["name"]))}</a></th>' for p in ps)
+    head = "".join(f'<th><a href="#p-{p["id"]}" data-sheet="p-{p["id"]}">{nm(p)}</a></th>' for p in ps)
     body = "".join(f'<tr><th>{span2(en, zh)}</th>' + "".join(f"<td>{cell(p, k)}</td>" for p in ps) + "</tr>" for k, en, zh in rows)
     return f'<div class="scroll"><table class="cmp"><tr><th></th>{head}</tr>{body}</table></div>'
 

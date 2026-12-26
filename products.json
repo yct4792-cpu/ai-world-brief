@@ -2683,5 +2683,61 @@
   "checked": "2026-12-24",
   "short": "SEA-LION",
   "short_zh": "SEA-LION"
+ },
+ {
+  "id": "baidu-xiaoda",
+  "name": "Baidu Xiaoda",
+  "name_zh": "百度 Xiaoda",
+  "company": "Baidu",
+  "company_zh": "百度",
+  "country": "CN",
+  "category": "agent",
+  "launched": "2026-12-23",
+  "milestones": [
+   [
+    "2026-12-23",
+    "Unveiled in Shanghai; applications open for a desktop beta",
+    "在上海发布；桌面端测试版开放申请"
+   ]
+  ],
+  "status": "preview",
+  "access_en": "Beta applications are open for the desktop client; no general release date yet.",
+  "access_zh": "桌面客户端测试版开放申请；尚未公布正式发布日期。",
+  "price_en": null,
+  "price_zh": null,
+  "tagline_en": "Baidu's always-on workplace assistant that moves tasks forward unasked",
+  "tagline_zh": "百度推出的常驻职场助手，不用吩咐也会推进任务",
+  "what_en": "Xiaoda is a workplace AI assistant from Baidu's Dazi enterprise agent platform. It tracks tasks and changes in business operations around the clock and moves work forward using past interactions and business context.",
+  "what_zh": "Xiaoda 是百度 Dazi 企业智能体平台推出的职场 AI 助手。它全天候跟踪任务和业务运营变化，并根据过往互动和业务背景推进工作。",
+  "how_en": [
+   "Handles several tasks in parallel from a single entry point",
+   "Uses graph-based memory and watches for changes 24/7",
+   "Works with Dazi, which Baidu says serves **7,000+** companies across 70+ scenarios",
+   "A joint Dazi and Miaoda edition turns repeated tasks into reusable apps"
+  ],
+  "how_zh": [
+   "从单一入口并行处理多项任务",
+   "使用基于图谱的记忆，全天候留意变化",
+   "与 Dazi 配合使用；百度称 Dazi 服务 **7,000 多家**企业、覆盖 70 多个场景",
+   "Dazi 与 Miaoda 联合版可把常用任务变成可重复使用的应用"
+  ],
+  "why_en": "It shows China's firms moving from chatbots you ask to agents that act on their own.",
+  "why_zh": "这显示中国企业正从“你问它答”的聊天机器人转向主动行动的智能体。",
+  "vs_en": "Like Claude Duet, ChatGPT dots and Gemini agent it works without waiting to be asked, but Xiaoda is aimed at company operations.",
+  "vs_zh": "与 Claude Duet、ChatGPT dots 和 Gemini agent 一样不必等人吩咐，但 Xiaoda 面向的是企业运营。",
+  "caveat_en": "All figures are company claims; pricing and beta eligibility have not been given.",
+  "caveat_zh": "所有数字均为公司说法；价格和测试资格尚未公布。",
+  "rivals": [
+   "claude-duet",
+   "chatgpt-dots",
+   "gemini-agent"
+  ],
+  "scores": {},
+  "sources": [
+   "Baidu (as reported)",
+   "TechNode",
+   "AIBase"
+  ],
+  "checked": "2026-12-26"
  }
 ]

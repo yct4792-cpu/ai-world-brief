@@ -2739,5 +2739,71 @@
    "AIBase"
   ],
   "checked": "2026-12-26"
+ },
+ {
+  "id": "glm-5-4",
+  "name": "GLM-5.4",
+  "name_zh": "智谱 GLM-5.4",
+  "company": "Z.ai (Zhipu)",
+  "company_zh": "智谱（Z.ai）",
+  "country": "CN",
+  "category": "fast",
+  "launched": "2026-11-23",
+  "milestones": [
+   [
+    "2026-11-23",
+    "First launched, through GLM Coding Plan subscriptions",
+    "首次发布，通过 GLM Coding Plan 订阅使用"
+   ],
+   [
+    "2026-12-23",
+    "Open weights released: 754B loop transformer",
+    "开放权重：754B 循环 Transformer"
+   ]
+  ],
+  "status": "open-weights",
+  "access_en": "Free to download from Hugging Face and ModelScope under a custom licence; also through the Z.ai API and GLM Coding Plans",
+  "access_zh": "可按自定义许可从 Hugging Face 和 ModelScope 免费下载；也可通过 Z.ai API 和 GLM Coding Plan 使用",
+  "price_en": "Z.ai API $1.40 / $4.40 per 1M input/output tokens",
+  "price_zh": "Z.ai API 每百万输入/输出 token 1.40 / 4.40 美元",
+  "tagline_en": "A very large Chinese model you can download",
+  "tagline_zh": "可以下载的超大型中国模型",
+  "what_en": "GLM-5.4 is the newest large model from Z.ai (Zhipu). It reuses some of its own middle layers, which Z.ai calls a **loop transformer**. Anyone can download it, but running it needs data-centre hardware.",
+  "what_zh": "GLM-5.4 是 Z.ai（智谱）最新的大型模型。它重复使用自身的部分中间层，Z.ai 称之为**循环 Transformer**。任何人都能下载，但运行它需要数据中心级硬件。",
+  "how_en": [
+   "754B parameters; 28 of its 78 layers run twice on shared weights",
+   "About 780GB to download (about 1.5TB in BF16); consumer GPUs cannot run it",
+   "Up to 1M tokens of input and 128K tokens per reply",
+   "Artificial Analysis Intelligence Index: 37"
+  ],
+  "how_zh": [
+   "754B 参数；78 层中有 28 层以共享权重运行两次",
+   "下载约 780GB（BF16 约 1.5TB）；消费级显卡无法运行",
+   "最多 100 万 token 输入，单次回复最多 12.8 万 token",
+   "Artificial Analysis 智能指数：37"
+  ],
+  "why_en": "It is another large Chinese model anyone can host themselves, which keeps pressure on other open models.",
+  "why_zh": "又一款任何人都能自行部署的中国大模型，持续给其他开源模型带来压力。",
+  "vs_en": "It scores 37 on the Artificial Analysis index, behind Kimi K3.1 Pro at 43, but had the lowest hallucination rate (12%) in that comparison.",
+  "vs_zh": "在 Artificial Analysis 指数上得 37 分，落后于 Kimi K3.1 Pro 的 43 分，但在该对比中幻觉率最低（12%）。",
+  "caveat_en": "Z.ai says it matches models of 2 to 3 trillion parameters; that is the company's own claim.",
+  "caveat_zh": "Z.ai 称其可比肩 2 至 3 万亿参数的模型；这是公司自己的说法。",
+  "rivals": [
+   "kimi-k3-2-flash",
+   "deepseek-v4-1-flash",
+   "qwen4",
+   "mistral-5"
+  ],
+  "scores": {
+   "aa": 37,
+   "params": "754B",
+   "context": "1M tokens"
+  },
+  "sources": [
+   "Neurohive",
+   "OfficeChai",
+   "AF.NET"
+  ],
+  "checked": "2026-12-26"
  }
 ]

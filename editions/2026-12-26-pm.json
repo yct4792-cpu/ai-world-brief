@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-26-pm",
+ "date": "2026-12-26",
+ "session": "PM",
+ "edition": "Sat 26 Dec 2026 · PM · 6:52pm SGT",
+ "headline": "OpenAI's own data shows AI progress more than doubled in 2026, and China's Z.ai releases a 754B open model",
+ "short_headline": "AI progress more than doubled in 2026; Z.ai opens a 754B model",
+ "subline": "Measuring the speed of AI · GLM-5.4 weights · SoftBank pauses SB Energy IPO · Cloudflare's 3,000% spike",
+ "note": "**Note:** this morning's 6:52am edition didn't go out because of a scheduling delay on our side. This edition covers **the full 24 hours** since Christmas Day.",
+ "tldr": [
+  "**OpenAI's own capability index** shows its best model gained **22.3 points in 2026, against 9.4 in 2025**. That was published the same day Altman said OpenAI had *slowed* its progress. Epoch AI's independent index agrees progress sped up (13.4 → 22.9).",
+  "**Z.ai (Zhipu) released GLM-5.4's open weights** on 23 Dec: a **754B** \"loop transformer\" with a roughly 780GB download, free to self-host under a custom licence.",
+  "**SoftBank has reportedly paused SB Energy's IPO**, adding strain to financing for its planned $500B Ohio AI campus, which Nvidia backs with up to $105B of conditional credit support (Bloomberg).",
+  "**Cloudflare says calls to its incident-response team are up ~3,000% since 1 Dec**. It blames attackers, including nation-state groups, using \"agentic\" AI hacking tools.",
+  "**Chip bill: still unsigned.** New detail: it sets two chip tiers by performance, with Nvidia Blackwell in the tightly restricted tier and the older H200 in the other."
+ ],
+ "story": {
+  "title": "Is AI speeding up? OpenAI's data says yes",
+  "blocks": [
+   {"p": "On 24 Dec, OpenAI updated its **capability index**, a single score that combines many benchmarks to track how capable its best model is over time. The update added **seven internal models** it had not released before. It showed the top score rising **22.3 points** from 1 January to 1 December 2026, as the lead moved from GPT-5.2 to GPT-Ada. In 2025 it rose only **9.4 points**. OpenAI's own words: the pace of improvement \"accelerated in 2026\"."},
+   {"p": "**The awkward timing:** the same day, Sam Altman posted on X that OpenAI had **slowed** its capability gains for safety reasons. That was part of his pitch for a federal agency to cap AI capability. The two claims don't necessarily conflict, since growth could have been even faster without the slowdown, but the index can't show either way."},
+   {"p": "**Independent check:** Epoch AI, an outside research group, publishes its own index. Using the same three models, it shows a smaller but still clear speed-up: **13.4 points in 2025 against 22.9 in 2026**. So the acceleration isn't just OpenAI marking its own homework."},
+   {"p": "**Why it matters:** faster progress makes this month's safety worries more pressing: METR's audit of Anthropic, OpenAI's EIM-1 incident, and Anthropic's forecast of self-improving AI by summer 2027. OpenAI created the index partly to detect whether AI is *speeding up its own development*. The update doesn't claim that is happening yet."},
+   {"p": "**Caveats:** it is a company-built index (see today's concept). The \"points\" are an abstract scale. Seven of the models are private, so outsiders can't test them."},
+   {"p": "**What to watch:** whether Google and Anthropic publish comparable numbers, and Epoch's own year-end report."},
+   {"src": "The Next Web · The Inference"},
+   {"img": "ai_progress.png", "alt": "Capability gains", "takeaway": "both an insider and an outsider measure show the frontier moving roughly twice as fast in 2026 as in 2025."}
+  ]
+ },
+ "concept": {
+  "title": "Capability indices",
+  "blocks": [
+   {"img": "capability_index.png", "alt": "Capability index concept"},
+   {"p": "Single benchmarks \"saturate\": once models score 95%, the test stops telling you anything. A **capability index** combines many tests on one scale using statistics similar to how standardised exams are scored, where harder questions count more. That lets you compare models across years even as old tests get retired. The catch is that whoever builds the index chooses the tests and the weights. That's why it's worth checking a company's index against an independent one, as with Epoch AI here. Think of it like a stock index: a useful summary, but the result depends on what's included."}
+  ]
+ },
+ "extras": [],
+ "developments": [
+  {
+   "title": "GLM-5.4 open weights: China's largest open \"loop\" model",
+   "flags": "🇨🇳",
+   "blocks": [
+    {"p": "**Facts:** on 23 Dec, Z.ai put GLM-5.4 on Hugging Face and ModelScope: about **754B parameters**, roughly **780GB** as MXFP8 (about 1.5TB in BF16). Its 78 layers include 28 middle layers that run **twice** with shared weights, which Z.ai calls a \"loop transformer\". It runs on SGLang, vLLM and Transformers. The custom licence allows commercial use, with extra review for very large model-hosting businesses. The licence text was revised hours after upload."},
+    {"p": "**Why it matters:** it is another top-tier Chinese model anyone can download, which keeps the pressure on Mistral 5 and US open models."},
+    {"p": "**Caveat:** there are no independent flagship benchmarks yet."},
+    {"src": "Pandaily · Neurohive"}
+   ]
+  },
+  {
+   "title": "SoftBank pauses the SB Energy IPO",
+   "flags": "🇯🇵🇺🇸🇲🇾",
+   "blocks": [
+    {"p": "**Facts:** Bloomberg reports, citing people familiar, that SoftBank has paused SB Energy's planned listing (one or two outlets put the raise at $5–7B). The IPO was meant to supply part of the equity for a planned **$500B Ohio AI campus**. Nvidia's credit support of up to **$105B** applies only as SB Energy finances and completes facilities. SB Energy says phase one is still on track for 2028. SoftBank reportedly is exploring extra data-centre capacity in **Malaysia** as a backup (single source)."},
+    {"p": "**Why it matters:** it is an early sign that funding the AI build-out is getting harder, even as AI progress speeds up."},
+    {"src": "AI Weekly (citing Bloomberg) · TFTC"},
+    {"img": "softbank_ohio.png", "alt": "SoftBank Ohio financing", "takeaway": "the IPO is small next to the full plan, but it was the equity piece that unlocks the rest."}
+   ]
+  },
+  {
+   "title": "Cloudflare: incident calls up ~3,000%",
+   "flags": "🌐",
+   "blocks": [
+    {"p": "**Facts:** in a 22 Dec blog post, Cloudflare's REACT incident-response unit said calls had risen about 3,000% since 1 Dec. It says threat groups, including nation-state actors targeting governments, are running \"agentic offensive frameworks\": AI agents that probe and adapt until something works. They mostly hit unprotected development and test environments. Cloudflare advises taking inventory of every domain, subdomain and API endpoint."},
+    {"p": "**Caveat:** Cloudflare gave no raw numbers, and the figure counts calls for help, not attacks."},
+    {"p": "**Why it matters:** it adds to the cyber surge covered on 23 Dec."},
+    {"src": "The AI Insider · ITdaily"}
+   ]
+  },
+  {
+   "title": "Chip bill: what the two tiers mean",
+   "flags": "🇺🇸🇨🇳",
+   "blocks": [
+    {"p": "**Facts:** still unsigned as of 26 Dec. The bill sets two performance tiers: **Blackwell** in the restricted tier and the older **H200** in the other. It also gives Congress more oversight of Commerce licensing. Trump says he will sign but that \"a lot of the details are up to\" the president."},
+    {"src": "Axios · Al Jazeera · ABC News"}
+   ]
+  },
+  {
+   "title": "OpenAI plans its own retail stores",
+   "flags": "🇺🇸",
+   "blocks": [
+    {"p": "**Facts:** job listings show OpenAI recruiting to build retail spaces for its devices. Its first device is due in 2027."},
+    {"src": "The Next Web"}
+   ]
+  }
+ ],
+ "regions": [
+  ["🇺🇸 US", "OpenAI capability index; chip bill tiers; Cloudflare data; OpenAI retail plans."],
+  ["🇨🇳 China", "Z.ai's GLM-5.4 open weights (754B)."],
+  ["🇪🇺 Europe", "Nothing new (Boxing Day)."],
+  ["🌏 Asia-Pacific", "**Japan:** SoftBank pauses the SB Energy IPO. **Malaysia:** SoftBank reportedly considering extra data-centre capacity there as a backup (single source, unconfirmed). **Singapore: nothing new.**"]
+ ],
+ "numbers": [
+  ["22.3 vs 9.4", "OpenAI index gains, 2026 vs 2025"],
+  ["22.9 vs 13.4", "Epoch AI index, same comparison"],
+  ["754B / ~780GB", "GLM-5.4 parameters and download size"],
+  ["$500B", "SoftBank's planned Ohio AI campus"],
+  ["up to $105B", "Nvidia's conditional credit support"],
+  ["~3,000%", "rise in Cloudflare incident calls since 1 Dec"]
+ ],
+ "watch": [
+  "Chip bill signing before ~1 Jan.",
+  "Independent benchmarks of GLM-5.4.",
+  "Any confirmation of SoftBank's Malaysia plans.",
+  "Year-end reviews from Epoch AI and other trackers."
+ ],
+ "how_to_read": "Every fact has a linked source. OpenAI's index is company-reported. The SoftBank details come from Bloomberg via secondary outlets, and the Malaysia item from a single source. Cloudflare's figure measures calls for help, not attacks.",
+ "sources": "The Next Web · The Inference · Pandaily · Neurohive · AI Weekly (Bloomberg) · TFTC · The AI Insider · ITdaily · Axios · Al Jazeera · ABC News",
+ "next_edition": "6:52am SGT tomorrow"
+}

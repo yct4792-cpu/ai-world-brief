@@ -54,6 +54,7 @@ ALIASES = {
     "gpt-live-1-2": ["GPT-Live-1.2", "GPT-Live"], "gemini-live": ["Gemini Live"], "inkling-interaction": ["Inkling"],
     "nano-banana-3": ["Nano Banana 3"], "seedance-2-6": ["Seedance 2.6", "Seed World"], "amazon-ergo": ["Amazon Ergo"], "crescent-island": ["Crescent Island"], "noetra": ["Noetra"], "sea-lion": ["SEA-LION"],
     "baidu-xiaoda": ["Baidu Xiaoda", "Xiaoda"],
+    "glm-5-4": ["GLM-5.4", "GLM 5.4"],
     "alphafold-kinome": ["AlphaFold Kinome"], "claude-conjectures": ["Claude Conjectures"], "eim1": ["EIM-1"],
 }
 

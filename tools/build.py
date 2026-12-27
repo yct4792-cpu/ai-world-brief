@@ -145,7 +145,7 @@ def nums_html(items, cls, n=None):
     items = items if n is None else items[:n]
     return "".join(f'<div class="num {ks[i % 6]} {cls}"><div class="v">{fmt(v)}</div><div class="t">{fmt(t)}</div></div>' for i, (v, t) in enumerate(items))
 
-SET_ZH = {"max": "最高", "xhigh": "超高", "high": "高", "medium": "中", "low": "低", "": "默认"}
+SET_ZH = {"max": "最高", "xhigh": "超高", "high": "高", "medium": "中", "low": "低", "persistent mode": "持续模式", "": "默认"}
 
 def company_sheet(c, lb, sid, flag):
     key = c.get("key") or c["company"]
@@ -177,7 +177,7 @@ def company_sheet(c, lb, sid, flag):
             f'<div class="small" style="margin:2px 0 8px">{span2("Each model at its best setting; # is its overall rank among all companies.", "每个模型按其最佳设置显示；# 为在所有公司中的总排名。")}</div>{aa_html}'
             f'<h3 style="margin-top:14px">🗳️ {span2("LMArena (people’s votes)", "LMArena（用户投票）")}</h3>'
             f'<div class="small" style="margin:2px 0 8px">{span2("Elo rating from blind side-by-side votes; # is its overall rank.", "盲测投票得出的 Elo 评分；# 为总排名。")}</div>{ar_html}'
-            f'<div class="small" style="margin-top:12px">{span2("Only models in the top 60 of 110 index entries and the Arena top 30 are listed, as of ", "只列出指数 110 项中前 60 项以及 Arena 前 30 名的模型，截至 ")}{esc(lb["as_of"])}.</div>'
+            f'<div class="small" style="margin-top:12px">{span2("Only models in the top 60 of 112 index entries and the Arena top 30 are listed, as of ", "只列出指数 112 项中前 60 项以及 Arena 前 30 名的模型，截至 ")}{esc(lb["as_of"])}.</div>'
             f'</div></div>')
 
 def models_html(lb):

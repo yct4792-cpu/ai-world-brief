@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-27-am",
+ "date": "2026-12-27",
+ "session": "AM",
+ "edition": "Sun 27 Dec 2026 · AM · 6:52am SGT",
+ "headline": "AI-powered hackers target banks, including a breach of 9 Korean banks, and Japan approves a ¥160T AI and chip plan",
+ "short_headline": "AI hackers hit banks; Japan approves a ¥160T AI and chip plan",
+ "subline": "Banking security · Japan's industrial strategy · Amazon lets in an outside AI shopping agent · Nvidia vs Anthropic",
+ "note": "**Quiet holiday weekend:** no new model launches in the US overnight, and the chip bill is still unsigned. This edition focuses on two significant Asia stories plus updates.",
+ "tldr": [
+  "**FT: banks face a surge in AI-powered cyberattacks.** A hacker allegedly breached up to **9 South Korean banks** in October using Claude Code and an AI tool called Artex, exposing data on about **68,000** people.",
+  "**Standard Chartered** suspended online and mobile banking in parts of Asia and Africa for **two days**. US insurer **Principal Financial** shut systems for **12 days** after an attack its CEO called AI-powered.",
+  "**Japan's Cabinet approved a ¥160 trillion, five-year growth plan** (25 Dec), including **¥39.4T** for chips for physical AI.",
+  "**Amazon let an outside AI shopping agent in for the first time**, through a deal with startup Instinct. Checkout stays on Amazon.",
+  "**Nvidia's AI account criticised Anthropic's block on pretraining research** without naming it, and Musk replied \"Good point\". Nvidia is an Anthropic investor."
+ ],
+ "story": {
+  "title": "AI hacking reaches the banks",
+  "blocks": [
+   {"p": "All month this brief has tracked a rise in AI-assisted cyberattacks: incident-response firms turning victims away (23 Dec) and Cloudflare's ~3,000% jump in emergency calls (26 Dec). On 26 Dec, the **Financial Times** showed where much of it is landing: **banks**."},
+   {"p": "**The Korea case:** in October, a 26-year-old hacker, described in reports as Chinese, allegedly broke into **up to nine major South Korean banks**. Reports say he used Anthropic's **Claude Code**, a coding agent, together with a new AI penetration-testing tool called **Artex**. Personal and credit-card data for about **68,000 people** was accessed."},
+   {"p": "**Elsewhere:** Standard Chartered, a major bank in Singapore and Malaysia, suspended internet and mobile banking in **parts of Asia and Africa** for two days over attempted attacks. Reports don't say which countries were affected. Principal Financial Group shut its systems for **12 days** in December after an attack its CEO described as AI-powered. CrowdStrike's Adam Meyers told the FT that banks take a disproportionate share of attacks \"because that is where the money is\", and at least 12 AI-based tools are increasingly aimed at them."},
+   {"p": "**Why it matters:** AI coding agents make skilled hacking cheaper and faster. One person can now do what once took a team. It also puts AI labs on the spot, since their tools can be misused even with safeguards in place."},
+   {"p": "**Caveats:** attribution is hard. \"AI-powered\" is often the victim's own description, and the Korea details come via the FT through secondary outlets. A social-media claim that Bank of India froze transfers could not be verified."},
+   {"p": "**What to watch:** responses from Korean regulators and Anthropic; whether Asian central banks, including MAS and Bank Negara, issue new guidance; and how banks use defensive AI."},
+   {"src": "Anews (citing FT) · Express Tribune · MyInd (Korea case)"},
+   {"img": "bank_outages.png", "alt": "Bank outages", "takeaway": "attacks are now causing outages that last days, not just data leaks."}
+  ]
+ },
+ "concept": {
+  "title": "The attack chain",
+  "blocks": [
+   {"img": "attack_chain.png", "alt": "Attack chain"},
+   {"p": "Security teams think of an attack as a **chain** of steps: find a target, build an exploit, get in, then steal or disrupt. AI speeds up every link, especially steps 1 and 2, where coding agents can write and adjust attack code in minutes. The good news is that defenders only need to break **one** link: know every system you expose, patch quickly, watch for misuse of AI tools, and keep isolated backups so an outage doesn't become a disaster. **Personal tip:** turn on app-based two-factor authentication for your bank, and be wary of unusually convincing messages. AI also makes scam emails and calls more believable."}
+  ]
+ },
+ "extras": [],
+ "developments": [
+  {
+   "title": "Japan's ¥160 trillion growth plan",
+   "flags": "🇯🇵",
+   "blocks": [
+    {"p": "**Facts:** on 25 Dec, the Cabinet approved the Japan Growth Strategy Execution Plan. It estimates about ¥160T of public and private investment across 17 strategic industries from 2027 to 2031. That includes **¥39.4T** for semiconductors for physical AI (at least ¥3.9T of it government money), **¥7.7T** for \"vertical\" industry-specific AI and **¥4.6T** for physical AI. The target is ¥15T in domestic chip sales by 2030, and the longer-term roadmap envisions more than ¥370T by FY2040."},
+    {"p": "**Why it matters:** it is one of Asia's biggest state-led AI and chip pushes, and it fits Japan's robot targets and its Rapidus chip project."},
+    {"p": "**Caveat:** these are investment estimates, not budgets, and legislation is due in the 2027 Diet session."},
+    {"src": "Seoul Economic Daily · Unite.AI"},
+    {"img": "japan_plan.png", "alt": "Japan plan", "takeaway": "chips get about five times more than AI software in Japan's plan. Tokyo is betting on hardware."}
+   ]
+  },
+  {
+   "title": "Amazon lets in an outside AI shopping agent",
+   "flags": "🇺🇸",
+   "blocks": [
+    {"p": "**Facts:** around 21–22 Dec, Amazon struck a deal with startup Instinct. Instinct users get product recommendations from Amazon's catalogue through Alexa for Shopping, while checkout and sponsored listings stay on Amazon. It reverses Amazon's ban on outside shopping agents (it had blocked Meta's Muse). Andy Jassy says Amazon is talking with \"every single one\" of the general-purpose assistants. Reports say talks with Meta and OpenAI are moving slowly."},
+    {"p": "**Why it matters:** it is an early template for how big platforms may let AI agents shop for people, on the platforms' own terms."},
+    {"src": "Malay Mail · Yahoo Finance"}
+   ]
+  },
+  {
+   "title": "Nvidia and Musk push back on Anthropic's research block",
+   "flags": "🇺🇸",
+   "blocks": [
+    {"p": "**Facts:** Anthropic plans to block outside pretraining research on its next Opus model (its own internal research models are exempt). Co-founder Sam McCandlish admits it \"will catch some legitimate research\". Nvidia's official AI account posted a clip of Jensen Huang praising open research, which was widely read as a rebuke. Musk replied \"Good point\". Anthropic has not publicly responded."},
+    {"p": "**Why it matters:** it is a public split between an AI lab and its own chip supplier and investor over how open frontier research should be."},
+    {"src": "The Next Web · Seoul Economic Daily"}
+   ]
+  },
+  {
+   "title": "Chip bill: still waiting, with higher penalties",
+   "flags": "🇺🇸🇨🇳",
+   "blocks": [
+    {"p": "**Facts:** it was still unsigned as of 26 Dec. Congress presented it to Trump on Monday 21 Dec, giving him until about New Year's Day to act. New detail: it raises the maximum civil penalty for export violations from **$300,000 to $1.2 million**."},
+    {"src": "The Hill · ABC News"}
+   ]
+  }
+ ],
+ "regions": [
+  ["🇺🇸 US", "Principal Financial outage; Amazon–Instinct deal; Nvidia vs Anthropic; chip bill pending."],
+  ["🇨🇳 China", "A reportedly Chinese hacker is behind the Korean bank breaches. No model launches."],
+  ["🇪🇺 Europe", "Nothing new (holiday)."],
+  ["🌏 Asia-Pacific", "**Japan:** ¥160T plan. **Korea:** bank breaches. **Singapore/Malaysia:** no country-specific news. Standard Chartered, a major bank in both, had a two-day online outage in \"parts of Asia and Africa\", but reports don't name the countries."]
+ ],
+ "numbers": [
+  ["9 / 68,000", "Korean banks allegedly breached / people whose data was exposed"],
+  ["12 days", "Principal Financial's systems shutdown"],
+  ["12+", "AI-based hacking tools aimed at banks (FT)"],
+  ["¥160T", "Japan's five-year plan"],
+  ["¥39.4T", "of that, for chips"],
+  ["$1.2M", "new maximum civil penalty under the chip bill"]
+ ],
+ "watch": [
+  "Chip bill signing before ~1 Jan.",
+  "Regulator and Anthropic responses to the Korean bank breaches.",
+  "Whether more AI assistants (OpenAI, Meta) get Amazon deals.",
+  "Year-end reviews and 2027 forecasts from the labs."
+ ],
+ "how_to_read": "Every fact has a linked source. The bank details come from FT reporting via secondary outlets, and \"AI-powered\" is often the victim's own description. Japan's figures are investment estimates, not budgets.",
+ "sources": "Anews (FT) · Express Tribune · MyInd · Seoul Economic Daily · Unite.AI · Malay Mail · Yahoo Finance · The Next Web · The Hill · ABC News",
+ "next_edition": "6:52pm SGT today"
+}

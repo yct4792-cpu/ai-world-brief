@@ -311,6 +311,11 @@
     "2026-09-30",
     "Reported $1B round at a $10B valuation",
     "据报道融资 10 亿美元，估值 100 亿美元"
+   ],
+   [
+    "2026-12-21",
+    "Amazon deal: product picks from Alexa for Shopping inside Instinct chats",
+    "与亚马逊合作：在 Instinct 聊天中提供 Alexa for Shopping 商品推荐"
    ]
   ],
   "status": "preview",
@@ -351,9 +356,10 @@
    "Fortune",
    "TechCrunch",
    "SiliconANGLE",
-   "Built In"
+   "Built In",
+   "Amazon"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-27"
  },
  {
   "id": "skydive",
@@ -2805,5 +2811,133 @@
    "AF.NET"
   ],
   "checked": "2026-12-26"
+ },
+ {
+  "id": "alexa-for-shopping",
+  "name": "Alexa for Shopping",
+  "name_zh": "Alexa for Shopping",
+  "company": "Amazon",
+  "company_zh": "亚马逊",
+  "country": "US",
+  "category": "agent",
+  "launched": "2026-05-13",
+  "milestones": [
+   [
+    "2026-05-13",
+    "Launched, combining the Rufus shopping assistant with Alexa+",
+    "发布，整合 Rufus 购物助手与 Alexa+"
+   ],
+   [
+    "2026-11-13",
+    "International availability added",
+    "增加国际市场"
+   ],
+   [
+    "2026-12-21",
+    "Comes to Instinct chats in the US",
+    "在美国进入 Instinct 聊天"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Signed-in Amazon customers in 13 countries, including the US, UK, Japan and India; beta in the UAE and Turkey.",
+  "access_zh": "13个国家的已登录亚马逊用户可用，包括美国、英国、日本和印度；阿联酋和土耳其为测试版。",
+  "price_en": "Free",
+  "price_zh": "免费",
+  "tagline_en": "Amazon's AI shopping assistant, now usable inside Instinct",
+  "tagline_zh": "亚马逊的 AI 购物助手，现可在 Instinct 中使用",
+  "what_en": "Alexa for Shopping is Amazon's AI shopping assistant. It answers product questions, compares items, tracks prices and orders, and can buy at a price you set. A December deal lets US Instinct users get its recommendations in their chats.",
+  "what_zh": "Alexa for Shopping 是亚马逊的 AI 购物助手，可回答商品问题、比较商品、追踪价格和订单，并按你设定的价格下单。12月的合作让美国的 Instinct 用户能在聊天中获得它的推荐。",
+  "how_en": [
+   "Lives in the Amazon app, on the website and on Echo Show devices",
+   "Shows up to a year of price history and sends price alerts",
+   "Can run scheduled actions, such as repeat buys and gift reminders",
+   "In Instinct, picks arrive by iMessage or RCS and you check out on Amazon"
+  ],
+  "how_zh": [
+   "内置于亚马逊应用、网站和 Echo Show 设备",
+   "显示最长一年的价格走势，并发送降价提醒",
+   "可执行定时操作，如重复购买和送礼提醒",
+   "在 Instinct 中，推荐通过 iMessage 或 RCS 送达，结账在亚马逊完成"
+  ],
+  "why_en": "It shows Amazon letting an outside agent bring shoppers in while keeping checkout and sponsored listings for itself.",
+  "why_zh": "这显示亚马逊允许外部智能体带来购物者，同时把结账和赞助商品位留在自己手里。",
+  "vs_en": "Amazon had blocked Meta's Muse from shopping on its store; Instinct is the first outside agent let in.",
+  "vs_zh": "亚马逊此前屏蔽了 Meta 的 Muse 在其商店购物；Instinct 是首个获准进入的外部智能体。",
+  "caveat_en": null,
+  "caveat_zh": null,
+  "rivals": [
+   "meta-muse",
+   "instinct"
+  ],
+  "scores": {},
+  "sources": [
+   "Amazon",
+   "Malay Mail",
+   "Yahoo Finance"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "artex",
+  "name": "Artex",
+  "name_zh": "Artex",
+  "company": "Autumn-27 (GitHub account)",
+  "company_zh": "Autumn-27（GitHub 账号）",
+  "country": "CN",
+  "category": "restricted",
+  "launched": "2026-07-26",
+  "milestones": [
+   [
+    "2026-07-26",
+    "Appears on GitHub as open source",
+    "以开源形式出现在 GitHub"
+   ],
+   [
+    "2026-10-07",
+    "CrowdStrike reports its use against South Korean banks",
+    "CrowdStrike 报告其被用于攻击韩国银行"
+   ],
+   [
+    "2026-10-10",
+    "Reported: developer closes the code and stops updates",
+    "据报道开发者转为闭源并停止更新"
+   ]
+  ],
+  "status": "paused",
+  "access_en": "Was open source; the developer closed it and stopped updates, though earlier copies and offshoots remain.",
+  "access_zh": "原为开源；开发者已转为闭源并停止更新，但早期副本和衍生版本仍在。",
+  "price_en": null,
+  "price_zh": null,
+  "tagline_en": "AI agent tool for security testing, misused against banks",
+  "tagline_zh": "用于安全测试的 AI 智能体工具，被滥用于攻击银行",
+  "what_en": "Artex is a penetration-testing suite, software meant for checking a system's defences, that lets AI agents do much of the work. It was developed in China, and an attacker used it together with Claude agents against South Korean banks.",
+  "what_zh": "Artex 是一套渗透测试工具，本意是检查系统防御，由 AI 智能体完成大部分工作。它开发于中国，有攻击者将它与 Claude 智能体一起用于攻击韩国银行。",
+  "how_en": [
+   "Several AI agents split up the work of testing a system",
+   "Runs on outside language models chosen by the user",
+   "In the Korea case the main model was DeepSeek, with others and Claude Code alongside"
+  ],
+  "how_zh": [
+   "多个 AI 智能体分工测试系统",
+   "由使用者选择外部语言模型来驱动",
+   "韩国案件中主要模型是 DeepSeek，另配合其他模型和 Claude Code"
+  ],
+  "why_en": "It shows how freely shared agent tools can let one person attack many large organisations.",
+  "why_zh": "它显示公开分享的智能体工具可能让一个人攻击许多大型机构。",
+  "vs_en": "Unlike invite-only security models such as GPT-6.2 Cyber, it was open for anyone to download.",
+  "vs_zh": "与 GPT-6.2 Cyber 这类受邀使用的安全模型不同，它曾可供任何人下载。",
+  "caveat_en": "Who develops it is not confirmed, and the launch date comes from a single outlet.",
+  "caveat_zh": "开发者身份未经证实，发布日期仅来自一家媒体。",
+  "rivals": [
+   "gpt-6-2-cyber",
+   "claude-mythos-5-2"
+  ],
+  "scores": {},
+  "sources": [
+   "BleepingComputer",
+   "CrowdStrike",
+   "Pasquale Pillitteri"
+  ],
+  "checked": "2026-12-27"
  }
 ]

@@ -2939,5 +2939,287 @@
    "Pasquale Pillitteri"
   ],
   "checked": "2026-12-27"
+ },
+ {
+  "id": "workbuddy",
+  "name": "WorkBuddy",
+  "name_zh": "WorkBuddy",
+  "company": "Tencent",
+  "company_zh": "腾讯",
+  "category": "agent",
+  "launched": "2026-03-09",
+  "milestones": [
+   [
+    "2026-03-09",
+    "Launched in China as a desktop agent for office tasks",
+    "在中国发布，定位为处理办公任务的桌面智能体"
+   ],
+   [
+    "2026-05-29",
+    "Opened to users outside China",
+    "向中国以外的用户开放"
+   ],
+   [
+    "2026-06-05",
+    "Enterprise Edition announced",
+    "发布企业版"
+   ],
+   [
+    "2026-12-22",
+    "Tencent's figure of $500M+ annualised gross revenue reported",
+    "报道称腾讯公布年化总收入超过5亿美元"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Available in China and to users elsewhere; there is also an enterprise edition.",
+  "access_zh": "中国及其他地区用户可用；另有企业版。",
+  "price_en": null,
+  "price_zh": null,
+  "tagline_en": "Tencent's office agent that turns plain requests into finished work",
+  "tagline_zh": "腾讯的办公智能体，一句话交代即可出成果",
+  "what_en": "WorkBuddy is Tencent's AI agent for office work. You describe a task in plain words; it breaks it into steps, uses other tools and produces the finished document or report.",
+  "what_zh": "WorkBuddy 是腾讯的办公 AI 智能体。用日常语言说明任务，它会拆分步骤、调用其他工具，并交出成品文档或报告。",
+  "how_en": [
+   "Takes tasks remotely from chat apps such as Slack, Telegram, Discord and WeChat",
+   "Connects to tools such as GitHub, Jira, Gmail and Notion",
+   "Comes with **100+** built-in expert roles",
+   "Lets users choose between several models"
+  ],
+  "how_zh": [
+   "可从 Slack、Telegram、Discord、微信等聊天应用远程派活",
+   "连接 GitHub、Jira、Gmail、Notion 等工具",
+   "内置 **100 多个**专家角色",
+   "用户可在多个模型之间选择"
+  ],
+  "why_en": "It is one of the first Chinese AI agents to report large recurring revenue.",
+  "why_zh": "它是最早公布可观经常性收入的中国 AI 智能体之一。",
+  "vs_en": "Competes with Doubao Work and Qianwen Office; one tracker puts it second on monthly users, another first on visits.",
+  "vs_zh": "对手是 Doubao Work 和 Qianwen Office；一家统计显示其月活排第二，另一家按访问量排第一。",
+  "caveat_en": "The revenue figure is Tencent's own, unaudited, and based on seven days of sales.",
+  "caveat_zh": "收入数字为腾讯自行公布，未经审计，且按七天的销售推算。",
+  "rivals": [
+   "doubao-work",
+   "qianwen-office",
+   "baidu-xiaoda"
+  ],
+  "sources": [
+   "TechNode",
+   "Pandaily",
+   "KrASIA/36Kr (as reported)"
+  ],
+  "country": "CN",
+  "scores": {},
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "doubao-work",
+  "name": "Doubao Work",
+  "name_zh": "Doubao Work",
+  "company": "ByteDance",
+  "company_zh": "字节跳动",
+  "category": "agent",
+  "launched": "2026-08-25",
+  "milestones": [
+   [
+    "2026-08-25",
+    "Launched, spun out of the work mode in the Doubao assistant",
+    "从豆包助手的工作任务模式独立出来正式发布"
+   ],
+   [
+    "2026-12-03",
+    "Shared AI coworkers opened to enterprise customers",
+    "向企业客户开放共享 AI 同事"
+   ],
+   [
+    "2026-12-22",
+    "ByteDance's RMB 6.5B+ enterprise ARR with Feishu reported",
+    "报道字节公布与飞书合计企业 ARR 超过65亿元"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Its own desktop app and inside Doubao on PC; sign in with a Feishu account for work data.",
+  "access_zh": "有独立桌面客户端，也内置于豆包电脑版；用飞书账号登录可处理工作数据。",
+  "price_en": "Newly activated business customers get a 14-day free trial of AI coworkers.",
+  "price_zh": "新开通的企业客户可免费试用 AI 同事14天。",
+  "tagline_en": "ByteDance's office agent, tied into the Feishu work app",
+  "tagline_zh": "字节跳动的办公智能体，与飞书深度打通",
+  "what_en": "Doubao Work is ByteDance's AI agent for office work. It drafts documents, builds spreadsheets and slides, fills in forms in a browser and writes results back into Feishu.",
+  "what_zh": "Doubao Work 是字节跳动的办公 AI 智能体。它起草文档、制作表格和幻灯片、在浏览器里填表，并把结果写回飞书。",
+  "how_en": [
+   "Reads chats, documents and calendars in Feishu within the user's permissions",
+   "Can run a browser or cloud computer for longer tasks",
+   "Companies can set up shared AI coworkers with their own names and permissions",
+   "Coworkers can handle approvals, meetings and company email"
+  ],
+  "how_zh": [
+   "在用户权限范围内读取飞书里的聊天、文档和日历",
+   "可操作浏览器或云电脑完成较长任务",
+   "企业可设置有独立名字和权限的共享 AI 同事",
+   "AI 同事可处理审批、会议和企业邮件"
+  ],
+  "why_en": "Sitting inside a work app people already use makes it easy to adopt and charge for.",
+  "why_zh": "嵌在员工本就在用的办公应用里，容易推广，也容易收费。",
+  "vs_en": "Competes with WorkBuddy and Qianwen Office; ByteDance reports higher enterprise revenue together with Feishu, a different measure from Tencent's.",
+  "vs_zh": "对手是 WorkBuddy 和 Qianwen Office；字节公布的收入（含飞书）更高，但口径与腾讯不同。",
+  "caveat_en": "User and revenue figures are company statements, and the revenue includes Feishu.",
+  "caveat_zh": "用户和收入数字为公司说法，且收入包含飞书。",
+  "rivals": [
+   "workbuddy",
+   "qianwen-office",
+   "baidu-xiaoda"
+  ],
+  "sources": [
+   "Pandaily",
+   "TechNode",
+   "Yicai Global",
+   "KrASIA/36Kr (as reported)"
+  ],
+  "country": "CN",
+  "scores": {},
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "qianwen-office",
+  "name": "Qianwen Office",
+  "name_zh": "Qianwen Office",
+  "company": "Alibaba",
+  "company_zh": "阿里巴巴",
+  "category": "agent",
+  "launched": "2026-08-03",
+  "milestones": [
+   [
+    "2026-08-03",
+    "Public beta opens in China as QwenWork",
+    "以 QwenWork 之名在中国开启公测"
+   ],
+   [
+    "2026-08-11",
+    "Paid yearly plans reported, from 200 yuan",
+    "报道称推出付费年费套餐，200元起"
+   ],
+   [
+    "2026-12-22",
+    "Reported moved into a new Enterprise AI business unit",
+    "报道称并入新的企业 AI 事业单元"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Web and desktop in China, with DingTalk built in or planned.",
+  "access_zh": "在中国提供网页版和桌面客户端，并与钉钉打通。",
+  "price_en": "Yearly plans reported from 200 yuan (about US$30) to 1,499 yuan.",
+  "price_zh": "报道称年费套餐为200元至1,499元。",
+  "tagline_en": "Alibaba's all-in-one workplace agent built around Qwen and DingTalk",
+  "tagline_zh": "阿里基于 Qwen 和钉钉的一站式办公智能体",
+  "what_en": "Qianwen Office (also called QwenWork) is Alibaba's AI agent for individuals and companies. It writes documents, makes web pages, images and video, and handles messages and schedules in DingTalk.",
+  "what_zh": "Qianwen Office（又称 QwenWork）是阿里面向个人和企业的 AI 智能体。它写文档、做网页、图片和视频，并在钉钉里处理消息和日程。",
+  "how_en": [
+   "Takes requests in plain language, on the web or desktop",
+   "Offers four model tiers, from Economy to Flagship",
+   "Connects to company databases and business systems",
+   "Saves expert workflows as reusable skills"
+  ],
+  "how_zh": [
+   "在网页或桌面端用日常语言下达任务",
+   "提供从经济到旗舰四档模型",
+   "可连接企业数据库和业务系统",
+   "把专家做法存为可复用的技能"
+  ],
+  "why_en": "Alibaba is putting its office tools under one unit to earn revenue from AI.",
+  "why_zh": "阿里把办公工具归到一个单元，目标是靠 AI 赚钱。",
+  "vs_en": "One tracker puts it ahead of WorkBuddy and Doubao Work on monthly users; Alibaba has not given a revenue figure for the new unit.",
+  "vs_zh": "一家统计显示其月活领先于 WorkBuddy 和 Doubao Work；阿里尚未公布新单元的收入。",
+  "caveat_en": "The 46.7M user count comes from a single tracker.",
+  "caveat_zh": "4,670万用户数仅来自一家统计机构。",
+  "rivals": [
+   "workbuddy",
+   "doubao-work",
+   "baidu-xiaoda"
+  ],
+  "sources": [
+   "Alibaba Cloud",
+   "SCMP",
+   "AIbase (as reported)"
+  ],
+  "country": "CN",
+  "scores": {},
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "qoder",
+  "name": "Qoder",
+  "name_zh": "Qoder",
+  "company": "Alibaba",
+  "company_zh": "阿里巴巴",
+  "category": "dev",
+  "launched": "2025-08-21",
+  "milestones": [
+   [
+    "2025-08-21",
+    "Free public preview opens worldwide",
+    "全球开放免费公测"
+   ],
+   [
+    "2026-05-15",
+    "Qoder 1.0 released",
+    "发布 Qoder 1.0"
+   ],
+   [
+    "2026-08-27",
+    "Rebuilt to suit non-programmers too",
+    "改版，让非程序员也能使用"
+   ],
+   [
+    "2026-11-03",
+    "$10 a month Lite plan introduced",
+    "推出每月10美元的 Lite 套餐"
+   ],
+   [
+    "2026-12-22",
+    "Reported moved into Alibaba's Enterprise AI business unit",
+    "报道称并入阿里企业 AI 事业单元"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Desktop app, IDE, JetBrains plugin, command line, mobile and web.",
+  "access_zh": "提供桌面应用、IDE、JetBrains 插件、命令行、手机和网页版。",
+  "price_en": "Free tier; Lite US$10 and Pro US$20 a month, with higher plans above.",
+  "price_zh": "有免费档；Lite 每月10美元，Pro 每月20美元，另有更高档。",
+  "tagline_en": "Alibaba's coding agent that plans, writes and tests software",
+  "tagline_zh": "阿里的编程智能体，能规划、编写和测试软件",
+  "what_en": "Qoder is Alibaba's AI coding tool. You describe what you want and its agent plans the work, writes the code, runs it and checks the result.",
+  "what_zh": "Qoder 是阿里的 AI 编程工具。说明需求后，它的智能体会规划、写代码、运行并检查结果。",
+  "how_en": [
+   "Quest Mode takes a written spec and works through it end to end",
+   "Builds a wiki that documents the codebase",
+   "Remembers project patterns and your coding style",
+   "Connects to outside tools through MCP"
+  ],
+  "how_zh": [
+   "Quest Mode 按书面需求从头到尾完成任务",
+   "自动生成代码库说明文档",
+   "记住项目习惯和你的编码风格",
+   "通过 MCP 连接外部工具"
+  ],
+  "why_en": "It is Alibaba's entry in the fast-growing market for coding agents.",
+  "why_zh": "这是阿里在快速增长的编程智能体市场中的产品。",
+  "vs_en": "Competes with Claude Code, Codex, GitHub Copilot and Google Antigravity, with a cheaper entry plan.",
+  "vs_zh": "对手是 Claude Code、Codex、GitHub Copilot 和 Google Antigravity，入门价更低。",
+  "caveat_en": "Features are as the company describes them.",
+  "caveat_zh": "功能说明以公司介绍为准。",
+  "rivals": [
+   "claude-code",
+   "openai-codex",
+   "github-copilot",
+   "google-antigravity"
+  ],
+  "sources": [
+   "Alibaba (press release)",
+   "Alibaba Cloud",
+   "Pandaily",
+   "CnTechPost"
+  ],
+  "country": "CN",
+  "scores": {},
+  "checked": "2026-12-27"
  }
 ]

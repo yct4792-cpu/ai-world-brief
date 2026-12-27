@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-27-pm",
+ "date": "2026-12-27",
+ "session": "PM",
+ "edition": "Sun 27 Dec 2026 · PM · 6:52pm SGT",
+ "headline": "China's \"AI office\" war: Tencent, ByteDance and Alibaba turn agents into revenue",
+ "short_headline": "China's AI office war: agents turn into revenue",
+ "subline": "A quiet Sunday · a deep dive into China's workplace AI race · chip bill still unsigned",
+ "note": "**Quiet Sunday:** there was no major breaking AI news in Asia today. Instead, this edition takes a closer look at one of the most important trends of late 2026: Chinese tech giants making money from AI \"office agents\".",
+ "tldr": [
+  "**Tencent says WorkBuddy**, its AI office agent, has passed **$500M+** in annualised gross revenue.",
+  "**ByteDance says Doubao Work and Feishu** together passed **RMB 6.5B** (about $0.9B) in enterprise annual recurring revenue. Doubao Work reached 12M daily users four months after launch.",
+  "**Alibaba** merged Qianwen Office, DingTalk, Qoder and Lingyang into a new **Enterprise AI business unit**. One tracker shows Qianwen Office leading on monthly users (46.7M).",
+  "**Why now:** the giants need AI revenue to pay back huge chip and training bills, and offices are the first place they are getting it.",
+  "**Chip bill:** still unsigned as of today. Trump's window runs to about 1 January."
+ ],
+ "story": {
+  "title": "China's AI office war",
+  "blocks": [
+   {"p": "In the West, the AI debate this month has been about safety and superintelligence. In China, a quieter race is producing actual revenue: **AI agents that do office work**. These tools sit inside the chat-and-workplace apps Chinese companies already use (DingTalk, Feishu/Lark and WeChat Work). They write reports, build spreadsheets, handle approvals and summarise meetings."},
+   {"p": "A KrASIA/36Kr investigation (22 Dec) describes how the three giants are now **selling these agents to businesses and spending heavily to win customers**. **Tencent** said on its earnings call that **WorkBuddy** had passed **$500M** in annualised gross revenue, based on the preceding seven days. **ByteDance** said in December that enterprise ARR from **Doubao Work and Feishu** combined had passed **RMB 6.5B**. **Alibaba** responded by reorganising: it created an Enterprise AI business unit grouping Qianwen Office, DingTalk, the Qoder coding tool and Lingyang."},
+   {"p": "**Who's winning?** It depends on who's counting. One tracker shows **Qianwen Office** with 46.7M monthly users, ahead of WorkBuddy (36.7M) and Doubao Work (19.3M). An Analysys ranking by visits puts **WorkBuddy** first. The two measure different things."},
+   {"p": "**Why it matters:** this is AI's business model taking shape. Chatbots are hard to charge for, and DeepSeek has only just begun to consider pay-per-use. Office agents earn **recurring revenue** from companies. Combined with this week's \"flash\" models that run cheaply on domestic chips, it shows China building an AI economy that relies less on US hardware."},
+   {"p": "**Caveats:** the revenue figures are company statements, not audited, and use different metrics (gross revenue vs ARR, one product vs two). Heavy customer subsidies may flatter the early numbers."},
+   {"p": "**What to watch:** Alibaba's first revenue figure for its new unit, price wars, and whether these agents expand to Southeast Asia, where DingTalk and Lark already have users."},
+   {"src": "Let's Data Science (KrASIA/36Kr) · Tech Buzz China · AI Magazine · AIbase"},
+   {"img": "office_agent_revenue.png", "alt": "Office agent revenue", "takeaway": "together these products are already a business worth about $1.4B a year, less than a year after launch."}
+  ]
+ },
+ "concept": {
+  "title": "Why office agents pay",
+  "blocks": [
+   {"img": "office_agent_concept.png", "alt": "Office agent business loop"},
+   {"p": "A **chatbot** answers questions; an **agent** completes tasks. Placing the agent *inside* software a company already uses every day removes the biggest hurdle to adoption. Companies pay per user (\"seats\") plus for usage (\"tokens\"), which creates **recurring revenue**. That revenue then pays back the huge cost of chips and training. Investors watch it closely, because it shows AI spending can earn money, not only burn it."}
+  ]
+ },
+ "extras": [],
+ "developments": [
+  {"title": "Who leads on users? It depends on the tracker", "flags": "🇨🇳", "blocks": [
+   {"p": "**Facts:** one tracker (via AIbase) shows Qianwen Office at 46.7M monthly active users, WorkBuddy 36.7M and Doubao Work 19.3M. Analysys says WorkBuddy led in November with 194M multi-device visits. Doubao Work hit 12M daily users four months after launch."},
+   {"p": "**Caveat:** these trackers measure different things and can't be compared directly."},
+   {"src": "AIbase · AI in China"},
+   {"img": "office_agent_users.png", "alt": "Office agent MAU", "takeaway": "Alibaba may lead on users while Tencent and ByteDance lead on reported revenue. The race is close."}
+  ]},
+  {"title": "Chip bill: still unsigned", "flags": "🇺🇸🇨🇳", "blocks": [
+   {"p": "**Facts:** no signing reported as of 27 Dec. Trump said on 24 Dec he would sign, with a deadline of about 1 January. The package bundles the AI Overwatch Act, the Chip Security Act and the MATCH Act. It includes a 15-day notice to Congress for certain exports, chip tracking and higher fines."},
+   {"src": "SiliconANGLE · Washington Times"}
+  ]}
+ ],
+ "regions": [
+  ["🇺🇸 US", "Chip bill awaiting signature. Otherwise quiet (weekend)."],
+  ["🇨🇳 China", "The office-agent race between Tencent, ByteDance and Alibaba."],
+  ["🇪🇺 Europe", "Nothing new."],
+  ["🌏 Asia-Pacific", "**Singapore and Malaysia: nothing new today.** DingTalk and Lark (Feishu's international version) already have Southeast Asian users, so agent features may arrive here next."]
+ ],
+ "numbers": [
+  ["$500M+", "Tencent WorkBuddy annualised gross revenue"],
+  ["RMB 6.5B+", "ByteDance Doubao Work + Feishu enterprise ARR"],
+  ["12M", "Doubao Work daily users after four months"],
+  ["46.7M", "Qianwen Office monthly users (one tracker)"],
+  ["4", "units merged into Alibaba's new Enterprise AI business"]
+ ],
+ "watch": [
+  "Chip bill signing before ~1 Jan.",
+  "Alibaba's first numbers for its Enterprise AI unit.",
+  "Office agents launching in Southeast Asia.",
+  "Year-end reviews and 2027 plans from the labs."
+ ],
+ "how_to_read": "Every fact has a linked source. Revenue figures are unaudited company statements and use different metrics. User counts come from different trackers that measure different things.",
+ "sources": "Let's Data Science (KrASIA/36Kr) · Tech Buzz China · AI Magazine · AIbase · AI in China · SiliconANGLE · Washington Times",
+ "next_edition": "6:52am SGT Monday"
+}

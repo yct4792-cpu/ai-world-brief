@@ -3221,5 +3221,68 @@
   "country": "CN",
   "scores": {},
   "checked": "2026-12-27"
+ },
+ {
+  "id": "grok-4-7",
+  "name": "Grok 4.7",
+  "name_zh": "Grok 4.7",
+  "company": "xAI (SpaceXAI)",
+  "company_zh": "xAI（SpaceXAI）",
+  "country": "US",
+  "category": "frontier",
+  "launched": "2026-09-21",
+  "milestones": [
+   [
+    "2026-09-21",
+    "Released in Cursor, Grok Build and the API",
+    "在 Cursor、Grok Build 和 API 中发布"
+   ],
+   [
+    "2026-12-24",
+    "Musk says a new Grok beta will come shortly after Christmas",
+    "马斯克称新的 Grok 测试版将在圣诞节后不久推出"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Cursor, Grok Build, the Grok API, GitHub Copilot (rolling out), model routers and cloud platforms",
+  "access_zh": "Cursor、Grok Build、Grok API、GitHub Copilot（逐步推送）、模型路由平台和云平台",
+  "price_en": "API $2 input / $6 output per 1M tokens for prompts up to 200K; $4 / $12 above that",
+  "price_zh": "API 每百万 token：提示词不超过 20 万时输入 2 美元、输出 6 美元；超过后为 4 / 12 美元",
+  "tagline_en": "Musk's AI company's model for coding and long tasks",
+  "tagline_zh": "马斯克旗下 AI 公司的编程与长任务模型",
+  "what_en": "Grok 4.7 is the newest released model in the Grok family. It is aimed at coding, agent tasks and office-style knowledge work, including jobs that run for hours. It takes text and images and answers in text.",
+  "what_zh": "Grok 4.7 是 Grok 系列最新的已发布模型。它面向编程、智能体任务和知识工作，包括持续数小时的任务。它可接收文字和图片，以文字回答。",
+  "how_en": [
+   "Context of 500,000 tokens",
+   "Four reasoning levels: low, medium, high (default) and xhigh",
+   "Company says Terminal-Bench 4.0 rose from 20.3% to 38.0% against Grok 4.6",
+   "A faster version costs twice as much"
+  ],
+  "how_zh": [
+   "上下文 50 万 token",
+   "四档推理强度：低、中、高（默认）和超高",
+   "公司称 Terminal-Bench 4.0 成绩较 Grok 4.6 从 20.3% 升至 38.0%",
+   "更快的版本价格加倍"
+  ],
+  "why_en": "It is xAI's main answer to the leading coding models, at a much lower list price.",
+  "why_zh": "这是 xAI 对领先编程模型的主要回应，标价低得多。",
+  "vs_en": "VentureBeat reports that it still trails the latest models from OpenAI, Anthropic and Google.",
+  "vs_zh": "VentureBeat 报道称，它仍落后于 OpenAI、Anthropic 和 Google 的最新模型。",
+  "caveat_en": "Artificial Analysis found it uses many more tokens per task than rivals, so the low price can mislead. A newer Grok beta had not appeared by 26 Dec.",
+  "caveat_zh": "Artificial Analysis 发现它完成每个任务消耗的 token 远多于对手，低价可能让人误判。截至12月26日，新的 Grok 测试版尚未出现。",
+  "rivals": [
+   "gpt-6-3-astra",
+   "claude-opus-5-6",
+   "gemini-4"
+  ],
+  "scores": {
+   "context": "500K tokens"
+  },
+  "sources": [
+   "xAI docs",
+   "VentureBeat",
+   "Neowin"
+  ],
+  "checked": "2026-12-28"
  }
 ]

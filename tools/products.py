@@ -57,7 +57,7 @@ ALIASES = {
     "glm-5-4": ["GLM-5.4", "GLM 5.4"],
     "alexa-for-shopping": ["Alexa for Shopping"], "artex": ["Artex", "ARTEX"],
     "workbuddy": ["WorkBuddy"], "doubao-work": ["Doubao Work"], "qianwen-office": ["Qianwen Office", "QwenWork", "Qwen Office"], "qoder": ["Qoder"],
-    "alphafold-kinome": ["AlphaFold Kinome"], "claude-conjectures": ["Claude Conjectures"], "eim1": ["EIM-1"],
+    "grok-4-7": ["Grok 4.7"], "alphafold-kinome": ["AlphaFold Kinome"], "claude-conjectures": ["Claude Conjectures"], "eim1": ["EIM-1"],
 }
 
 def L(p, key, lang):

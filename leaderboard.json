@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-26",
- "aa_source": "Artificial Analysis Intelligence Index v5.1, as listed by BenchLeader (data date 26 Dec 2026)",
- "arena_source": "LMArena Text leaderboard (style control), as listed by BenchLeader (26 Dec 2026)",
+ "as_of": "2026-12-27",
+ "aa_source": "Artificial Analysis Intelligence Index v5.1.1, as listed by BenchLeader (data date 27 Dec 2026)",
+ "arena_source": "LMArena Text leaderboard (style control), as listed by BenchLeader (27 Dec 2026)",
  "price_source": "modelgrep and maker or OpenRouter list prices, December 2026 (input price per 1M tokens)",
  "companies": [
   {
@@ -859,5 +859,5 @@
    1485
   ]
  ],
- "aa_rows_note": "Top 60 of 112 configurations listed by BenchLeader (26 Dec 2026); lower-scoring models are not included."
+ "aa_rows_note": "Top 60 of 112 configurations listed by BenchLeader (27 Dec 2026); lower-scoring models are not included."
 }

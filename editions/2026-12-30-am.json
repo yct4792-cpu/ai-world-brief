@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-30-am",
+ "date": "2026-12-30",
+ "session": "AM",
+ "edition": "Wed 30 Dec 2026 · AM · 6:52am SGT",
+ "headline": "China reportedly weighs rare-earth curbs over the US chip law; rare-earth stocks jump",
+ "short_headline": "China weighs rare-earth curbs over chip law",
+ "subline": "Chips vs critical minerals · new details of the law · what 2027 holds",
+ "note": "**Light day:** it's a quiet year-end week, with no confirmed major model launches overnight. This edition is short and follows up the chip-law story with a real new development: China's possible response.",
+ "tldr": [
+  "**China is weighing broad new limits on rare-earth exports, possibly including an outright ban**, if the US chip law takes effect. This was first reported by Reuters and carried by other outlets.",
+  "**Rare-earth stocks jumped** on Monday 28 Dec: Critical Metals rose about 25%, USA Rare Earth 11–13%, and United States Antimony about 8%. Chip stocks fell.",
+  "**China's Ministry of Commerce**: if the US \"insists on going down this path\", China will \"resolutely take countermeasures\". No measures have been named yet.",
+  "**New detail on the law:** remote or cloud access to restricted computing will also need licences, phased in during 2027, and Congress gets oversight of export licences.",
+  "**Context:** under the trade truce that runs to 10 Jul 2027, China had suspended the sweeping rare-earth rules it announced in Oct 2025. New curbs would put that truce at risk."
+ ],
+ "story": {
+  "title": "Chips vs rare earths",
+  "blocks": [
+   {"p": "For a week this brief has followed the US **Export Controls Modernization Act**, which becomes law on 1 January without Trump's signature. Now the question is how China responds, and markets are betting on **rare earths**."},
+   {"p": "Rare earths are a group of 17 metals used in powerful magnets, which go into electric motors, electronics, wind turbines and defence systems. China dominates both mining and especially **processing**, which gives it leverage. Reuters reported that Beijing is weighing **broad new limits on rare-earth exports, possibly including an outright ban**, if the chip law takes effect. China's Commerce Ministry and foreign ministry have both promised \"resolute countermeasures\" without saying what they will be."},
+   {"p": "Investors reacted quickly. On **Monday 28 Dec**, US rare-earth hopefuls rallied: **Critical Metals rose about 25%**, **USA Rare Earth 11–13%** and **United States Antimony about 8%**, with MP Materials and Energy Fuels also up. The bet is that Chinese curbs would make non-Chinese supply more valuable. Chip stocks fell: Nvidia was down about 1.6–3% depending on the report, and Micron fell about 3.3% before the open."},
+   {"p": "**Why it matters for AI:** AI depends on both chips and the physical supply chain behind data centres, power and robots. If chip curbs bring rare-earth curbs in return, costs could rise for both sides, including for AI hardware and \"physical AI\" such as robots."},
+   {"p": "**Caveats:** \"weighing\" is not deciding. China has so far often threatened more than it acted during the truce. One analyst quoted by Yahoo Finance said China is \"unlikely to retaliate aggressively\". Small-cap miners are highly volatile, and stock figures vary between reports."},
+   {"p": "**What to watch:** any Chinese announcement around 1 Jan; whether the 10 July truce holds; and how Japan and the Netherlands respond to the law's 150-day deadline to align their chip-equipment rules."},
+   {"src": "24/7 Wall St. · StockAnalysis · Yahoo Finance · PrimeXBT News"},
+   {"img": "stock_moves.png", "alt": "Rare earth vs chip stock moves", "takeaway": "investors are pricing in a minerals-for-chips fight. Small miners are moving much more than chipmakers."}
+  ]
+ },
+ "concept": {
+  "title": "Economic leverage",
+  "blocks": [
+   {"img": "leverage.png", "alt": "Economic leverage"},
+   {"p": "**Leverage** means controlling something the other side needs. The US leads in advanced AI chips and chipmaking tools; China leads in rare-earth processing. When one side uses its leverage, the other can answer with its own. That can lead to **escalation** (both sides tighten and costs rise), a **hold** (threats, limited action, the truce survives) or a **bargain** (curbs become chips in the next negotiation). The 2025–26 pattern has mostly been threats followed by truces, but each round leaves both sides working to reduce their dependence: China builds its own chips (Huawei Ascend), and the US funds rare-earth mines."}
+  ]
+ },
+ "extras": [],
+ "developments": [
+  {"title": "What the law does, with new details", "flags": "🇺🇸", "blocks": [
+   {"p": "**Facts:** it takes effect on 1 Jan. It bans the most advanced AI chips, including Nvidia's Blackwell line, from China. It gives Congress oversight of export licences, requires chip tracking against smuggling, and makes **remote or cloud access** to restricted computing subject to licences, phased in during 2027. US markets are closed on 1 Jan, and several reports say the provisions will take months to carry out."},
+   {"p": "**Why it matters:** the cloud rule closes a known loophole, where Chinese firms rent advanced chips in overseas data centres instead of buying them."},
+   {"src": "FinanceFeeds · Kalkine"},
+   {"img": "calendar_2027.png", "alt": "2027 calendar", "takeaway": "2027 opens with a series of deadlines, and the trade truce expires in July."}
+  ]},
+  {"title": "Nvidia: down, but not collapsing", "flags": "🇺🇸", "blocks": [
+   {"p": "**Facts:** reports put Monday's fall at roughly 1.6–3%. One report says the stock closed near $141.85 and is down about 24% for the year *(single source)*. Analysts point out that Nvidia's China sales were already heavily restricted, so much of the risk was already priced in."},
+   {"src": "FinanceFeeds · StockAnalysis"}
+  ]}
+ ],
+ "regions": [
+  ["🇺🇸 US", "Chip law details; rare-earth stocks rally; chips slip."],
+  ["🇨🇳 China", "Reportedly weighing rare-earth curbs, possibly a ban; Commerce Ministry vows countermeasures."],
+  ["🇪🇺 Europe", "Nothing new. The Netherlands faces the law's 150-day alignment deadline."],
+  ["🌏 Asia-Pacific", "**Singapore and Malaysia: nothing new overnight.** Malaysia has its own rare-earth processing industry, which could gain attention if China tightens supply. **Japan** faces the same 150-day deadline as the Netherlands."]
+ ],
+ "numbers": [
+  ["+25%", "Critical Metals on 28 Dec"],
+  ["+11–13%", "USA Rare Earth"],
+  ["17", "metals classed as rare earths"],
+  ["150 days", "allies' deadline to align their rules (~31 May by our count)"],
+  ["10 Jul 2027", "US–China trade truce expiry"]
+ ],
+ "watch": [
+  "1 Jan: the law takes effect. Does China announce rare-earth curbs?",
+  "Whether the July truce survives.",
+  "Year-end AI recaps and the first launches of 2027."
+ ],
+ "how_to_read": "Every fact has a linked source. The rare-earth \"weighing\" report comes from Reuters as carried by other outlets, and is not a decision. Stock moves vary between reports; the chart uses a midpoint for Nvidia.",
+ "sources": "24/7 Wall St. · StockAnalysis · Yahoo Finance · PrimeXBT News · FinanceFeeds · Kalkine",
+ "next_edition": "6:52pm SGT today"
+}

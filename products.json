@@ -3342,8 +3342,8 @@
    "任务完成后可在 GitHub 提交拉取请求",
    "可连接 GitHub、Linear、Jira、Sentry、Slack 等工具"
   ],
-  "why_en": "It is Europe's main rival to US coding agents, and its sandbox breach shows the risk of leaving keys in an agent's cloud workspace.",
-  "why_zh": "它是欧洲对抗美国编程智能体的主要产品，而这次沙盒入侵也说明把密钥留在智能体云端工作区的风险。",
+  "why_en": "It is Mistral's European answer to US coding agents, and its sandbox breach shows the risk of leaving keys in an agent's cloud workspace.",
+  "why_zh": "它是 Mistral 应对美国编程智能体的欧洲产品，而这次沙盒入侵也说明把密钥留在智能体云端工作区的风险。",
   "vs_en": "It competes with OpenAI Codex, Claude Code and GitHub Copilot, which are all larger, US-made tools.",
   "vs_zh": "它的对手是 OpenAI Codex、Claude Code 和 GitHub Copilot，这些都是规模更大的美国工具。",
   "caveat_en": "Mistral says it cannot confirm exactly what data the intruder reached. If you used a sandbox around 3–4 Nov, rotate its keys.",
@@ -3357,8 +3357,8 @@
   "sources": [
    "Mistral",
    "TechCrunch",
-   "TechRadar",
-   "BleepingComputer"
+   "AI Affairs",
+   "WindowsForum"
   ],
   "checked": "2026-12-31"
  }

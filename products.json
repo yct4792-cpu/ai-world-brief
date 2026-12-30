@@ -3289,5 +3289,77 @@
    "Neowin"
   ],
   "checked": "2026-12-28"
+ },
+ {
+  "id": "mistral-vibe",
+  "name": "Mistral Vibe",
+  "name_zh": "Mistral Vibe",
+  "company": "Mistral",
+  "company_zh": "Mistral",
+  "country": "EU",
+  "category": "dev",
+  "launched": "2025-12-09",
+  "milestones": [
+   [
+    "2025-12-09",
+    "Vibe CLI, a command-line coding tool, launches with Devstral 2",
+    "命令行编程工具 Vibe CLI 随 Devstral 2 一同发布"
+   ],
+   [
+    "2026-05-22",
+    "Remote agents: coding sessions run in cloud sandboxes",
+    "推出远程智能体：编程会话在云端沙盒运行"
+   ],
+   [
+    "2026-11-03",
+    "An intruder reaches some cloud sandboxes (3–4 Nov)",
+    "入侵者访问部分云端沙盒（11 月 3–4 日）"
+   ],
+   [
+    "2026-12-24",
+    "Mistral starts emailing customers to rotate credentials",
+    "Mistral 开始发邮件要求客户更换凭证"
+   ]
+  ],
+  "status": "public",
+  "access_en": "Command line, VS Code extension and web; cloud remote agents on Pro, Team and Enterprise plans",
+  "access_zh": "命令行、VS Code 插件和网页；云端远程智能体面向 Pro、Team 和 Enterprise 方案",
+  "price_en": null,
+  "price_zh": null,
+  "tagline_en": "Mistral's AI agent for coding and work tasks",
+  "tagline_zh": "Mistral 用于编程和办公任务的 AI 智能体",
+  "what_en": "Vibe is Mistral's agent. It began as a coding tool in the command line and now also runs tasks in cloud workspaces, called sandboxes, and handles everyday work and chat.",
+  "what_zh": "Vibe 是 Mistral 的智能体。它最初是命令行里的编程工具，现在也能在称为沙盒的云端工作区执行任务，并处理日常办公和聊天。",
+  "how_en": [
+   "Reads your files and code, and runs commands from a terminal",
+   "Cloud sessions run in parallel, each in its own isolated sandbox",
+   "Can open a GitHub pull request when a job is done",
+   "Connects to tools such as GitHub, Linear, Jira, Sentry and Slack"
+  ],
+  "how_zh": [
+   "读取你的文件和代码，并在终端执行命令",
+   "云端会话可并行运行，各自处于独立沙盒",
+   "任务完成后可在 GitHub 提交拉取请求",
+   "可连接 GitHub、Linear、Jira、Sentry、Slack 等工具"
+  ],
+  "why_en": "It is Europe's main rival to US coding agents, and its sandbox breach shows the risk of leaving keys in an agent's cloud workspace.",
+  "why_zh": "它是欧洲对抗美国编程智能体的主要产品，而这次沙盒入侵也说明把密钥留在智能体云端工作区的风险。",
+  "vs_en": "It competes with OpenAI Codex, Claude Code and GitHub Copilot, which are all larger, US-made tools.",
+  "vs_zh": "它的对手是 OpenAI Codex、Claude Code 和 GitHub Copilot，这些都是规模更大的美国工具。",
+  "caveat_en": "Mistral says it cannot confirm exactly what data the intruder reached. If you used a sandbox around 3–4 Nov, rotate its keys.",
+  "caveat_zh": "Mistral 称无法确认入侵者具体接触了哪些数据。如果你在 11 月 3–4 日前后用过沙盒，请更换相关密钥。",
+  "rivals": [
+   "openai-codex",
+   "claude-code",
+   "github-copilot"
+  ],
+  "scores": {},
+  "sources": [
+   "Mistral",
+   "TechCrunch",
+   "TechRadar",
+   "BleepingComputer"
+  ],
+  "checked": "2026-12-31"
  }
 ]

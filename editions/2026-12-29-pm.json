@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-29-pm",
+ "date": "2026-12-29",
+ "session": "PM",
+ "edition": "Tue 29 Dec 2026 · PM · 6:52pm SGT",
+ "headline": "Trust check for AI apps: Anthropic pulls a device-scanning test from Claude Desktop; Mistral sandbox breach",
+ "short_headline": "Trust check: Claude Desktop test, Mistral breach",
+ "subline": "Privacy and security of AI tools · US state AI laws start 1 Jan · China's AI token use · Huawei's chip shipments",
+ "note": "**Note on today's top story:** it is about Anthropic, the company that makes Claude, which prepares this brief. It is reported here the same way as any other company.",
+ "tldr": [
+  "**Anthropic removed \"Umber Finch\"**, a hidden module in the Claude Desktop app that collected device data (machine IDs, hardware specs, security settings) without notice. Anthropic says it was a test to catch account farms and resellers, ran on **under 10% of desktop accounts from 15–27 Dec**, and never touched chats.",
+  "**Mistral** began emailing Vibe customers on 24 Dec, asking them to **rotate credentials** after an intruder reached some cloud coding sandboxes on **3–4 Nov**. That is about 7 weeks after the intrusion.",
+  "**Four US states start enforcing AI rules on 1 January.** Illinois will require developers of large advanced models to prepare plans to prevent catastrophes.",
+  "**China's daily AI token use passed 1.2 quadrillion** by end-November, according to the National Data Administration *(via aggregator)*.",
+  "**Huawei** says it shipped **more than 1 million Ascend AI chips** in 2026 and targets **more than 2 million** in 2027 *(company-reported)*."
+ ],
+ "story": {
+  "title": "Can you trust the AI app on your computer?",
+  "blocks": [
+   {"p": "Two stories this week ask the same question: what do AI tools do on our machines and with our data?"},
+   {"p": "**Anthropic's \"Umber Finch\".** Users and researchers found a file called *umber-finch.bin* in the Claude Desktop app. Analyses say it ran on the order of 150 system queries and gathered device details such as machine IDs, hardware specs and security settings, without telling users. After a backlash online, with some calling it \"spyware\", Anthropic removed it in a new app version. In a support article, Anthropic says it ran on **under 10% of Free, Pro, Max and Ultra desktop accounts** between **15 and 27 Dec**. It was meant to catch **account farms and resellers of Claude access**, it never touched chats or anything users typed, and the code \"went beyond what the test needed\". One outlet says deletion of the collected data is under way, except data the company must legally keep."},
+   {"p": "**Mistral's Vibe sandboxes.** Mistral says an intruder reached some cloud sandboxes created on 3–4 Nov. These sandboxes are the workspaces where its coding agent runs. GitHub code, uploaded files and session histories may have been exposed. Mistral says the access was contained within hours, but it only began emailing customers on 24 Dec and could not say exactly what was copied."},
+   {"p": "**Why it matters:** AI agents increasingly run on our computers and hold our keys to code, cloud and email. Fraud prevention and security are real needs, but **silent** data collection and **slow** breach notice damage trust, the asset AI firms most need as they ask for deeper access."},
+   {"p": "**Caveats:** details differ across outlets, including the version numbers and whether Linux was affected. Neither company has said how many users were affected. There is no public evidence that stolen Mistral keys were misused."},
+   {"p": "**What to watch:** privacy regulators, including the EU, since Mistral is French; a fuller explanation from Anthropic; and whether AI apps start publishing clear \"what we collect\" notices."},
+   {"src": "BleepingComputer · Gizmodo · XDA · AI Affairs (Mistral)"},
+   {"img": "timeline.png", "alt": "Timeline", "takeaway": "both companies acted only after the issue became public or weeks had passed."}
+  ]
+ },
+ "concept": {
+  "title": "Secrets in the sandbox",
+  "blocks": [
+   {"img": "secrets_in_sandbox.png", "alt": "Secrets in the sandbox"},
+   {"p": "AI coding agents need **keys** (GitHub tokens, API keys, cloud logins) to do their work, and those keys sit in the agent's cloud workspace, called a **sandbox**. If the sandbox is breached, the keys go with it. The defences are simple: give the agent the **least access** it needs, use **short-lived keys** that expire, **rotate them** as soon as you're warned, and watch for unusual logins or spending. The same rules apply to any AI assistant you connect to your email, cloud drives or accounts."}
+  ]
+ },
+ "extras": [],
+ "developments": [
+  {"title": "Mistral took weeks to tell customers", "flags": "🇪🇺", "blocks": [
+   {"p": "**Facts:** intrusion on 3–4 Nov; customer emails from 24 Dec. Mistral hasn't published a customer count or said how the intruder got in. It says the stolen credentials were revoked and the sandboxes decommissioned."},
+   {"p": "**Why it matters:** under GDPR, companies must tell regulators within 72 hours of learning of a breach that risks personal data. Whether Mistral did so is not public."},
+   {"src": "WindowsForum · AI Affairs"},
+   {"img": "notice_delay.png", "alt": "Notice delay", "takeaway": "this is not a like-for-like legal comparison, but it shows how long customers waited."}
+  ]},
+  {"title": "US state AI laws take effect 1 Jan", "flags": "🇺🇸", "blocks": [
+   {"p": "**Facts:** four states begin enforcing AI rules on 1 January. Illinois will require developers of large advanced models to prepare plans to prevent catastrophes. The new federal chip-export law also takes effect around the same date."},
+   {"src": "The Daily (ai.info) (aggregator; details to confirm)"}
+  ]},
+  {"title": "China's AI usage keeps climbing", "flags": "🇨🇳", "blocks": [
+   {"p": "**Facts:** China's average daily AI token use passed **1.2 quadrillion** by end-November 2026, according to National Data Administration figures."},
+   {"p": "**Why it matters:** usage is growing fast even under chip limits, helped by cheap \"flash\" models."},
+   {"src": "The Daily (ai.info) (aggregator)"}
+  ]},
+  {"title": "Huawei's Ascend chips scale up", "flags": "🇨🇳", "blocks": [
+   {"p": "**Facts:** rotating chairman Eric Xu says Ascend AI chip shipments passed 1 million in 2026, with a target of more than 2 million in 2027 *(company-reported)*. DeepSeek said this month that its V4.1-Flash model was trained on Nvidia GPUs *and* Huawei Ascend 950DT chips, without giving the split."},
+   {"p": "**Why it matters:** as the US chip law closes the door on Nvidia in China, Huawei is the main alternative."},
+   {"src": "Digitimes · Dataconomy"}
+  ]}
+ ],
+ "regions": [
+  ["🇺🇸 US", "Anthropic's Umber Finch removal; state AI laws from 1 Jan."],
+  ["🇨🇳 China", "1.2 quadrillion daily tokens; Huawei's Ascend shipment goals."],
+  ["🇪🇺 Europe", "Mistral (France) Vibe sandbox breach."],
+  ["🌏 Asia-Pacific", "**Singapore and Malaysia: nothing new today** (the Megaspeed court case was covered this morning). **Japan:** reports of a nearly ¥2T budget proposal for AI and chips (aggregator; details to confirm)."]
+ ],
+ "numbers": [
+  ["<10%", "share of Claude desktop accounts where Umber Finch ran (15–27 Dec)"],
+  ["~7 weeks", "from Mistral's intrusion to customer emails"],
+  ["4", "US states enforcing AI rules from 1 Jan"],
+  ["1.2 quadrillion", "China's daily AI tokens"],
+  ["1M → 2M+", "Huawei Ascend shipments, 2026 → 2027 target"]
+ ],
+ "watch": [
+  "1 Jan: the US chip law and state AI rules take effect.",
+  "Regulator reactions to Umber Finch and to Mistral's breach.",
+  "China's countermeasures to the chip law.",
+  "**Practical tip:** if you use AI coding or agent tools, review which keys and accounts you have connected to them."
+ ],
+ "how_to_read": "Every fact has a linked source. Items marked *aggregator* or *company-reported* lack independent confirmation. Umber Finch details vary slightly between outlets.",
+ "sources": "BleepingComputer · Gizmodo · XDA · AI Affairs · WindowsForum · ai.info · Digitimes · Dataconomy",
+ "next_edition": "6:52am SGT Wednesday"
+}

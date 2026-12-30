@@ -861,6 +861,11 @@
     "2026-11-18",
     "Gemini 4 Neon replaces Argon in the Gemini app",
     "Gemini 4 Neon 在 Gemini 应用中取代 Argon"
+   ],
+   [
+    "2026-12-27",
+    "Carbon and Neon start refusing to help break widely used encryption",
+    "Carbon 和 Neon 开始拒绝协助破解广泛使用的加密"
    ]
   ],
   "status": "public",
@@ -907,7 +912,7 @@
    "Interesting Engineering",
    "OfficeChai"
   ],
-  "checked": "2026-12-24",
+  "checked": "2026-12-31",
   "short": "Gemini 4",
   "short_zh": "Gemini 4"
  },

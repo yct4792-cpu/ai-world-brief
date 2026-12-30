@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-29-am",
+ "date": "2026-12-29",
+ "session": "AM",
+ "edition": "Tue 29 Dec 2026 · AM · 6:52am SGT",
+ "headline": "Singapore charges Megaspeed over $162M of Nvidia servers as chip stocks slip",
+ "short_headline": "Singapore charges Megaspeed; chip stocks slip",
+ "subline": "A Singapore court case · markets react to the new US chip law · Google blocks Gemini from cracking encryption",
+ "note": "**Note:** the 28 Dec PM edition was missed because its scheduling notification arrived about 12 hours late, so this edition covers all of Monday 28 Dec. It's still a quiet holiday week, with no major model launches.",
+ "tldr": [
+  "**🇸🇬 Singapore charged Megaspeed** (28 Dec) over the alleged illegal transfer of **576 servers with Nvidia chips worth ~$162M**. It is the 7th company charged in the case.",
+  "**Chip stocks fell on Monday** as the export law nears taking effect. Nvidia dropped about 1.6–3% depending on the report, and Micron, AMD, Intel and Broadcom also slipped.",
+  "**China's foreign ministry** urged the US to halt the law and threatened \"resolute countermeasures\".",
+  "**Google DeepMind** (27 Dec) started blocking its newest Gemini models (Carbon, Neon) from helping to **break widely used encryption**, following Anthropic and OpenAI.",
+  "The **Export Controls Modernization Act** still becomes law around 1 Jan without Trump's signature, as reported yesterday."
+ ],
+ "story": {
+  "title": "The chip-diversion case at home",
+  "blocks": [
+   {"p": "Just as Washington's new chip law arrives, the issue it targets, **AI chips diverted through third countries**, landed in a Singapore court. On Monday 28 Dec, Singapore prosecutors brought two criminal charges against **Megaspeed**, which media describe as a former major Nvidia customer. They allege it conspired with **Aperia International** in 2024 to transfer **576 servers containing Nvidia chips** to another company, **Superphi**. The charges cover **512 Dell servers ($142.8M)** and **64 Asus servers ($19.04M)**."},
+   {"p": "This is part of a wider case. Aperia was earlier charged with fraud over allegedly false declarations when buying the servers, and Superphi was charged on 13 Nov. Megaspeed is the **seventh Singapore company** charged, and **five individuals** also face charges. If convicted, a company can be fined up to **S$1M or twice the criminal proceeds**, whichever is higher. Megaspeed returns to court in **late February**."},
+   {"p": "**Why it matters:** Singapore is a major hub for data centres and chip trading. The US has long worried that advanced chips reach China through such hubs, and the new US law (chips with location verification, fines up to $1.2M) targets exactly this. Singapore prosecuting under its own laws shows it is taking the issue seriously, which matters for its standing as a trusted tech hub."},
+   {"p": "**Caveats:** these are allegations; no one has been convicted, and Megaspeed has denied wrongdoing. Singapore has **not said whether the servers reached China**. Nvidia is not a defendant. A separate US investigation is still open."},
+   {"p": "**What to watch:** more charges, the February hearing, and whether Malaysia and other hubs tighten their checks as the US law takes effect."},
+   {"src": "TechCrunch · TRT World · The AI Insider"},
+   {"img": "megaspeed_charges.png", "alt": "Megaspeed charges", "takeaway": "the Dell servers make up almost 90% of the value charged."}
+  ]
+ },
+ "concept": {
+  "title": "Chip diversion",
+  "blocks": [
+   {"img": "chip_diversion.png", "alt": "Chip diversion chain"},
+   {"p": "**Diversion** means legally exported goods end up somewhere they aren't allowed to go. With AI chips, the usual pattern is: buy servers in a permitted country, declare an approved end-user, then pass them to another company, possibly abroad. Controls can catch it at each step: sellers vet their buyers (\"know your customer\"), false declarations bring fraud charges, audits check where servers actually sit, and the new US law adds **location verification built into chips**, which is the hardest step to fake."}
+  ]
+ },
+ "extras": [],
+ "developments": [
+  {"title": "Chip stocks slide; China threatens countermeasures", "flags": "🇺🇸🇨🇳", "blocks": [
+   {"p": "**Facts:** on Monday 28 Dec, Nvidia fell about 1.6–3% (reports vary; one cites a close of $139.51, down 1.64%). Micron, AMD, Intel and Broadcom also fell. One report says the law bars licences for Nvidia's Blackwell chips to China and blocks almost all advanced AI chip sales there for at least 18 months *(single source)*. China's foreign ministry urged the US to stop the legislation or face \"resolute countermeasures\"."},
+   {"p": "**Why it matters:** China was once a market worth billions to Nvidia. The law makes it much harder for any future White House deal to reopen it."},
+   {"src": "StockAnalysis · Investing.com · USA Herald"}
+  ]},
+  {"title": "Google blocks Gemini from breaking encryption", "flags": "🇺🇸", "blocks": [
+   {"p": "**Facts:** on 27 Dec, Google DeepMind began rolling out safeguards on its newest Gemini models, Carbon and Neon. They refuse to help break widely used cryptography or to weaken the maths it relies on. Normal work such as learning cryptography, moving to post-quantum encryption and security reviews stays allowed, though some valid requests may be refused. Anthropic and OpenAI already have similar limits. Reports disagree on whether Google's published usage policy mentions it yet."},
+   {"p": "**Why it matters:** as AI gets better at maths, labs are starting to treat \"cryptanalysis\" as a dangerous capability, like bioweapons. There is **no public evidence** that AI has broken any widely used encryption."},
+   {"src": "The Hacker News · The Next Web · Yahoo Finance"}
+  ]},
+  {"title": "Singapore's case in numbers", "flags": "🇸🇬", "blocks": [
+   {"p": "**Facts:** 7 companies and 5 individuals have been charged. The case is separate from the US export-control investigation."},
+   {"src": "TechCrunch"},
+   {"img": "singapore_case.png", "alt": "Singapore case so far", "takeaway": "this is a network-wide prosecution, not a single company."}
+  ]}
+ ],
+ "regions": [
+  ["🇺🇸 US", "Chip stocks fall ahead of the law; Google's encryption limits on Gemini."],
+  ["🇨🇳 China", "Foreign ministry threatens \"resolute countermeasures\". No major model launches."],
+  ["🇪🇺 Europe", "Nothing new (holiday)."],
+  ["🌏 Asia-Pacific", "**🇸🇬 Singapore:** Megaspeed charged; 7th company in the Nvidia server case. **🇲🇾 Malaysia:** nothing new."]
+ ],
+ "numbers": [
+  ["576", "servers in the Megaspeed charges (~$162M)"],
+  ["7 + 5", "companies and individuals charged in Singapore's case"],
+  ["S$1M or 2x proceeds", "maximum company fine if convicted"],
+  ["~1.6–3%", "Nvidia's Monday drop (reports vary)"],
+  ["2", "new Gemini models with encryption limits (Carbon, Neon)"]
+ ],
+ "watch": [
+  "The chip law taking effect around 1 Jan, and whether China announces countermeasures.",
+  "Megaspeed's court date in late February, and any new charges.",
+  "Whether other labs and governments set rules on AI and cryptography.",
+  "Year-end recaps and the first 2027 launches."
+ ],
+ "how_to_read": "Every fact has a linked source. Court charges are allegations, not convictions. Stock moves vary between reports. Items marked *single source* lack a second confirmation.",
+ "sources": "TechCrunch · TRT World · The AI Insider · StockAnalysis · Investing.com · USA Herald · The Hacker News · The Next Web · Yahoo Finance",
+ "next_edition": "6:52pm SGT today"
+}

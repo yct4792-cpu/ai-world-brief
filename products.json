@@ -866,6 +866,11 @@
     "2026-12-27",
     "Carbon and Neon start refusing to help break widely used encryption",
     "Carbon 和 Neon 开始拒绝协助破解广泛使用的加密"
+   ],
+   [
+    "2026-12-29",
+    "Google tells the SEC an attacker copied Carbon and Hydrogen code from a test cloud on 24-25 Dec",
+    "谷歌向美国证监会通报：攻击者于12月24至25日从测试云复制了 Carbon 和 Hydrogen 的代码"
    ]
   ],
   "status": "public",
@@ -912,7 +917,7 @@
    "Interesting Engineering",
    "OfficeChai"
   ],
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "short": "Gemini 4",
   "short_zh": "Gemini 4"
  },
@@ -2973,6 +2978,11 @@
     "2026-12-22",
     "Tencent's figure of $500M+ annualised gross revenue reported",
     "报道称腾讯公布年化总收入超过5亿美元"
+   ],
+   [
+    "2026-12-31",
+    "Reported to have added Alibaba's Qwen4-Max (single source)",
+    "据报接入阿里巴巴的 Qwen4-Max（单一来源）"
    ]
   ],
   "status": "public",
@@ -3014,7 +3024,7 @@
   ],
   "country": "CN",
   "scores": {},
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  {
   "id": "doubao-work",
@@ -3361,5 +3371,117 @@
    "WindowsForum"
   ],
   "checked": "2026-12-31"
+ },
+ {
+  "id": "openai-jalapeno",
+  "name": "Jalapeño",
+  "name_zh": "Jalapeño",
+  "company": "OpenAI",
+  "company_zh": "OpenAI",
+  "country": "US",
+  "category": "chip",
+  "launched": "2026-06-24",
+  "milestones": [
+   [
+    "2026-06-24",
+    "Unveiled with Broadcom as OpenAI's first custom chip",
+    "与 Broadcom 共同发布，是 OpenAI 首款自研芯片"
+   ],
+   [
+    "2026-12-30",
+    "The Information: Oracle borrowing up to about $16B from Broadcom to buy the chips (unconfirmed)",
+    "The Information：Oracle 向 Broadcom 借款最多约160亿美元购买该芯片（未获证实）"
+   ]
+  ],
+  "status": "announced",
+  "access_en": "For OpenAI's own systems; not sold to the public",
+  "access_zh": "供 OpenAI 自身系统使用，不对公众销售",
+  "price_en": null,
+  "price_zh": null,
+  "tagline_en": "OpenAI's own chip for running its models",
+  "tagline_zh": "OpenAI 用来运行自家模型的自研芯片",
+  "what_en": "A custom inference chip, meaning it runs already-trained models rather than training them. OpenAI designed it with Broadcom.",
+  "what_zh": "一款定制推理芯片，用来运行已训练好的模型，而不是训练模型。由 OpenAI 与 Broadcom 共同设计。",
+  "how_en": [
+   "Built for OpenAI's own inference systems",
+   "Designed and made together with Broadcom",
+   "OpenAI's own models helped develop it"
+  ],
+  "how_zh": [
+   "专为 OpenAI 自身的推理系统打造",
+   "与 Broadcom 合作设计和制造",
+   "开发过程中用到了 OpenAI 自己的模型"
+  ],
+  "why_en": "Its own chips could lower OpenAI's running costs and reliance on Nvidia.",
+  "why_zh": "自研芯片有望降低 OpenAI 的运行成本和对 Nvidia 的依赖。",
+  "vs_en": "OpenAI says early tests show much better performance per watt than current alternatives, without giving figures.",
+  "vs_zh": "OpenAI 称早期测试的每瓦性能明显优于现有方案，但未给出数字。",
+  "caveat_en": "Claims are the company's own; training will likely still rely on Nvidia.",
+  "caveat_zh": "性能说法来自公司自己；训练很可能仍依赖 Nvidia。",
+  "rivals": [
+   "crescent-island",
+   "ascend-950dt",
+   "zhenwu-m890"
+  ],
+  "scores": {},
+  "sources": [
+   "TechCrunch",
+   "The Information (via MarketScreener)"
+  ],
+  "checked": "2027-01-01"
+ },
+ {
+  "id": "moore-threads-s6000",
+  "name": "Moore Threads S6000",
+  "name_zh": "摩尔线程 S6000",
+  "company": "Moore Threads",
+  "company_zh": "摩尔线程",
+  "country": "CN",
+  "category": "chip",
+  "launched": "2026-12-29",
+  "milestones": [
+   [
+    "2026-12-29",
+    "Launched at the company's developer conference in Beijing",
+    "在北京的开发者大会上发布"
+   ]
+  ],
+  "status": "announced",
+  "access_en": "Announced; no sales reported yet",
+  "access_zh": "已发布，尚无销售报道",
+  "price_en": null,
+  "price_zh": null,
+  "tagline_en": "A Chinese chip for training large AI models",
+  "tagline_zh": "用于训练大型 AI 模型的国产芯片",
+  "what_en": "A GPU for AI training from Chinese maker Moore Threads. A 256-chip system built from it is called C256.",
+  "what_zh": "中国厂商摩尔线程推出的 AI 训练 GPU。由256颗组成的系统称为 C256。",
+  "how_en": [
+   "Company says up to 1.2 PFLOPs and 144GB of HBM3e memory",
+   "Handles precision from FP4 to FP64",
+   "Comes in a 16-chip server and the 256-chip C256"
+  ],
+  "how_zh": [
+   "公司称算力最高1.2 PFLOPs，配144GB HBM3e 内存",
+   "支持从 FP4 到 FP64 的精度",
+   "有16芯片服务器和256芯片的 C256 两种形态"
+  ],
+  "why_en": "It adds a home-made option for Chinese buyers as US rules cut off Nvidia's advanced chips.",
+  "why_zh": "在美国规定切断 Nvidia 先进芯片之际，它为中国买家增加了一个国产选项。",
+  "vs_en": "Company says 3x the computing power of its S5000; no independent comparison with Huawei's chips.",
+  "vs_zh": "公司称算力是 S5000 的3倍；尚无与华为芯片的独立对比。",
+  "caveat_en": "All figures are company claims, and the C256 total does not match the per-chip number.",
+  "caveat_zh": "所有数字均为公司说法，且 C256 的总算力与单芯片数字对不上。",
+  "rivals": [
+   "ascend-950dt",
+   "zhenwu-m890",
+   "crescent-island"
+  ],
+  "scores": {},
+  "sources": [
+   "TrendForce",
+   "InsideAI",
+   "WindowsForum"
+  ],
+  "checked": "2027-01-01"
  }
 ]

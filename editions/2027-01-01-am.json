@@ -1,0 +1,39 @@
+{"id":"2027-01-01-am","date":"2027-01-01","session":"AM","edition":"Fri 1 Jan 2027 · AM · 6:52am SGT",
+"headline":"Anthropic says it fended off attacks the same week Google's Gemini code was stolen; US chip law now in force",
+"short_headline":"Anthropic blocked attacks; chip law in force",
+"subline":"Happy New Year 🎆 · AI labs as cyber targets · the chip law's countdown begins",
+"note":"**Note:** today's top story involves Anthropic, the company that makes Claude, which prepares this brief. It is reported here the same way as any other company. It's also a holiday, so this is a lighter edition.",
+"tldr":[
+"**Anthropic confirmed it was targeted by cyberattacks** in the same period that Google's Gemini code was stolen (24–25 Dec). The attacks **failed**. Reuters reported it first, and CEO Dario Amodei confirmed it.",
+"Amodei said avoiding a breach “involved a degree of luck”. Anthropic is moving **top AI capabilities staff into security**, and says security is its **top priority for 2027**.",
+"It's **not known** whether the same attacker hit both companies. No attacker has been named.",
+"**The US chip law is now in force** (1 Jan). Rules on remote and cloud access are due within **60 days**, and a list of key chipmaking tools and restricted plants within **90 days**.",
+"**China:** advisers told Bloomberg that Beijing will send “some early warning” once the law takes effect, suggesting a measured first step. Its pause on export controls reportedly ends on **10 Jan**."],
+"story":{"title":"Frontier labs under attack","blocks":[
+{"p":"On 30 Dec, this brief covered Alphabet's SEC filing: an attacker exploited an employee-credential weakness to copy code from **Gemini 4 Hydrogen and Carbon** out of a Google test cloud on 24–25 Dec. Now **Anthropic** has confirmed it was also targeted in the same period, and that the attacks **failed**."},
+{"p":"Reuters first reported the attempt, citing a person familiar with the matter, who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, models or **model weights**. Amodei then confirmed the company had been targeted but not compromised. He added candidly that avoiding a breach “involved a degree of luck”. He said Anthropic has been moving some of its top AI capabilities staff to security over recent months, will speed that up in January, and is making security its top priority for 2027. He also urged heavier security spending across the industry, even if it slows model development."},
+{"p":"**Why it matters:** frontier labs now hold some of the world's most valuable intellectual property. Attacks on two leading labs in the same week, plus Mistral's sandbox breach and the AI-assisted bank attacks earlier this month, show they are being actively targeted. A lab moving *capabilities* researchers to security is a notable signal about where it sees the risk."},
+{"p":"**Caveats:** it's unclear whether the two incidents are linked, and no attacker or country has been named. Anthropic's account comes from its CEO and an anonymous source, not a regulatory filing. Neither company has said exactly what the attackers were after."},
+{"p":"**What to watch:** any attribution; whether other labs report attempts; and whether the 9 Feb House hearing with five AI CEOs, including Amodei and Pichai, turns to lab security."},
+{"src":"BleepingComputer · The Cyber Express · ITdaily"},
+{"img":"disclosure_lag.png","alt":"Disclosure lag","takeaway":"Google disclosed within days because SEC rules require it for material incidents. Private companies face looser rules."}]},
+"concept":{"title":"Defence in depth","blocks":[
+{"img":"defence_in_depth.png","alt":"Defence in depth"},
+{"p":"No single lock stops a determined attacker, so security teams stack layers. **Identity** means strong logins and hardware keys, so a stolen password isn't enough. **Separation** walls off test systems from the most valuable assets. **Protecting weights** means encrypting them and letting very few people touch them. **Watch and respond** means spotting unusual copying fast and cutting access. Google's attacker got through the identity layer into a test system; Google says the weights layer and other models weren't reached. Amodei's “luck” comment shows that even strong layers can have gaps."}]},
+"extras":[],
+"developments":[
+{"title":"The chip law's countdown begins","flags":"🇺🇸🇨🇳","blocks":[
+{"p":"**Facts:** the Export Controls Modernization Act, which combines the MATCH Act, the AI Overwatch Act and the Chip Security Act, is now in force without Trump's signature (Bloomberg had reported 2 Jan as a possible date). Final rules on remote access to advanced chips, including through the cloud, are due within 60 days. A list of key chipmaking equipment and restricted plants is due within 90 days. Allies get 150 days to align their rules."},
+{"p":"**Why it matters:** the law takes effect in stages, and the real impact will depend on the rules written in the next three months."},
+{"src":"HiMagnet (AP/Bloomberg summary) · CBS News"},
+{"img":"law_countdown.png","alt":"Law countdown","takeaway":"10 Jan (China) and ~2 Mar (cloud rules) are the next two big dates."}]},
+{"title":"China signals a “warning shot”, not a knockout","flags":"🇨🇳","blocks":[
+{"p":"**Facts:** Chinese advisers told Bloomberg that “When the bill becomes law in January, China is going to send some early warning to the US side.” The Commerce Ministry's 25 Dec statement dropped its earlier conditional wording and warned of “huge shocks and chaos” in supply chains. A US official reportedly said the truce extension to 10 July doesn't cover chip export controls."},
+{"p":"**Why it matters:** a measured first step would lower the risk of a full rare-earth ban, at least at first."},
+{"src":"Newswav (Bloomberg) · Canadian Mining Report"}]}],
+"regions":[["🇺🇸 US","Anthropic confirms failed attacks; chip law in force."],["🇨🇳 China","“Early warning” response expected; 10 Jan pause deadline."],["🇪🇺 Europe","Some reports say Europe is pushing back on the law's pressure to align equipment rules (details unconfirmed)."],["🌏 Asia-Pacific","**Singapore and Malaysia: nothing new** (public holiday)."]],
+"numbers":[["2","frontier labs targeted in the same week (Google breached, Anthropic not)"],["60 / 90 / 150 days","chip-law deadlines for cloud rules, the equipment list and allies"],["10 Jan","China's export-control pause ends (reported)"],["9 Feb","AI CEOs testify to Congress"],["~4–5 vs ~51 days","Google vs Mistral disclosure speed"]],
+"watch":["China's “early warning” step, and the 10 Jan deadline.","Attribution for the attacks on the AI labs.","CES (from about 5 Jan): new AI chips and devices.","The first big AI launches of 2027."],
+"how_to_read":"Every fact has a linked source. The Anthropic details come from Reuters' anonymous source and Amodei's own statement. Chip-law deadlines come from news summaries of the law. Calendar dates are counted from 1 Jan.",
+"sources":"BleepingComputer · The Cyber Express · ITdaily · HiMagnet · CBS News · Newswav (Bloomberg) · Canadian Mining Report",
+"next_edition":"6:52pm SGT today"}

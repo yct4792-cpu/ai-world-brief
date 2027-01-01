@@ -1,0 +1,38 @@
+{"id":"2026-12-31-am","date":"2026-12-31","session":"AM","edition":"Thu 31 Dec 2026 · AM · 6:52am SGT",
+"headline":"Five AI CEOs agree to testify to Congress on 9 Feb; US chip law takes effect tomorrow",
+"short_headline":"Five AI CEOs to testify to Congress",
+"subline":"New Year's Eve edition · AI oversight moves to Congress · the early-2027 calendar",
+"note":"**Light day:** it's New Year's Eve, with no major model launches overnight. One significant policy story, plus a guide to the key dates coming in early 2027.",
+"tldr":[
+"**Five AI CEOs will testify to the House Energy & Commerce Committee on 9 Feb 2027:** Dario Amodei (Anthropic), Sundar Pichai (Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX, which now owns xAI). A committee spokesperson says all five agreed without a subpoena.",
+"Incoming committee chair Frank Pallone announced it on 29 Dec, saying: “The days of Big Tech policing itself are over.”",
+"**Senator Bernie Sanders** separately invited the same five, plus Microsoft's Satya Nadella, to a Senate hearing. No date has been set.",
+"**Tomorrow (1 Jan):** the US chip export law takes effect without Trump's signature, and several state AI laws begin, including Illinois's catastrophe-prevention rules. A **federal bill to override state AI laws** is also in play *(single source)*.",
+"**China:** no countermeasure announced yet. Its pause on broader rare-earth restrictions reportedly expires on **10 Jan**, which analysts see as the first real test."],
+"story":{"title":"The AI bosses go to Washington","blocks":[
+{"p":"For the first time, the heads of the five companies most associated with frontier AI have agreed to appear **together** before Congress. On 29 Dec, **Frank Pallone**, incoming chair of the powerful House Energy and Commerce Committee, announced a **9 Feb 2027 hearing** with Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk. A committee spokesperson said all five agreed to testify **without a subpoena**."},
+{"p":"Lawmakers are expected to focus on three things: **AI safety**, the companies' **growing market power**, and whether they will **accept limits** on developing the technology. “The days of Big Tech policing itself are over,” Pallone said. In the Senate, Bernie Sanders has invited the same five plus Microsoft's Satya Nadella, though no date is set."},
+{"p":"**Why it matters:** the timing follows a month of events this brief has covered: AI-assisted attacks on banks, a hacker copying Gemini 4 code, Anthropic's device-data test, OpenAI's financial strain, and the chip-export fight with China. Congress is also split over whether **federal rules should override state AI laws**, just as states like Illinois begin enforcing their own on 1 January. The hearing could shape whether the US ends up with one national AI rulebook or a patchwork of state laws."},
+{"p":"**Caveats:** a hearing is not a law (see the concept below). Similar tech-CEO hearings in the past produced headlines more often than legislation. Some outlets describe the CEOs' agreement as “reported”, so the committee's formal notice is still to come."},
+{"p":"**What to watch:** the committee's official witness list; whether the Senate sets a date; and whether the federal override bill gains sponsors before February."},
+{"src":"TechTimes · Newzino · Pollar · InsiderFinance"},
+{"img":"who_called.png","alt":"Who has been called","takeaway":"the same five names appear in both chambers. Microsoft is the only addition, in the Senate."}]},
+"concept":{"title":"From hearing to law","blocks":[
+{"img":"hearing_to_law.png","alt":"Hearing to law"},
+{"p":"A **congressional hearing** is a fact-finding session. Witnesses give testimony and lawmakers question them. It doesn't create rules by itself, but it puts answers **on the public record**, which can later shape a **bill**. A bill must pass both chambers and then be signed by the president, or become law without a signature, as the chip law did this week. Meanwhile, the **federal vs state** question matters: if Congress “preempts” state laws, one national rule replaces many state ones."}]},
+"extras":[],
+"developments":[
+{"title":"The early-2027 calendar","flags":"🌍","blocks":[
+{"p":"**Facts:** 1 Jan: the US chip law and state AI laws take effect. 10 Jan: China's pause on broader rare-earth restrictions reportedly expires. 9 Feb: the House CEO hearing. Late Feb: Megaspeed returns to court in Singapore. 10 Jul: the US–China trade truce expires."},
+{"p":"**Why it matters:** the first six weeks of 2027 will show whether the chip-for-minerals standoff escalates."},
+{"src":"Bifu · Kalkine · Bloomberg"},
+{"img":"key_dates.png","alt":"Key dates","takeaway":"10 Jan is the first real test of whether China retaliates."}]},
+{"title":"China's foreign ministry: the law “deviates” from the leaders' understanding","flags":"🇨🇳","blocks":[
+{"p":"**Facts:** spokesperson Mao Ning said the US law deviates from the understanding reached between the two presidents, and repeated the promise of “resolute countermeasures”. No specific steps have been named."},
+{"src":"Kalkine"}]}],
+"regions":[["🇺🇸 US","CEO hearing set for 9 Feb; chip law and state AI laws start 1 Jan; federal override bill."],["🇨🇳 China","Countermeasure warnings; rare-earth pause expires 10 Jan."],["🇪🇺 Europe","Nothing new (holiday)."],["🌏 Asia-Pacific","**Singapore and Malaysia: nothing new.**"]],
+"numbers":[["5","AI CEOs agreeing to testify; **6** invited by the Senate"],["9 Feb 2027","House hearing date"],["1 Jan","chip law and state AI laws take effect"],["10 Jan","China's rare-earth pause expires (reported)"],["0","subpoenas needed"]],
+"watch":["1 Jan: the chip law takes effect. Any Chinese response?","10 Jan: the rare-earth deadline.","Early January: CES in Las Vegas usually brings a wave of AI chip and device news.","The official witness list and agenda for the 9 Feb hearing."],
+"how_to_read":"Every fact has a linked source. The hearing details come from committee statements as reported by several outlets. The federal override bill and the 10 Jan date are single-source.",
+"sources":"TechTimes · Newzino · Pollar · InsiderFinance · Bifu · Kalkine · Bloomberg",
+"next_edition":"6:52pm SGT today"}

@@ -58,6 +58,7 @@ ALIASES = {
     "alexa-for-shopping": ["Alexa for Shopping"], "artex": ["Artex", "ARTEX"],
     "workbuddy": ["WorkBuddy"], "doubao-work": ["Doubao Work"], "qianwen-office": ["Qianwen Office", "QwenWork", "Qwen Office"], "qoder": ["Qoder"],
     "mistral-vibe": ["Mistral Vibe", "Vibe"], "grok-4-7": ["Grok 4.7"], "alphafold-kinome": ["AlphaFold Kinome"], "claude-conjectures": ["Claude Conjectures"], "eim1": ["EIM-1"],
+    "openai-jalapeno": ["Jalapeño"], "moore-threads-s6000": ["Moore Threads S6000", "MTT S6000", "S6000"],
 }
 
 def L(p, key, lang):

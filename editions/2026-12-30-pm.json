@@ -1,0 +1,41 @@
+{"id":"2026-12-30-pm","date":"2026-12-30","session":"PM","edition":"Wed 30 Dec 2026 · PM · 6:52pm SGT",
+"headline":"Hacker copied Gemini 4 model code over Christmas, Google tells the SEC; OpenAI reportedly missed Q4 targets",
+"short_headline":"Gemini 4 code copied; OpenAI misses Q4",
+"subline":"A breach at a frontier lab · OpenAI's finances · Oracle's $15.7B loan for OpenAI's chips","note":"",
+"tldr":[
+"**Alphabet told the SEC (8-K, 29 Dec)** that an attacker used a weakness involving an **employee credential** to copy code from two Gemini 4 models, **Hydrogen and Carbon**. It happened on **24–25 Dec** in a standalone cloud testing environment.",
+"Google says there are **no signs** of model tampering, insider involvement, access to customer, user or training data, or access to unreleased models. It hasn't said whether **model weights** were taken.",
+"**FT (28 Dec): OpenAI missed its internal Q4 targets** and burned about **$13.5B** in the quarter. Annualised revenue was about $50B at end-November, roughly flat over two months *(anonymous sources; OpenAI disputes the “stalling” picture)*.",
+"**Oracle is borrowing up to ~$15.7B from Broadcom** to buy OpenAI's custom **Jalapeño** inference chips, according to The Information. Oracle's own filing confirms a $15.7B loan without naming the supplier.",
+"**Chip law update:** nothing new from China yet. Separately, the rare-earth part of the truce reportedly expires in **mid-January** unless extended."],
+"story":{"title":"A frontier lab's model code is stolen","blocks":[
+{"p":"On Christmas Eve and Christmas Day, someone broke into a **standalone Google cloud environment used for testing Gemini models**. According to Alphabet's **Form 8-K** filed with the US SEC on 29 Dec, the attacker exploited “a vulnerability involving an employee credential” and obtained **copies of code** from versions of two widely available models, **Gemini 4 Hydrogen and Gemini 4 Carbon**. Google's security teams cut off access. The company is working with law enforcement to identify the attacker."},
+{"p":"Google says it has seen **no signs** of model tampering, insider involvement, or access to customer, user or training data, and no sign that other models, including unreleased ones, were reached. Alphabet filed under **Item 1.05**, which covers cyber incidents a company considers **material** to investors. That alone signals how seriously it takes the event."},
+{"p":"**Why it matters:** AI labs are now prime targets. The governments and companies who would benefit most from stolen techniques are well-resourced. If the copied code only describes how models are built and served, a thief learns techniques. If it includes **weights**, the learned numbers that cost billions to produce, a thief could run a copy of the model. It also follows a run of trust and security incidents covered in recent editions: AI-assisted bank attacks, Mistral's sandbox breach and Anthropic's Umber Finch."},
+{"p":"**Caveats:** the filing doesn't say what the code contained, how much was taken, how the credential was exposed, or who did it. The attacker is unknown, and no country has been blamed."},
+{"p":"**What to watch:** whether weights were involved; any attribution; whether the US pushes for stronger security rules for frontier labs. Lab security is a theme in the new chip law, which also targets “remote access” to advanced computing."},
+{"src":"Alphabet 8-K (SEC) · CNBC · Gizmodo"},
+{"img":"incidents.png","alt":"Incidents timeline","takeaway":"four trust and security incidents at AI firms in about eight weeks. Google's is the first disclosed as material to investors."}]},
+"concept":{"title":"Code vs weights vs data","blocks":[
+{"img":"code_weights_data.png","alt":"Code vs weights vs data"},
+{"p":"An AI model has three parts. **Code** is the recipe: the software that defines the model's design and how it is trained and served. **Weights** are billions of learned numbers, the result of months of training on huge chip clusters. In effect they *are* the model. **Data** is what the model learned from, plus customer and user information. Stealing code reveals techniques. Stealing weights hands over the finished product. That's why security experts treat frontier-model weights like crown jewels, and why “were weights taken?” is the key open question here."}]},
+"extras":[],
+"developments":[
+{"title":"OpenAI reportedly missed its Q4 targets","flags":"🇺🇸","blocks":[
+{"p":"**Facts:** the FT reported on 28 Dec that OpenAI's fourth quarter fell short of internal targets, with about **$13.5B** in cash burn and about **$600B** of planned compute spending through 2030. Fortune puts annualised revenue at about **$50B** at end-November, roughly level with two months earlier. Other reports say the fundraising ceiling was cut to $20B from $30B, and that Greg Brockman told staff revenue and efficiency now come before user growth. OpenAI disputes the picture of a stalling business. Oracle, CoreWeave and Nebius shares fell about 4%."},
+{"p":"**Why it matters:** OpenAI's spending commitments underpin much of the AI infrastructure boom. Any slowdown ripples through to Oracle, cloud providers and chipmakers."},
+{"src":"FT (anonymous sources) · Yahoo Finance · Motley Fool"},
+{"img":"openai_money.png","alt":"OpenAI money","takeaway":"about $50B a year coming in, but $13.5B a quarter going out, which explains the need for creative chip financing."}]},
+{"title":"Oracle's ~$15.7B loan for OpenAI's Jalapeño chips","flags":"🇺🇸","blocks":[
+{"p":"**Facts:** The Information reports that Oracle is borrowing up to ~$16B from Broadcom to buy **Jalapeño**, the custom inference chip OpenAI co-designed with Broadcom and unveiled in June. Oracle and Broadcom each disclosed a $15.7B loan in filings without naming the other party. Oracle may own the chips and lease them to OpenAI. Morgan Stanley said the deal was “almost certainly Jalapeño”. None of the three companies has confirmed the chip purchase."},
+{"p":"**Why it matters:** this is **vendor financing**, where a supplier lends money so its customer can buy its products. It keeps the AI build-out going but concentrates risk if OpenAI's growth slows."},
+{"src":"MarketScreener (The Information) · FourWeekMBA"}]},
+{"title":"Rare earths: a mid-January deadline","flags":"🇨🇳🇺🇸","blocks":[
+{"p":"**Facts:** no Chinese countermeasure has been announced yet. Reuters' 23 Dec report also said Beijing is weighing whether to extend controls to **foreign-made chipmaking equipment containing Chinese rare earths**. One report says the rare-earth part of the truce expires in mid-January unless both sides extend it."},
+{"src":"Investing.com (Reuters) · Corp-Intl"}]}],
+"regions":[["🇺🇸 US","Gemini code theft (8-K); OpenAI's Q4 miss reported; Oracle–Broadcom chip loan."],["🇨🇳 China","Rare-earth options under review; no action yet. No major model launches."],["🇪🇺 Europe","Nothing new."],["🌏 Asia-Pacific","**Singapore and Malaysia: nothing new today.** Other parts of Asia were also quiet for AI news."]],
+"numbers":[["2","Gemini 4 models whose code was copied (Hydrogen, Carbon)"],["24–25 Dec","dates of the intrusion"],["$13.5B","OpenAI's reported cash burn last quarter"],["~$50B","OpenAI's annualised revenue (end-Nov)"],["$15.7B","Oracle's loan for Jalapeño chips"]],
+"watch":["Did the Gemini attacker get weights? Any attribution?","1 Jan: the US chip law and state AI laws take effect; watch for China's response.","An OpenAI reply on Q4, and its IPO plans.","Mid-January: the rare-earth truce deadline."],
+"how_to_read":"Every fact has a linked source. The Gemini story comes from Alphabet's own SEC filing, a primary source. The OpenAI figures come from FT reporting using anonymous sources. The Oracle deal comes from The Information plus company filings that don't name the counterparty.",
+"sources":"SEC (Alphabet 8-K) · CNBC · Gizmodo · Yahoo Finance · Motley Fool · MarketScreener · FourWeekMBA · Investing.com · Corp-Intl",
+"next_edition":"6:52am SGT tomorrow"}

@@ -1,0 +1,44 @@
+{"id":"2026-12-31-pm","date":"2026-12-31","session":"PM","edition":"Thu 31 Dec 2026 · PM · 6:52pm SGT",
+"headline":"On the eve of the US chip ban, China's AI firms turn to homegrown chips",
+"short_headline":"China turns to homegrown AI chips",
+"subline":"Moore Threads' new S6000 · Huawei moves from backup to main choice · Tencent's year-end letter",
+"note":"**Last edition of 2026:** it's a quiet New Year's Eve in Asia. This edition looks at the big question as the US chip law takes effect at midnight: can China replace Nvidia?",
+"tldr":[
+"**Moore Threads unveiled its S6000 AI training chip** on 29 Dec at its developer conference in Beijing. It claims **3x the compute** of its previous chip, 144GB of HBM3e memory, and a 256-chip “C256” system *(company claims, not independently verified)*.",
+"**Digitimes (31 Dec):** Huawei's Ascend chips have moved from backup plan to **main choice** for many Chinese AI developers as other supply routes close.",
+"**IDC:** Nvidia's share of China's AI accelerator market fell to **34%** in H1 2026, with Huawei close behind at **28%**. Named Chinese vendors together hold about 47%.",
+"**Tencent** issued a rare year-end letter saying its new AI businesses achieved “key breakthroughs”. Its WorkBuddy office agent has reportedly added **Alibaba's Qwen4-Max**, a rival's model.",
+"**Midnight tonight (US time):** the US law banning advanced AI chip sales to China and other “countries of concern” takes effect."],
+"story":{"title":"China's chip pivot","blocks":[
+{"p":"From 1 January, US law requires the Commerce Department to deny licences for advanced AI processors to China and other “countries of concern” (including Russia, Iran and North Korea), according to CBS News. Chinese AI firms have been preparing for this for months."},
+{"p":"**The chips:** on 29 Dec, GPU maker **Moore Threads** launched the **S6000**. The company claims up to 1.2 PFLOPs of AI compute (FP16/BF16), 144GB of HBM3e memory with 4.32 TB/s of bandwidth, and native support for low-precision FP4. It says this is 3x the compute and 2.7x the memory bandwidth of its S5000, and that a 256-chip “C256” system delivers 610 PFLOPs. **Huawei**, the leader, says it shipped more than 1 million Ascend chips in 2026. Digitimes reports that Ascend is now the main choice, not the backup, for many Chinese model developers."},
+{"p":"**The buyers:** Reuters reported on 2 Dec that **Tencent, Alibaba and ByteDance** are moving part of their 2027 Nvidia budgets to domestic chips. Tencent is weighing up to half of a planned ¥30B+ budget. This month DeepSeek said its V4.1-Flash model was trained partly on Huawei Ascend chips."},
+{"p":"**The market:** IDC data show Nvidia's China share fell to 34% in H1 2026, with shipments down 44% year on year, while Huawei rose to 28%."},
+{"p":"**Why it matters:** the US law aims to slow China's AI. But it may also **speed up China's chip self-reliance**, guaranteeing Chinese chipmakers a home market that is shielded from Nvidia's competition."},
+{"p":"**Caveats:** chip specs are company claims, and one analysis notes the C256 total doesn't add up (1.2 PFLOPs × 256 ≈ 307, not 610). Sales of the S6000 are unclear. The biggest constraint is **manufacturing**: China lacks the most advanced chipmaking tools, and domestic output can't yet meet demand."},
+{"p":"**What to watch:** independent benchmarks; whether the budget shifts actually happen; and China's 10 Jan rare-earth decision."},
+{"src":"CBS News · InsideAI · WindowsForum · Digitimes · Reuters via MarketScreener"},
+{"img":"china_chip_share.png","alt":"China AI chip market share","takeaway":"Nvidia's lead over Huawei in China is down to 6 points, and that was before the new law."}]},
+"concept":{"title":"Import substitution","blocks":[
+{"img":"import_substitution.png","alt":"Import substitution"},
+{"p":"**Import substitution** means replacing foreign products with home-made ones. For AI chips, that requires four links: **design** (Huawei, Moore Threads and Alibaba's T-Head are advancing); **manufacturing** (SMIC, which has no access to the most advanced EUV lithography machines, is the biggest bottleneck); **software** (Nvidia's real moat is CUDA, its programming platform, and China is building alternatives such as Huawei's CANN and Moore Threads' MUSA); and **customers** willing to switch. Once all four links work, sales fund the next generation, creating a “self-reliance loop”."}]},
+"extras":[],
+"developments":[
+{"title":"Moore Threads S6000: the claims in detail","flags":"🇨🇳","blocks":[
+{"p":"**Facts:** launched 29 Dec *(company-reported)*. The chip supports FP4 to FP64 precision. A 16-chip SGX6000H server has 2.3TB of memory, and the 256-chip C256 claims 610 PFLOPs and 37TB of memory. The gains over the S5000 are shown below. Moore Threads remains unprofitable."},
+{"p":"**Why it matters:** it's another credible domestic option alongside Huawei, at a time when Chinese buyers have little choice."},
+{"src":"i10X · InsideAI"},
+{"img":"s6000_claims.png","alt":"S6000 vs S5000","takeaway":"a big jump in compute, a smaller one in power efficiency. Independent tests are still needed."}]},
+{"title":"Tencent's year-end letter and a surprising partnership","flags":"🇨🇳","blocks":[
+{"p":"**Facts:** Tencent management issued a rare year-end letter saying new AI businesses achieved key breakthroughs in technology and products, and urging a “new round of entrepreneurship”. Separately, WorkBuddy reportedly integrated **Alibaba's Qwen4-Max** *(single source)*."},
+{"p":"**Why it matters:** rivals are cooperating at the model layer while competing for office-agent customers, as covered on 27 Dec."},
+{"src":"The Standard (HK) · China AI Index"}]},
+{"title":"Who the US law covers","flags":"🇺🇸","blocks":[
+{"p":"**Facts:** the law requires the Commerce Department's Bureau of Industry and Security (BIS) to deny licences for advanced AI processors to entities in China and other “countries of concern”: Belarus, Cuba, Iran, North Korea and Russia."},
+{"src":"CBS News"}]}],
+"regions":[["🇺🇸 US","Chip law takes effect 1 Jan."],["🇨🇳 China","Moore Threads S6000; Huawei becomes main choice; Tencent letter."],["🇪🇺 Europe","Nothing new (holiday)."],["🌏 Asia-Pacific","**Singapore and Malaysia: nothing new today.** Southeast Asian data centres were the main route for Chinese firms renting Nvidia computing power, a route US rules are closing. **Korea:** only minor company news."]],
+"numbers":[["34% vs 28%","Nvidia vs Huawei share in China (IDC, H1 2026)"],["-44%","Nvidia's China shipments in H1, year on year"],["3x","S6000's claimed compute gain over the S5000"],["144GB","S6000 HBM3e memory"],["¥30B+","Tencent's original 2027 Nvidia budget, up to half of which may shift"]],
+"watch":["1 Jan: the chip law takes effect.","10 Jan: China's rare-earth decision.","CES (early January): new AI chips and devices.","9 Feb: AI CEOs testify to Congress."],
+"how_to_read":"Every fact has a linked source. Chip specs are company claims. Market shares come from IDC. The budget-shift figures come from Reuters' anonymous sources. Items marked single source lack a second confirmation.",
+"sources":"CBS News · InsideAI · i10X · WindowsForum · Digitimes · Reuters via MarketScreener · IDC via TechNode · The Standard (HK) · China AI Index",
+"next_edition":"6:52am SGT, 1 Jan 2027"}
